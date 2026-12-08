@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792867584330,
+      "tag": "0000_bizarre_hemingway",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793167517145,
+      "tag": "0001_store_checkout",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793186425189,
+      "tag": "0002_account_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793187933293,
+      "tag": "0003_registration_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1794993581467,
+      "tag": "0004_appointments",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1794993834361,
+      "tag": "0005_appointment_requests",
+      "breakpoints": true
+    }
+  ]
+}

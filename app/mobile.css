@@ -1,0 +1,194 @@
+/* A single shared menu, with a compact header and a scrollable mobile panel. */
+.masthead-panel { display: contents; }
+.mobile-contribute { display: none; }
+.workspace-menu-close, .workspace-menu-backdrop { display: none; }
+
+@media (max-width: 1100px) {
+  .glass-site .wbf-masthead .masthead-bar {
+    grid-template-columns: minmax(0, 1fr) 44px 44px;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+  .glass-site .wbf-masthead .brand-full { grid-column: 1; min-width: 0; }
+  .glass-site .wbf-masthead .brand-full > img { width: 44px; height: 44px; }
+  .glass-site .wbf-masthead .brand-full strong { font-size: 25px; }
+  .glass-site .wbf-masthead .brand-full small { font-size: 9px; }
+  .glass-site .wbf-masthead .brand-tagline { display: none; }
+  .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    border: 1px solid #c8e9d56b;
+    border-radius: 12px;
+    color: #f1fff6;
+    background: #ffffff12;
+    grid-row: 1;
+  }
+  .glass-site .wbf-masthead .mobile-contribute { grid-column: 2; }
+  .glass-site .wbf-masthead .masthead-toggle { grid-column: 3; }
+  .glass-site .wbf-masthead .masthead-topline {
+    min-height: 44px;
+    padding: 0 16px;
+  }
+  .glass-site .masthead-topline > span { font-size: 11px; }
+  .glass-site .masthead-topline .masthead-location { min-height: 44px; border: 0; background: transparent; }
+  .glass-site .masthead-topline .masthead-location strong { max-width: 100px; }
+  .glass-site .masthead-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    height: calc(100dvh - var(--site-header-height, 110px));
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 18px 16px max(28px, env(safe-area-inset-bottom));
+    background: #174b3b;
+    border-top: 1px solid #d9ffeb30;
+    box-shadow: 0 16px 40px #001b2840;
+    z-index: 80;
+  }
+  .glass-site .masthead-panel.is-open { display: block; }
+  .glass-site .wbf-masthead .masthead-panel > .masthead-search {
+    display: flex;
+    min-height: 48px;
+    margin: 0 0 16px;
+    width: 100%;
+  }
+  .glass-site .masthead-search button { width: 44px; min-height: 44px; flex-shrink: 0; }
+  .glass-site .masthead-search input { min-width: 0; }
+  .glass-site .masthead-panel .masthead-tools { display: block; }
+  .glass-site .masthead-panel .masthead-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0 0 18px;
+  }
+  .glass-site .masthead-panel .header-partner,
+  .glass-site .masthead-panel .header-account:has(.header-account-menu) { grid-column: 1 / -1; }
+  .glass-site .masthead-panel .masthead-actions :is(a.header-action, button.header-action) {
+    min-height: 48px;
+    font-size: 15px;
+    padding: 12px;
+  }
+  .glass-site .masthead-panel .masthead-actions svg { display: block; flex-shrink: 0; }
+  .glass-site .masthead-panel .header-account-menu {
+    position: static;
+    margin-top: 8px;
+    width: 100%;
+    max-width: none;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+  .glass-site .masthead-panel .header-account-menu > :is(a, button) { min-height: 48px; font-size: 15px; }
+  .glass-site .wbf-masthead .masthead-panel .masthead-nav {
+    display: block;
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    margin: 0;
+    padding: 8px 0 0;
+    border: 0;
+    border-top: 1px solid #ffffff30;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .glass-site .masthead-panel .masthead-nav-label { min-height: 52px; }
+  .glass-site .masthead-panel .masthead-nav-label > a { font-size: 14px; padding: 14px 10px; }
+  .glass-site .masthead-panel .masthead-nav-label > button {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+  .glass-site .masthead-panel .masthead-nav-label > button svg { width: 20px; height: 20px; }
+  .glass-site .masthead-nav-label > button[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .glass-site .masthead-panel .masthead-mega {
+    position: static;
+    width: 100%;
+    max-width: none;
+    margin: 4px 0 12px;
+    padding: 12px;
+    background: #103d30;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .glass-site .masthead-panel .masthead-mega-heading > button { width: 44px; height: 44px; }
+  .glass-site .masthead-panel .masthead-mega-links { grid-template-columns: 1fr; }
+  .glass-site .masthead-panel .masthead-mega-links > a { min-height: 48px; font-size: 14px; padding: 12px; }
+  .glass-site #main-content :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea),
+  .glass-site .wbf-masthead input { font-size: 16px; }
+  .glass-site :is(button, a, label) > .lucide { flex-shrink: 0; }
+  .glass-site :is(button, a, label) > :is(.lucide-leaf, .lucide-sprout) { display: block; }
+  .glass-site #main-content [id] { scroll-margin-top: calc(var(--site-header-height, 110px) + 20px); }
+  .glass-site .location-dialog { max-height: calc(100dvh - 24px); }
+  .glass-site .footer-column > a, .glass-site .footer-bottom nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  .glass-site .footer-social { min-width: 44px; min-height: 44px; }
+  .glass-site #main-content :is(.program-card, .story-card, .event-card, .product-card, .form-card, .donation-card, .application-card, .resource-card, .document-card) {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .admin-app .admin-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 79;
+    border: 0; border-radius: 0; background: #071d25a6;
+  }
+  .admin-app .admin-sidebar { visibility: hidden; }
+  .admin-app .admin-sidebar.open {
+    visibility: visible; inset: 0 auto 0 0; z-index: 80;
+    width: min(300px, calc(100vw - 52px)); height: 100dvh;
+    border-radius: 0 20px 20px 0; overflow-y: auto; overscroll-behavior: contain;
+    background: #f0f8f3; padding-top: 64px;
+  }
+  .admin-app .admin-drawer-close {
+    display: grid; place-items: center; position: absolute; top: 12px; right: 12px;
+    width: 44px; height: 44px; border: 0; border-radius: 10px; background: #dcece1; color: #174b37;
+  }
+  .admin-app .admin-topbar > .mobile-toggle { width: 44px; height: 44px; }
+  .admin-app :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) { font-size: 16px; }
+}
+@media (max-width: 700px) {
+  .shop-header-actions { gap: 6px; }
+  .shop-header-actions :is(button, a), .is-store .cart-panel .modal-close { width: 44px; height: 44px; }
+  .shop-header nav a { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+}
+@media (max-width: 650px) {
+  .member-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 59;
+    border: 0; border-radius: 0; background: #071d25a6;
+  }
+  .member-sidebar.is-open {
+    inset: 0 auto 0 0; z-index: 60;
+    width: min(300px, calc(100vw - 52px)); height: 100dvh;
+    padding-top: 70px; overscroll-behavior: contain;
+  }
+  .member-drawer-close {
+    display: grid; place-items: center; position: absolute; top: 12px; right: 12px;
+    width: 44px; height: 44px; border: 1px solid #ffffff40; border-radius: 10px; background: #ffffff12; color: white;
+  }
+  .member-menu { width: 44px; height: 44px; }
+  .member-sidebar nav :is(button, a) { min-height: 48px; font-size: 15px; }
+}
+@media (max-width: 450px) {
+  .shop-header nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .shop-header nav a { font-size: 13px; }
+}
+
+@media (max-width: 370px) {
+  .glass-site .wbf-masthead .masthead-bar { padding-inline: 10px; gap: 6px; }
+  .glass-site .wbf-masthead .brand-full > img { width: 38px; height: 38px; }
+  .glass-site .wbf-masthead .brand-full small { font-size: 8px; }
+  .glass-site .wbf-masthead .masthead-topline { padding-inline: 10px; }
+  .glass-site .masthead-topline > span { font-size: 10px; }
+}

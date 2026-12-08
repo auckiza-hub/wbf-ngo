@@ -11,15 +11,15 @@
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
-/* The independent backdrop lets dropdowns blur the actual page below them. */
+/* Keep the shared header opaque so page photography stays in its banner. */
 .navigation-backdrop {
   position: absolute;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: var(--nav-glass);
-  backdrop-filter: blur(20px) saturate(120%);
-  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  background: #1b6837;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 .glass-site .masthead-bar {
   backdrop-filter: none;
@@ -38,7 +38,7 @@
   color: #c7e19e;
 }
 .glass-site .masthead-search,
-.glass-site .masthead-bar > .masthead-search {
+.glass-site .masthead-bar .masthead-search:not(.mobile-search) {
   background: #ffffff0c;
   border: 1px solid #ffffff4d;
   border-radius: 10px;
@@ -81,6 +81,125 @@
   background: #eef6e6;
   color: #235c36;
   font-weight: 700;
+  gap: 9px;
+}
+.portal-register > svg {
+  flex-shrink: 0;
+}
+.header-account-name {
+  display: block;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.header-account {
+  position: relative;
+  min-width: 0;
+}
+.glass-site .header-account > .header-action {
+  width: 100%;
+  min-height: 100%;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 16px;
+  cursor: pointer;
+  color: #f4f8f3;
+  background: #ffffff09;
+}
+.header-account .header-account-name {
+  min-width: 0;
+}
+.glass-site .masthead-actions .header-account-menu svg {
+  display: block;
+  flex-shrink: 0;
+}
+.glass-site .masthead-actions .header-account > button > svg:last-child {
+  display: block;
+  flex-shrink: 0;
+}
+.glass-site .header-account-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 80;
+  width: 260px;
+  max-width: calc(100vw - 28px);
+  display: grid;
+  gap: 3px;
+  padding: 10px;
+  border: 1px solid #d2e4d8;
+  border-radius: 18px;
+  background: #fbfefc;
+  color: #204b35;
+  box-shadow: 0 18px 55px #0e342e33;
+}
+.header-account-summary {
+  padding: 11px 12px 14px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #dfece2;
+  overflow-wrap: anywhere;
+}
+.header-account-summary strong {
+  display: block;
+  font-size: 14px;
+  color: #244333;
+}
+.header-account-summary small {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: #6f8375;
+  margin-top: 4px;
+}
+.glass-site .header-account-menu > :is(a, button) {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 11px;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #2b553d;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+.glass-site .header-account-menu > :is(a, button):hover {
+  background: #e7f3eb;
+}
+.glass-site .header-account-menu > :is(a, button):focus-visible {
+  outline: 2px solid #53a47a;
+  outline-offset: -2px;
+}
+.glass-site .header-account-menu > button {
+  color: #9a4e45;
+  margin-top: 4px;
+  border-top: 1px solid #e4eee6;
+  border-radius: 0 0 10px 10px;
+}
+.header-account-menu > button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.header-account-menu > p {
+  color: #993d35;
+  font-size: 12px;
+  margin: 8px 12px;
+}
+@media (max-width: 600px) {
+  .header-account-name {
+    max-width: 130px;
+  }
+  .glass-site .header-account > .header-action {
+    font-size: 12px;
+  }
 }
 .glass-site
   :is(.masthead-account-button, .masthead-toggle, .masthead-donate):hover,
@@ -210,7 +329,7 @@
     grid-column: 1;
     grid-row: 1;
   }
-  .glass-site .masthead-bar > .masthead-search {
+  .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
     min-height: 48px;
   }
   .glass-site .masthead-search input[name="q"] {
@@ -310,6 +429,122 @@
     background: #1b6837;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
+  }
+}
+
+/* Each navigation item opens only its own horizontal link panel. */
+.glass-site .masthead-mega {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: var(--submenu-left);
+  z-index: 65;
+  width: var(--submenu-width);
+  max-width: calc(100vw - 48px);
+  padding: 18px 22px 24px;
+  border: 1px solid #e0e9e4;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 50px #15372b26;
+  color: #2b3f34;
+}
+.masthead-mega-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 32px;
+  margin-bottom: 15px;
+}
+.masthead-mega-heading > span {
+  font-size: 14px;
+  font-weight: 650;
+  color: #46634f;
+}
+.glass-site .masthead-mega-heading > button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  color: #617b69;
+  background: #f2f6f3;
+  cursor: pointer;
+}
+.masthead-mega-links {
+  display: grid;
+  grid-template-columns: repeat(var(--submenu-columns, 3), minmax(0, 1fr));
+  gap: 12px;
+  align-content: start;
+}
+.glass-site .masthead-mega-links > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  min-height: 60px;
+  padding: 15px 17px;
+  border: 1px solid #eef3ee;
+  border-radius: 11px;
+  background: #f7f9f7;
+  color: #344c3d;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.masthead-mega-links > a > span {
+  overflow-wrap: anywhere;
+}
+.masthead-mega-links > a > svg {
+  flex-shrink: 0;
+  color: #6a8372;
+}
+.glass-site .masthead-mega-links > a:is(:hover, [aria-current="page"]) {
+  background: #eaf4e9;
+  border-color: #d1e4d2;
+  color: #236d3c;
+}
+.glass-site .masthead-mega :is(button, a):focus-visible {
+  outline: 2px solid #4c925c;
+  outline-offset: 2px;
+}
+@media (min-width: 901px) {
+  .glass-site .masthead-nav,
+  .glass-site .masthead-nav-item {
+    position: static;
+  }
+}
+@media (max-width: 900px) {
+  .glass-site .masthead-mega {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    max-width: 100%;
+    margin-block: 8px 14px;
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: none;
+  }
+  .masthead-mega-heading {
+    margin-bottom: 12px;
+  }
+  .masthead-mega-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .glass-site .masthead-mega-links > a {
+    font-size: 13px;
+    min-height: 53px;
+    padding: 12px;
+  }
+}
+@media (max-width: 550px) {
+  .masthead-mega-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .glass-site .masthead-mega-links > a {
+    font-size: 12px;
   }
 }
 @supports not (

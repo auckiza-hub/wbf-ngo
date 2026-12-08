@@ -1,0 +1,227 @@
+/* DM Sans is shared with the masthead across the site.
+   Public pages and admin screens retain their own text sizes and weights. */
+.glass-site {
+  --heading-font: var(--sans);
+  --serif: var(--heading-font);
+  --display-size: clamp(40px, 5.2vw, 76px);
+  --section-size: clamp(34px, 3.85vw, 56px);
+  font-weight: 400;
+}
+
+.glass-site #main-content :is(h1, h2, h3, h4) {
+  font-family: var(--heading-font);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+.glass-site #main-content h1 {
+  font-size: var(--display-size);
+  line-height: 1.1;
+}
+.glass-site #main-content h2 {
+  font-size: var(--section-size);
+  line-height: 1.1;
+}
+.glass-site #main-content :is(h3, h4) {
+  font-weight: 800;
+  line-height: 1.25;
+}
+.glass-site #main-content p {
+  font-weight: 400;
+  font-size: clamp(16px, 1.25vw, 18px);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+}
+
+/* Full-width photographs remain visible; only the text column grows to
+   accommodate the larger display lettering without a background card. */
+.glass-site.is-home .portal-hero-copy {
+  width: min(660px, 54%);
+}
+.glass-site .page-hero:not(.image-first) .page-hero-copy,
+.glass-site .foundation-poster-copy {
+  width: min(600px, 50%);
+}
+.glass-site.is-home .portal-hero-inner {
+  min-height: clamp(560px, 44vw, 700px);
+}
+.glass-site.is-home #main-content .portal-hero-copy h1 {
+  font-size: clamp(44px, 5.7vw, 82px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin-bottom: 24px;
+}
+.glass-site #main-content .page-hero:not(.image-first) h1,
+.glass-site #main-content .page-hero.image-first h1,
+.glass-site #main-content .foundation-poster h1,
+.glass-site.is-about #main-content .about-banner-copy h1 {
+  font-size: clamp(40px, 4.45vw, 64px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  overflow-wrap: break-word;
+}
+.glass-site #main-content :is(.pa-story, .contribute-hero) h1 {
+  font-size: clamp(40px, 4.2vw, 62px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.glass-site #main-content .page-hero:not(.image-first) .hero-description,
+.glass-site.is-home #main-content .portal-hero-description,
+.glass-site #main-content .foundation-poster-copy > p:last-child,
+.glass-site #main-content :is(.lead, .about-banner-description) {
+  font-size: clamp(18px, 1.5vw, 22px);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+}
+
+/* Editorial section titles use the display scale; dense cards, member names
+   and form steps retain their component's smaller, readable dimensions. */
+.glass-site
+  #main-content
+  :is(
+    .section-title,
+    .portal-section-heading,
+    .portal-intro-card,
+    .portal-events-title,
+    .profile-section-heading,
+    .foundation-two-columns
+  )
+  h2 {
+  font-size: var(--section-size);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.glass-site
+  #main-content
+  :is(.portal-feature-card, .portal-account-band, .community-callout)
+  h2 {
+  font-size: clamp(32px, 3.3vw, 48px);
+  font-weight: 900;
+  line-height: 1.12;
+}
+.glass-site
+  #main-content
+  :is(.contribute-impact, .contribute-form-heading, .pa-banner)
+  h2 {
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+.glass-site #main-content .profile-story h3 {
+  font-size: clamp(25px, 2.3vw, 34px);
+  line-height: 1.2;
+}
+.glass-site
+  #main-content
+  :is(.eyebrow, .banner-eyebrow, .work-hero-eyebrow, .our-story-eyebrow) {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.glass-site .masthead-nav-label > a {
+  font-weight: 600;
+}
+.glass-site :is(.button, .text-link, .banner-primary, .banner-story) {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+}
+.glass-site #main-content .button {
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .glass-site {
+    --section-size: clamp(34px, 4.8vw, 44px);
+  }
+  .glass-site.is-home .portal-hero-copy {
+    width: min(540px, 60%);
+  }
+}
+@media (max-width: 600px) {
+  .glass-site {
+    --display-size: clamp(38px, 12vw, 49px);
+    --section-size: clamp(32px, 9.5vw, 37px);
+  }
+  .glass-site.is-home .portal-hero-copy,
+  .glass-site .page-hero:not(.image-first) .page-hero-copy,
+  .glass-site .foundation-poster-copy {
+    width: 100%;
+    max-width: none;
+  }
+  .glass-site.is-home #main-content .portal-hero-copy h1,
+  .glass-site #main-content .page-hero:not(.image-first) h1,
+  .glass-site #main-content .page-hero.image-first h1,
+  .glass-site #main-content .foundation-poster h1,
+  .glass-site.is-about #main-content .about-banner-copy h1,
+  .glass-site #main-content :is(.pa-story, .contribute-hero) h1 {
+    font-size: var(--display-size);
+  }
+  .glass-site #main-content .page-hero:not(.image-first) .hero-description,
+  .glass-site.is-home #main-content .portal-hero-description,
+  .glass-site #main-content .foundation-poster-copy > p:last-child,
+  .glass-site #main-content :is(.lead, .about-banner-description) {
+    font-size: 18px;
+  }
+}
+
+/* Stronger header labels, with compact sizing on narrow screens. */
+.glass-site .wbf-masthead .masthead-nav-label > a {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.glass-site .wbf-masthead .masthead-actions > .header-action,
+.glass-site .wbf-masthead .header-account > .header-action {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.glass-site .wbf-masthead .brand-wordmark > small {
+  font-weight: 600;
+}
+.glass-site .wbf-masthead .masthead-search input[name="q"] {
+  font-size: 15px;
+  font-weight: 500;
+}
+@media (min-width: 1600px) {
+  .glass-site .wbf-masthead .masthead-nav-label > a {
+    font-size: 16px;
+  }
+  .glass-site .wbf-masthead .masthead-actions > .header-action,
+  .glass-site .wbf-masthead .header-account > .header-action {
+    font-size: 16px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .glass-site .wbf-masthead .masthead-nav-label > a {
+    font-size: 14px;
+  }
+  .glass-site .wbf-masthead .masthead-actions > .header-action,
+  .glass-site .wbf-masthead .header-account > .header-action {
+    font-size: 14px;
+  }
+}
+@media (max-width: 900px) {
+  .glass-site .wbf-masthead .masthead-nav-label > a {
+    font-size: 14px;
+  }
+  .glass-site .wbf-masthead .masthead-actions > .header-action,
+  .glass-site .wbf-masthead .header-account > .header-action {
+    font-size: 13px;
+  }
+  .glass-site .wbf-masthead .masthead-search input[name="q"] {
+    font-size: 16px;
+  }
+}
+@media (min-width: 901px) {
+  .glass-site .wbf-masthead .masthead-nav {
+    gap: 0 4px;
+    flex-wrap: wrap;
+  }
+  .glass-site .wbf-masthead .masthead-nav-label > a {
+    padding-inline: 6px;
+  }
+}

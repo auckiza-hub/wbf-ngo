@@ -109,7 +109,7 @@
   font-size: 11px;
   line-height: 1.4;
 }
-.glass-site .masthead-bar > .masthead-search {
+.glass-site .masthead-bar .masthead-search:not(.mobile-search) {
   grid-column: 2;
   grid-row: 1;
   width: 100%;
@@ -780,7 +780,7 @@
     padding: 10px 20px;
     justify-content: space-between;
   }
-  .glass-site .masthead-bar > .masthead-search {
+  .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
     display: none;
   }
   .glass-site .masthead-toggle {

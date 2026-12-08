@@ -1,0 +1,254 @@
+[
+  {
+    "name": "91springboard",
+    "src": "/partners/supplied/91springboard.png",
+    "width": 320,
+    "height": 158
+  },
+  {
+    "name": "Skill India",
+    "src": "/partners/supplied/skill-india.png",
+    "width": 100,
+    "height": 68
+  },
+  {
+    "name": "ESSCI",
+    "src": "/partners/supplied/essci.jpg",
+    "width": 2079,
+    "height": 1517
+  },
+  {
+    "name": "Amity University",
+    "src": "/partners/supplied/amity-university.png",
+    "width": 1875,
+    "height": 551
+  },
+  {
+    "name": "Aligarh Muslim University",
+    "src": "/partners/supplied/amu.png",
+    "width": 230,
+    "height": 68
+  },
+  {
+    "name": "AusIMM",
+    "src": "/partners/supplied/ausimm.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "The Bibliophile’s Point",
+    "src": "/partners/supplied/bibliophiles-point.jpg",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "CarvingBrain",
+    "src": "/partners/supplied/carvingbrain.webp",
+    "width": 640,
+    "height": 360
+  },
+  {
+    "name": "Clove Oral Care",
+    "src": "/partners/supplied/clove.webp",
+    "width": 1197,
+    "height": 552
+  },
+  {
+    "name": "Daga Label",
+    "src": "/partners/supplied/daga-label.png",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "Dainik Jagran",
+    "src": "/partners/supplied/dainik-jagran.png",
+    "width": 311,
+    "height": 162
+  },
+  {
+    "name": "University of Delhi",
+    "src": "/partners/supplied/delhi-university.png",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "name": "Delhi Police",
+    "src": "/partners/supplied/delhi-police.png",
+    "width": 1875,
+    "height": 1684
+  },
+  {
+    "name": "Elance",
+    "src": "/partners/supplied/elance.png",
+    "width": 543,
+    "height": 118
+  },
+  {
+    "name": "ESDM Skill Development",
+    "src": "/partners/supplied/esdm.png",
+    "width": 622,
+    "height": 245
+  },
+  {
+    "name": "FoSTaC",
+    "src": "/partners/supplied/fostac.png",
+    "width": 447,
+    "height": 220
+  },
+  {
+    "name": "FSSAI",
+    "src": "/partners/supplied/fssai.png",
+    "width": 637,
+    "height": 262
+  },
+  {
+    "name": "ICCS",
+    "src": "/partners/supplied/iccs.jpeg",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "IGNOU",
+    "src": "/partners/supplied/ignou.png",
+    "width": 3840,
+    "height": 2161
+  },
+  {
+    "name": "Skill Council for Green Jobs",
+    "src": "/partners/supplied/scgj.png",
+    "width": 395,
+    "height": 128
+  },
+  {
+    "name": "National Skill Development Corporation",
+    "src": "/partners/supplied/nsdc.png",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "inDrive",
+    "src": "/partners/supplied/indrive.png",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "name": "Jamia Millia Islamia",
+    "src": "/partners/supplied/jamia.png",
+    "width": 221,
+    "height": 228
+  },
+  {
+    "name": "Karam Disha Manorath Trust",
+    "src": "/partners/supplied/karam-disha.png",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "Kashish",
+    "src": "/partners/supplied/kashish.jpg",
+    "width": 1280,
+    "height": 620
+  },
+  {
+    "name": "Suryamitra",
+    "src": "/partners/supplied/suryamitra.png",
+    "width": 556,
+    "height": 100
+  },
+  {
+    "name": "Medanta",
+    "src": "/partners/supplied/medanta.png",
+    "width": 8192,
+    "height": 4608
+  },
+  {
+    "name": "Millat",
+    "src": "/partners/supplied/millat.png",
+    "width": 4158,
+    "height": 1000
+  },
+  {
+    "name": "Ministry of Human Resource Development",
+    "src": "/partners/supplied/mhrd.png",
+    "width": 343,
+    "height": 147
+  },
+  {
+    "name": "Ministry of Skill Development and Entrepreneurship",
+    "src": "/partners/supplied/msde.png",
+    "width": 1977,
+    "height": 719
+  },
+  {
+    "name": "National Anti Crime & Human Rights Council of India",
+    "src": "/partners/supplied/national-anti-crime.jpg",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "NIESBUD",
+    "src": "/partners/supplied/niesbud.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "name": "The One Foundation — ROZI",
+    "src": "/partners/supplied/one-foundation.jpg",
+    "width": 224,
+    "height": 225
+  },
+  {
+    "name": "ONGC",
+    "src": "/partners/supplied/ongc.jpg",
+    "width": 1024,
+    "height": 699
+  },
+  {
+    "name": "Orphans in Need",
+    "src": "/partners/supplied/orphans-in-need.jpg",
+    "width": 1000,
+    "height": 367
+  },
+  {
+    "name": "Pidilite",
+    "src": "/partners/supplied/pidilite.png",
+    "width": 1200,
+    "height": 608
+  },
+  {
+    "name": "Pradhan Mantri Kaushal Vikas Yojana",
+    "src": "/partners/supplied/pmkvy.png",
+    "width": 281,
+    "height": 142
+  },
+  {
+    "name": "Ride for Wild",
+    "src": "/partners/supplied/ride-for-wild.jpg",
+    "width": 225,
+    "height": 225
+  },
+  {
+    "name": "Sagar Education & Charitable Trust",
+    "src": "/partners/supplied/sagar.png",
+    "width": 440,
+    "height": 365
+  },
+  {
+    "name": "YES Foundation",
+    "src": "/partners/supplied/yes-foundation.png",
+    "width": 406,
+    "height": 163
+  },
+  {
+    "name": "Feeding India by Zomato",
+    "src": "/partners/supplied/feeding-india.png",
+    "width": 486,
+    "height": 103
+  },
+  {
+    "name": "National Institute of Solar Energy",
+    "src": "/partners/supplied/nise.jpg",
+    "width": 10224,
+    "height": 7584
+  }
+]

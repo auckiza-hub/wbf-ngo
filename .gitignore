@@ -12,7 +12,6 @@
 # Generated builds and framework state
 /dist/
 /.next/
-/.vinext/
 /out/
 next-env.d.ts
 *.tsbuildinfo
@@ -32,8 +31,6 @@ yarn-error.log*
 *.pem
 
 # Checkout-local tool state
-/.wrangler/
-/.sites-runtime/
 
 # Workspace scaffolding and publication archives
 /.agents/
@@ -49,3 +46,5 @@ yarn-error.log*
 /test-results/
 /playwright-report/
 /local-access.json
+
+/.vercel/

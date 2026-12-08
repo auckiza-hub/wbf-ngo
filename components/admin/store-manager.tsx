@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { api } from "@/lib/client";
 import { money } from "@/lib/content";
+import { productImages, productImageLimit } from "@/lib/product-images";
 import { Field, Notice, Loading } from "../site/shared";
 import { useSite } from "../site/context";
 const blank = {
@@ -33,7 +34,6 @@ export function StoreManager() {
   const [query, setQuery] = useState(""),
     [filter, setFilter] = useState(""),
     [form, setForm] = useState<any>(null),
-    [employee, setEmployee] = useState(false),
     [busy, setBusy] = useState(false);
   async function load() {
     try {
@@ -51,6 +51,10 @@ export function StoreManager() {
     setError("");
     setForm({
       ...p,
+      photos: Array.from(
+        { length: productImageLimit },
+        (_, index) => productImages(p)[index] || "",
+      ),
       rupees: p.data.price ? p.data.price / 100 : "",
       sale: p.data.salePrice ? p.data.salePrice / 100 : "",
       stock: p.data.stock ?? "",
@@ -60,14 +64,36 @@ export function StoreManager() {
   function update(key: string, value: any) {
     setForm((f: any) => ({ ...f, [key]: value }));
   }
+  function setPhoto(index: number, url: string) {
+    setForm((current: any) => ({
+      ...current,
+      photos: current.photos.map((image: string, i: number) =>
+        i === index ? url : image,
+      ),
+    }));
+  }
+  function makeCover(index: number) {
+    setForm((current: any) => {
+      const photos = [...current.photos];
+      [photos[0], photos[index]] = [photos[index], photos[0]];
+      return { ...current, photos };
+    });
+  }
   async function save(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
     setError("");
     try {
-      const { rupees, sale, stock, ...payload } = form;
+      const { rupees, sale, stock, photos, ...payload } = form;
+      const images = [
+        ...new Set<string>(
+          photos.map((image: string) => image.trim()).filter(Boolean),
+        ),
+      ];
+      payload.image = images[0] || "";
       payload.data = {
         ...form.data,
+        images,
         price: Math.round(Number(rupees) * 100),
         salePrice: sale === "" ? 0 : Math.round(Number(sale) * 100),
       };
@@ -91,34 +117,25 @@ export function StoreManager() {
       setBusy(false);
     }
   }
-  async function upload(file?: File) {
-    if (!file) return;
-    setBusy(true);
+  async function upload(file?: File, index = 0) {
+    if (!file || busy) return;
     setError("");
+    if (!file.size || file.size > 8_000_000) {
+      setError("Choose a non-empty product image up to 8 MB.");
+      return;
+    }
+    if (!["image/jpeg", "image/png", "image/webp"].includes(file.type)) {
+      setError("Choose a JPG, PNG or WebP product image.");
+      return;
+    }
+    setBusy(true);
     try {
       const data = new FormData();
       data.set("file", file);
       data.set("alt", form.title || "Product photograph");
       data.set("visibility", "public");
       const result = await api("media", "POST", data);
-      update("image", result.url);
-    } catch (e: any) {
-      setError(e.message);
-    } finally {
-      setBusy(false);
-    }
-  }
-  async function createEmployee(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(e.currentTarget));
-    setBusy(true);
-    setError("");
-    try {
-      await api("admin/users", "POST", { ...data, role: "store_employee" });
-      setEmployee(false);
-      setMessage(
-        "Store employee created. Share the sign-in email and password privately. Their account can manage product listings only.",
-      );
+      setPhoto(index, result.url);
     } catch (e: any) {
       setError(e.message);
     } finally {
@@ -137,19 +154,13 @@ export function StoreManager() {
           <Plus size={17} /> Add product
         </button>
         {user.roles?.includes("admin") && (
-          <button
-            className="button secondary"
-            onClick={() => {
-              setEmployee(true);
-              setError("");
-            }}
-          >
-            <Users size={17} /> Create store employee
-          </button>
+          <a className="button secondary" href="/admin/employees/">
+            <Users size={17} /> Manage employees
+          </a>
         )}
         {user.permissions.includes("donations") && (
           <a className="button secondary" href="/admin/store/">
-            Product inquiries
+            Store orders
           </a>
         )}
         <a
@@ -176,7 +187,7 @@ export function StoreManager() {
           Drafts
         </span>
       </div>
-      {error && !form && !employee && <Notice error>{error}</Notice>}
+      {error && !form && <Notice error>{error}</Notice>}
       {message && <Notice>{message}</Notice>}
       <div className="store-management-filters">
         <label>
@@ -367,27 +378,95 @@ export function StoreManager() {
                   onChange={(e) => update("body", e.target.value)}
                 />
               </Field>
-              <div className="product-upload">
-                {form.image && <img src={form.image} alt="Product preview" />}
-                <div>
-                  <label className="upload-product-label">
-                    <Upload size={18} /> Upload product image
-                    <input
-                      aria-label="Upload product image"
-                      type="file"
-                      accept="image/jpeg,image/png,image/webp"
-                      disabled={busy}
-                      onChange={(e) => upload(e.target.files?.[0])}
-                    />
-                  </label>
-                  <small>JPEG, PNG or WebP · up to 8 MB</small>
-                  <Field
-                    label="Or image URL"
-                    value={form.image}
-                    onChange={(e: any) => update("image", e.target.value)}
-                  />
+              <section
+                className="product-image-editor"
+                aria-label="Product photos"
+              >
+                <h3>Product photos</h3>
+                <p>
+                  Add up to 4 photos. The main photo appears in the store
+                  listing. JPG, PNG or WebP · up to 8 MB each.
+                </p>
+                <div className="product-image-slots">
+                  {form.photos.map((image: string, index: number) => (
+                    <div className="product-image-slot" key={index}>
+                      <strong>
+                        {index === 0 ? "Main photo" : `Photo ${index + 1}`}
+                      </strong>
+                      {image ? (
+                        <img
+                          src={image}
+                          alt={
+                            index === 0
+                              ? "Product preview"
+                              : `Product photo ${index + 1} preview`
+                          }
+                        />
+                      ) : (
+                        <div className="product-image-empty">
+                          <Package size={32} aria-hidden="true" />
+                          <span>No photo added</span>
+                        </div>
+                      )}
+                      <label className="upload-product-label">
+                        <Upload size={16} />{" "}
+                        {image ? "Replace photo" : "Upload photo"}
+                        <input
+                          aria-label={
+                            index === 0
+                              ? "Upload product image"
+                              : `Upload product image ${index + 1}`
+                          }
+                          type="file"
+                          accept="image/jpeg,image/png,image/webp"
+                          disabled={busy}
+                          onChange={(event) => {
+                            const file = event.target.files?.[0];
+                            event.target.value = "";
+                            void upload(file, index);
+                          }}
+                        />
+                      </label>
+                      <Field
+                        label={
+                          index === 0
+                            ? "Or image URL"
+                            : `Photo ${index + 1} URL`
+                        }
+                        value={image}
+                        disabled={busy}
+                        onChange={(
+                          event: React.ChangeEvent<HTMLInputElement>,
+                        ) => setPhoto(index, event.target.value)}
+                      />
+                      {image && (
+                        <div className="product-image-actions">
+                          {index > 0 && (
+                            <button
+                              type="button"
+                              className="button secondary small"
+                              disabled={busy}
+                              aria-label={`Make photo ${index + 1} main`}
+                              onClick={() => makeCover(index)}
+                            >
+                              Make main
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            className="button secondary small"
+                            disabled={busy}
+                            aria-label={`Remove photo ${index + 1}`}
+                            onClick={() => setPhoto(index, "")}
+                          >
+                            <X size={14} /> Remove
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  ))}
                 </div>
-              </div>
+              </section>
               <div className="form-actions">
                 <button
                   type="button"
@@ -401,58 +480,6 @@ export function StoreManager() {
                   {busy ? "Saving…" : "Save product"}
                 </button>
               </div>
-            </form>
-          </div>
-        </div>
-      )}
-      {employee && (
-        <div
-          className="modal-backdrop"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Create store employee"
-        >
-          <div className="editor-modal employee-editor">
-            <div className="modal-header">
-              <h2>Create store employee</h2>
-              <button
-                className="icon-button"
-                aria-label="Close employee form"
-                disabled={busy}
-                onClick={() => setEmployee(false)}
-              >
-                <X />
-              </button>
-            </div>
-            <p>
-              This account can add, edit, publish and archive products, and
-              upload product images. Other admin sections are unavailable.
-            </p>
-            {error && <Notice error>{error}</Notice>}
-            <form onSubmit={createEmployee}>
-              <Field
-                label="Employee name"
-                name="name"
-                required
-                maxLength={100}
-              />
-              <Field label="Email address" name="email" type="email" required />
-              <Field
-                label="Password"
-                name="password"
-                type="password"
-                autoComplete="new-password"
-                required
-                minLength={12}
-                maxLength={72}
-              />
-              <p className="field-help">
-                Use at least 12 characters. The employee can change it in My
-                account.
-              </p>
-              <button className="button" disabled={busy}>
-                {busy ? "Creating…" : "Create employee"}
-              </button>
             </form>
           </div>
         </div>

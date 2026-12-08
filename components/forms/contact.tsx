@@ -31,11 +31,13 @@ export function ContactForm({
     }
   }
   return (
-    <div className="form-card">
+    <div className="form-card" id={partnership ? "partner-form" : undefined}>
       <p className="eyebrow">LET’S START A CONVERSATION</p>
-      <h2>We’d love to hear from you.</h2>
+      <h2>{partnership ? "Partner Form" : "We’d love to hear from you."}</h2>
       <p className="muted">
-        Have a question, an idea, or a little time to give?
+        {partnership
+          ? "Tell us about your organisation and how you’d like to collaborate with the foundation."
+          : "Have a question, an idea, or a little time to give?"}
       </p>
       {error && <Notice error>{error}</Notice>}
       {reference ? (

@@ -1,0 +1,88 @@
+/* A compact, shared search pill that stays visible outside the mobile menu. */
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search {
+  container: header-search / inline-size;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  min-width: 0;
+  min-height: 48px;
+  padding: 3px 6px 3px 18px;
+  border: 1px solid #dfe7d8;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 3px 14px #2543260c;
+  color: #667268;
+  backdrop-filter: none;
+}
+.glass-site .wbf-masthead .masthead-search input[name="q"] {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 8px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 13px;
+  color: #294c35;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-search input::placeholder {
+  color: #7b8279;
+  opacity: 1;
+}
+.glass-site .wbf-masthead .masthead-search .search-pill-divider {
+  height: 28px;
+  width: 1px;
+  flex: 0 0 1px;
+  margin: 0 10px;
+  background: #dce2d7;
+}
+.glass-site .wbf-masthead .masthead-search :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #718074;
+  text-decoration: none;
+}
+.glass-site .wbf-masthead .masthead-search :is(a, button):hover {
+  color: #246331;
+  background: #f0f6e9;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search:focus-within {
+  border-color: #83a969;
+  box-shadow: 0 0 0 3px #83a96922;
+}
+.glass-site .wbf-masthead .masthead-search :is(a, button):focus-visible {
+  outline: 2px solid #397c37;
+  outline-offset: -2px;
+}
+@container header-search (max-width: 280px) {
+  .glass-site .wbf-masthead .masthead-search .search-pill-divider { display: none; }
+}
+@container header-search (max-width: 220px) {
+  .glass-site .wbf-masthead .masthead-search a.search-pill-account { display: none; }
+}
+@media (max-width: 1100px) {
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    width: 100%;
+    max-width: none;
+    margin: 8px 0 0;
+  }
+  .glass-site .wbf-masthead .masthead-search input[name="q"] { font-size: 16px; }
+  .glass-site .wbf-masthead .masthead-search :is(a, button) {
+    flex-basis: 44px;
+    width: 44px;
+    min-height: 44px;
+  }
+}

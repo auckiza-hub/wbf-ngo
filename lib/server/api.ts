@@ -1,3 +1,5 @@
+import { createUploadTickets, uploadedForm, cleanupUploads } from "./uploads";
+import type { Database } from "../../db/types";
 import {
   database,
   all,
@@ -39,7 +41,15 @@ import {
   HttpError,
 } from "./security";
 import { paymentReady, razor, settle, webhook } from "./payments";
-import { contentKinds, roleNames } from "../content";
+import {
+  handleStoreCheckout,
+  storeWebhook,
+  releaseExpiredStoreStock,
+} from "./store-checkout";
+import { contentKinds, employeeRoles, studentAccessRoles } from "../content";
+import { registerRequest, manageRegistrations } from "./registrations";
+import { submitPartnership, downloadPartnerDocument } from "./partnerships";
+import { manageAppointments, requestAppointment } from "./appointments";
 const statuses = [
   "pending",
   "approved",
@@ -66,10 +76,18 @@ export async function handle(req: Request) {
       path = url.pathname.replace(/^\/api\//, "").replace(/\/$/, ""),
       method = req.method;
     const db = await database();
+    if (path === "store/payments/webhook" && method === "POST")
+      return json(await storeWebhook(db, req));
     if (path === "payments/webhook" && method === "POST")
       return json(await webhook(db, req));
     if (method !== "GET" && path !== "setup") originCheck(req);
+    if (path === "cron/uploads" && method === "GET") {
+      assert(config.CRON_SECRET?.length >= 32 && equal(req.headers.get("authorization") || "", "Bearer " + config.CRON_SECRET), "Unauthorized.", 401);
+      return json({ removed: await cleanupUploads(db) });
+    }
+    if (path === "uploads" && method === "POST") return await createUploadTickets(db, req);
     if (path === "public" && method === "GET") {
+      await releaseExpiredStoreStock(db);
       const organization = await organizationSettings(db);
       const rows = await all(
         db,
@@ -105,7 +123,7 @@ export async function handle(req: Request) {
       await db.batch([
         db
           .prepare(
-            "INSERT INTO users(id,name,email,password,verified,created_at) VALUES(?,?,?,?,1,?)",
+            "INSERT INTO users(id,name,email,password,verified,account_type,created_at) VALUES(?,?,?,?,1,'admin',?)",
           )
           .bind(id, name, em, pw, now()),
         db
@@ -115,65 +133,45 @@ export async function handle(req: Request) {
       await audit(db, id, "admin.bootstrap", id);
       return json({ ok: true }, 201);
     }
-    if (path === "auth/register" && method === "POST") {
-      await rate(db, req, "register", 6);
-      const b = await body(req);
-      const em = email(b.email),
-        name = clean(b.name, 100),
-        pw = password(b.password);
-      assert(
-        b.consent === true,
-        "Please accept the account terms and privacy notice.",
-      );
-      assert(
-        !(await first(db, "SELECT id FROM users WHERE email=?", em)),
-        "An account already uses that email. Please sign in or reset your password.",
-        409,
-      );
-      const id = uid();
-      await db.batch([
-        db
-          .prepare(
-            "INSERT INTO users(id,name,email,password,phone,created_at) VALUES(?,?,?,?,?,?)",
-          )
-          .bind(
-            id,
-            name,
-            em,
-            await hashPassword(pw),
-            String(b.phone || "").slice(0, 30),
-            now(),
-          ),
-        db
-          .prepare("INSERT INTO user_roles(id,user_id,role_id) VALUES(?,?,?)")
-          .bind(uid(), id, "member"),
-      ]);
-      await tokenEmail(db, req, { id, email: em }, "verify");
-      await audit(db, id, "auth.register", id);
-      return json(
-        {
-          ok: true,
-          message: config.RESEND_API_KEY
-            ? "Check your inbox to verify your email."
-            : "Account created. Email delivery is awaiting configuration; an administrator can verify your account.",
-        },
-        201,
-        { "Set-Cookie": await session(db, req, id) },
-      );
-    }
+    if (path === "auth/register" && method === "POST")
+      return await registerRequest(db, req);
     if (path === "auth/login" && method === "POST") {
-      const b = await body(req),
-        em = email(b.email);
+      const b = await body(req);
+      const employeeLogin =
+        b.loginType === "employee" || (!b.loginType && !!b.employeeId);
+      const identifier = employeeLogin
+        ? clean(b.employeeId, 80).trim().toUpperCase()
+        : email(b.email);
+      assert(
+        !b.loginType || ["student", "employee", "admin"].includes(b.loginType),
+        "Choose a valid sign-in type.",
+      );
       await rate(db, req, "login", 30);
-      await rate(db, req, "login:" + em, 8);
-      const u = await first(db, "SELECT * FROM users WHERE email=?", em);
+      await rate(db, req, "login:" + identifier, 8);
+      const u = await first(
+        db,
+        employeeLogin
+          ? "SELECT * FROM users WHERE employee_id=?"
+          : "SELECT * FROM users WHERE email=?",
+        identifier,
+      );
       const valid = u
         ? await checkPassword(String(b.password || ""), u.password)
         : await checkPassword(
             "invalid",
             "$2b$12$VX6nVuJFKTFPoWG9n.v93e08PdxnqbfcMqr7iOs1YPvAMmDkenFSa",
           );
-      assert(valid && u?.active, "Email or password is incorrect.", 401);
+      const correctType =
+        u &&
+        (employeeLogin
+          ? u.account_type === "employee"
+          : u.account_type !== "employee" &&
+            (!b.loginType || u.account_type === b.loginType));
+      assert(
+        valid && u?.active && correctType,
+        "Sign-in details are incorrect for this account type.",
+        401,
+      );
       await audit(db, u.id, "auth.login", u.id);
       return json({ ok: true }, 200, {
         "Set-Cookie": await session(db, req, u.id),
@@ -313,6 +311,12 @@ export async function handle(req: Request) {
         "Set-Cookie": await session(db, req, u.id),
       });
     }
+    if (path === "partnerships" && method === "POST")
+      return await submitPartnership(db, req);
+    if (path.startsWith("partner-documents/") && method === "GET")
+      return await downloadPartnerDocument(db, req, path);
+    if (path === "appointments" && method === "POST")
+      return await requestAppointment(db, req);
     if (path === "contact" && method === "POST") {
       await rate(db, req, "contact", 5);
       const b = await body(req);
@@ -617,70 +621,8 @@ export async function handle(req: Request) {
         },
       });
     }
-    if (path === "store/orders" && method === "POST") {
-      const u = await requireUser(db, req);
-      await rate(db, req, "store-order", 5);
-      const b = await body(req);
-      assert(
-        Array.isArray(b.items) && b.items.length > 0 && b.items.length <= 30,
-        "Your cart is empty or too large.",
-      );
-      const id = uid(),
-        ref = "WBF-SHOP-" + id.slice(0, 8).toUpperCase();
-      let amount = 0;
-      const items = [];
-      for (const item of b.items) {
-        assert(
-          Number.isInteger(item.quantity) &&
-            item.quantity >= 1 &&
-            item.quantity <= 20,
-          "Choose a quantity from 1 to 20.",
-        );
-        const p = await first(
-          db,
-          "SELECT * FROM content WHERE id=? AND kind='product' AND status='published'",
-          item.id,
-        );
-        assert(p, "A product is no longer available.");
-        const d = JSON.parse(p.data);
-        assert(
-          d.stock === undefined || item.quantity <= d.stock,
-          "Requested quantity exceeds available stock.",
-        );
-        const price =
-          d.salePrice && new Date(d.saleUntil).getTime() > Date.now()
-            ? d.salePrice
-            : d.price;
-        assert(
-          Number.isSafeInteger(price) && price > 0,
-          "Product price is not configured.",
-        );
-        amount += price * item.quantity;
-        items.push(
-          db
-            .prepare(
-              "INSERT INTO store_items(id,order_id,product_id,quantity,unit_amount) VALUES(?,?,?,?,?)",
-            )
-            .bind(uid(), id, p.id, item.quantity, price),
-        );
-      }
-      await db.batch([
-        db
-          .prepare(
-            "INSERT INTO store_orders(id,user_id,reference,amount,address,created_at) VALUES(?,?,?,?,?,?)",
-          )
-          .bind(id, u.id, ref, amount, clean(b.address, 1000), now()),
-        ...items,
-      ]);
-      await notify(
-        db,
-        u.id,
-        u.email,
-        "Store inquiry " + ref,
-        "Your product inquiry is saved. Availability, shipping and payment must be confirmed by the team. No payment has been taken.",
-      );
-      return json({ ok: true, reference: ref }, 201);
-    }
+    if (path.startsWith("store/"))
+      return await handleStoreCheckout(db, req, path);
     if (path === "media" && method === "POST") {
       const u = await requireUser(db, req);
       assert(
@@ -693,7 +635,9 @@ export async function handle(req: Request) {
         "Files must be smaller than 8 MB.",
         413,
       );
-      const form = await req.formData(),
+      const form = req.headers.get("content-type")?.includes("application/json")
+        ? await uploadedForm(db, req, "media", u.id)
+        : await req.formData(),
         file = form.get("file");
       assert(
         file instanceof File && file.size > 0 && file.size <= 8000000,
@@ -767,20 +711,14 @@ export async function handle(req: Request) {
       );
       assert(m, "File not found.", 404);
       if (m.visibility === "private") await requireUser(db, req, "media");
-      const object = await bucket().get(m.key);
-      assert(object, "File not found.", 404);
-      return new Response(object!.body, {
-        headers: {
-          "Content-Type": m.mime,
-          "X-Content-Type-Options": "nosniff",
-          "Content-Security-Policy": "default-src 'none'; sandbox",
-          "Content-Disposition": `${m.mime === "application/pdf" ? "attachment" : "inline"}; filename="${m.id}.${m.mime.split("/")[1]}"`,
-          "Cache-Control":
-            m.visibility === "public"
-              ? "public, max-age=3600"
-              : "private, no-store",
-        },
-      });
+      const pdfPreview = m.mime === "application/pdf" && url.searchParams.get("preview") === "1";
+      const location = await bucket().signDownload(m.key, m.mime === "application/pdf" && !pdfPreview ? `${m.id}.pdf` : undefined);
+      assert(location, "File not found.", 404);
+      return new Response(null, { status: 302, headers: {
+        Location: location,
+        "Cache-Control": "private, no-store",
+        "Referrer-Policy": "no-referrer",
+      }});
     }
     if (path.startsWith("admin")) return await admin(db, req, path, url);
     throw new HttpError(404, "This endpoint was not found.");
@@ -789,10 +727,14 @@ export async function handle(req: Request) {
   }
 }
 
-async function admin(db: D1Database, req: Request, path: string, url: URL) {
+async function admin(db: Database, req: Request, path: string, url: URL) {
   const section = path.split("/")[1] || "overview",
     id = path.split("/")[2];
   const method = req.method;
+  if (section === "appointments")
+    return await manageAppointments(db, req, id, url);
+  if (section === "registrations")
+    return await manageRegistrations(db, req, id, url);
   if (section === "overview") {
     const u = await requireUser(db, req);
     assert(u.permissions.length, "Admin access is required.", 403);
@@ -807,6 +749,11 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       result.chart = await all(
         db,
         "SELECT substr(created_at,1,7) AS month,SUM(amount) AS amount FROM donations WHERE status='paid' AND created_at>=? GROUP BY month ORDER BY month",
+        date,
+      );
+      result.recentDonations = await all(
+        db,
+        "SELECT id,name,purpose,amount,status,created_at FROM donations WHERE created_at>=? ORDER BY created_at DESC LIMIT 5",
         date,
       );
     }
@@ -827,6 +774,11 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
         db,
         "SELECT COUNT(*) AS total FROM content WHERE status='published'",
       );
+    if (u.permissions.includes("products"))
+      result.products = await first(
+        db,
+        "SELECT COUNT(*) AS total,COALESCE(SUM(CASE WHEN status='published' THEN 1 ELSE 0 END),0) AS published,COALESCE(SUM(CASE WHEN status='draft' THEN 1 ELSE 0 END),0) AS draft,COALESCE(SUM(CASE WHEN status='archived' THEN 1 ELSE 0 END),0) AS archived FROM content WHERE kind='product'",
+      );
     if (u.permissions.includes("audit"))
       result.activity = await all(
         db,
@@ -836,6 +788,12 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
   }
   const permission = section === "store" ? "donations" : section;
   const u = await requireUser(db, req, permission);
+  if (["users", "settings"].includes(section))
+    assert(
+      u.account_type === "admin" && u.roles.includes("admin"),
+      "Only an administrator can manage accounts and permissions.",
+      403,
+    );
   if (section === "settings") {
     if (method === "GET")
       return json({
@@ -859,8 +817,8 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
           "Store employee access is fixed to product listings.",
         );
         assert(
-          roleNames.includes(b.role) && b.role !== "admin",
-          "The administrator role cannot be changed.",
+          employeeRoles.includes(b.role),
+          "Only employee work permissions can be configured. Student and administrator base roles are fixed.",
         );
         assert(
           Array.isArray(b.permissions) &&
@@ -872,10 +830,6 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
                 "applications",
                 "donations",
                 "inbox",
-                "users",
-                "settings",
-                "audit",
-                "notifications",
               ].includes(p),
             ),
           "Invalid permissions.",
@@ -937,7 +891,10 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       403,
     );
     const b = await body(req);
-    assert(b.role === "store_employee", "Choose the store employee role.");
+    assert(
+      employeeRoles.includes(b.role),
+      "Choose a valid employee access role.",
+    );
     const em = email(b.email),
       name = clean(b.name, 100),
       pw = password(b.password);
@@ -947,21 +904,36 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       409,
     );
     const newId = uid();
+    const employeeId = "WBF-" + newId.replaceAll("-", "").toUpperCase();
     await db.batch([
       db
         .prepare(
-          "INSERT INTO users(id,name,email,password,phone,verified,active,created_at) VALUES(?,?,?,?,?,1,1,?)",
+          "INSERT INTO users(id,name,email,password,phone,verified,active,account_type,employee_id,created_at) VALUES(?,?,?,?,?,1,1,'employee',?,?)",
         )
-        .bind(newId, name, em, await hashPassword(pw), "", now()),
+        .bind(
+          newId,
+          name,
+          em,
+          await hashPassword(pw),
+          String(b.phone || "").slice(0, 30),
+          employeeId,
+          now(),
+        ),
       db
         .prepare("INSERT INTO user_roles(id,user_id,role_id) VALUES(?,?,?)")
-        .bind(uid(), newId, "store_employee"),
+        .bind(uid(), newId, b.role),
     ]);
-    await audit(db, u.id, "staff.create", newId, "store_employee");
-    return json({ id: newId }, 201);
+    await audit(db, u.id, "staff.create", newId, b.role);
+    return json({ id: newId, employeeId }, 201);
   }
   if (section === "content" || section === "products") {
     const productsOnly = section === "products";
+    if (id && ["PATCH", "DELETE"].includes(method)) {
+      const target = await first(db, "SELECT data FROM content WHERE id=?", id);
+      if (target && JSON.parse(target.data || "{}").adminDownload === true)
+        assert(u.account_type === "admin" && u.roles.includes("admin"),
+          "Only an administrator can manage Downloads.", 403);
+    }
     if (productsOnly && id) {
       const target = await first(db, "SELECT kind FROM content WHERE id=?", id);
       assert(target?.kind === "product", "Product not found.", 404);
@@ -1012,6 +984,15 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
         "Choose draft, published or archived.",
       );
       const data = b.data || {};
+      if (data.adminDownload === true) {
+        assert(u.account_type === "admin" && u.roles.includes("admin"),
+          "Only an administrator can manage Downloads.", 403);
+        assert(["document", "report"].includes(kind), "Downloads must be documents or reports.");
+        const mediaId = /^\/api\/media\/([a-f0-9-]{36})$/.exec(String(data.url || ""))?.[1];
+        const media = mediaId ? await first(db, "SELECT visibility,mime FROM media WHERE id=?", mediaId) : null;
+        assert(media?.visibility === "public", "Upload a public file before saving a download.");
+        data.fileType = ({ "application/pdf": "PDF", "image/jpeg": "JPG", "image/png": "PNG", "image/webp": "WEBP" } as Record<string, string>)[media.mime] || "FILE";
+      }
       assert(JSON.stringify(data).length < 20000, "Content details too long.");
       if (kind === "metric" && b.status === "published")
         assert(
@@ -1054,6 +1035,17 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
           "Enter a valid product price in paise.",
         );
       if (kind === "product") {
+        if (data.images !== undefined) {
+          assert(Array.isArray(data.images) && data.images.length <= 4,
+            "Add up to 4 product photos.");
+          const images = [...new Set([
+            ...(b.image ? [safeUrl(b.image, false)] : []),
+            ...data.images.map((image: unknown) => safeUrl(image, false)),
+          ])];
+          assert(images.length <= 4, "Add up to 4 product photos including the main photo.");
+          data.images = images;
+          b.image = images[0] || "";
+        }
         assert(
           data.salePrice === undefined ||
             data.salePrice === null ||
@@ -1166,10 +1158,12 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       to = url.searchParams.get("to");
     let where = "1=1";
     const values: any[] = [];
+    if (section === "users" && url.searchParams.get("staff") === "1")
+      where += " AND account_type='employee'";
     const searchCols: Record<string, string[]> = {
       applications: ["name", "email", "reference"],
       donations: ["name", "email", "purpose"],
-      users: ["name", "email"],
+      users: ["name", "email", "employee_id"],
       inbox: ["name", "email", "subject"],
       audit: ["action", "target"],
       media: ["name", "alt"],
@@ -1210,7 +1204,7 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
     }
     const columns =
       section === "users"
-        ? "id,name,email,phone,verified,active,created_at"
+        ? "id,name,email,phone,verified,active,account_type,employee_id,created_at,(SELECT kind FROM registration_requests WHERE user_id=users.id) AS registration_kind,(SELECT status FROM registration_requests WHERE user_id=users.id) AS registration_status,(SELECT MAX(created_at) FROM audit_logs WHERE user_id=users.id AND action='auth.login') AS last_login_at"
         : section === "notifications"
           ? "id,email,subject,status,attempts,created_at"
           : "*";
@@ -1351,8 +1345,34 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       );
     } else if (section === "store") {
       assert(
-        ["inquiry", "contacted", "cancelled", "fulfilled"].includes(b.status),
+        [
+          "processing",
+          "shipped",
+          "delivered",
+          "fulfilled",
+          "cancelled",
+        ].includes(b.status),
         "Invalid store status.",
+      );
+      const order = await first(
+        db,
+        "SELECT status FROM store_orders WHERE id=?",
+        id,
+      );
+      assert(order, "Order not found.", 404);
+      const transitions: Record<string, string[]> = {
+        paid: ["processing", "shipped", "delivered", "fulfilled"],
+        processing: ["shipped", "delivered", "fulfilled"],
+        shipped: ["delivered", "fulfilled"],
+        delivered: ["fulfilled"],
+        payment_pending: ["cancelled"],
+        inquiry: ["cancelled"],
+        contacted: ["cancelled"],
+      };
+      assert(
+        order.status === b.status ||
+          transitions[order.status]?.includes(b.status),
+        "This order cannot move to that status. Only verified paid orders can be fulfilled.",
       );
       await run(
         db,
@@ -1365,30 +1385,75 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
         id !== u.id,
         "Use your profile to edit your own account. Administrator access cannot be self-revoked.",
       );
-      assert(roleNames.includes(b.role), "Invalid role.");
-      const isAdmin = await first(
+      const target = await first(
         db,
-        "SELECT id FROM user_roles WHERE user_id=? AND role_id='admin'",
+        "SELECT account_type FROM users WHERE id=?",
         id,
       );
-      if (isAdmin && (b.role !== "admin" || !b.active)) {
-        const admins = await first(
-          db,
-          "SELECT COUNT(*) AS count FROM user_roles ur JOIN users u ON u.id=ur.user_id WHERE ur.role_id='admin' AND u.active=1",
+      assert(target, "Account not found.", 404);
+      const registration = await first(
+        db,
+        "SELECT status FROM registration_requests WHERE user_id=?",
+        id,
+      );
+      assert(
+        !registration || registration.status === "approved",
+        "Review this pending or rejected account in Registrations first.",
+      );
+      assert(
+        typeof b.active === "boolean" && typeof b.verified === "boolean",
+        "Choose account and verification status.",
+      );
+      assert(
+        !b.account_type || b.account_type === target.account_type,
+        "Account base type cannot be changed.",
+      );
+      let assigned: string[];
+      if (target.account_type === "student") {
+        assert(
+          !b.role || b.role === "student",
+          "Student stays Student. Grant additional access on the same account.",
         );
         assert(
-          admins.count > 1,
-          "At least one active administrator must remain.",
+          Array.isArray(b.access) &&
+            b.access.every((r: any) => studentAccessRoles.includes(r)),
+          "Choose only allowed student access.",
         );
+        assigned = [...new Set(b.access)] as string[];
+      } else if (target.account_type === "employee") {
+        assert(employeeRoles.includes(b.role), "Choose an employee work role.");
+        assigned = [b.role];
+      } else {
+        assert(
+          b.role === "admin",
+          "Administrator base role cannot be changed.",
+        );
+        if (!b.active) {
+          const admins = await first(
+            db,
+            "SELECT COUNT(*) AS count FROM users WHERE account_type='admin' AND active=1",
+          );
+          assert(
+            admins.count > 1,
+            "At least one active administrator must remain.",
+          );
+        }
+        assigned = ["admin"];
       }
       await db.batch([
         db
           .prepare("UPDATE users SET active=?,verified=? WHERE id=?")
           .bind(b.active ? 1 : 0, b.verified ? 1 : 0, id),
-        db.prepare("DELETE FROM user_roles WHERE user_id=?").bind(id),
         db
-          .prepare("INSERT INTO user_roles(id,user_id,role_id) VALUES(?,?,?)")
-          .bind(uid(), id, b.role),
+          .prepare(
+            "DELETE FROM user_roles WHERE user_id=? AND role_id!='student'",
+          )
+          .bind(id),
+        ...assigned.map((role) =>
+          db
+            .prepare("INSERT INTO user_roles(id,user_id,role_id) VALUES(?,?,?)")
+            .bind(uid(), id, role),
+        ),
         db.prepare("DELETE FROM sessions WHERE user_id=?").bind(id),
       ]);
     } else if (section === "media") {
@@ -1405,7 +1470,7 @@ async function admin(db: D1Database, req: Request, path: string, url: URL) {
       u.id,
       section + ".update",
       id,
-      JSON.stringify({ status: b.status, role: b.role }),
+      JSON.stringify({ status: b.status, role: b.role, access: b.access }),
     );
     return json({ ok: true });
   }

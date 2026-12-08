@@ -1,5 +1,7 @@
 "use client";
 import { useState } from "react";
+import { CoreTeam } from "./core-team";
+import { ProfileContent, ProfileArchive, ProfilePublicationLink, ProfilePhotoCollection } from "./profile-content";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -21,7 +23,18 @@ import {
   FileText,
   X,
 } from "lucide-react";
+import { RealisticIcon, type RealisticIconName } from "./realistic-icons";
 import { useSite } from "./context";
+import { ThematicNavigation } from "./thematic-pages";
+import { ImpactPoster, ImpactContext, ImpactResources } from "./impact-pages";
+import { EventPoster, EventGuide } from "./event-pages";
+import { eventPages, eventMatchesView, type EventTopic } from "@/lib/event-pages";
+import { MediaPoster, MediaGuide } from "./media-pages";
+import { mediaPages, type MediaTopic } from "@/lib/media-pages";
+import { ResourcePoster, ResourceGuide } from "./resource-pages";
+import { resourcePages } from "@/lib/resource-pages";
+import { InvolvementPoster, InvolvementGuide } from "./involvement-pages";
+import { involvementPages } from "@/lib/involvement-pages";
 import {
   PageHero,
   SectionTitle,
@@ -33,154 +46,138 @@ import {
   ContactDetails,
   Notice,
 } from "./shared";
+import { foundationMission, foundationVision } from "@/lib/about-content";
+import { LegalPage } from "./legal-page";
+import {
+  AboutValues,
+  AboutWork,
+  AboutCredentials,
+  AboutPeople,
+} from "./about-details";
+import { FoundationPoster } from "./foundation-pages";
+import { governancePages } from "@/lib/governance-pages";
 import { ContactForm } from "../forms/contact";
+import { PartnerApplication } from "../forms/partner-application";
 import { ApplicationForm } from "../forms/application";
-import { niceDate, contentPath, type Entry, routeTitles } from "@/lib/content";
-export function About() {
-  const { organization: o } = useSite();
+import {
+  niceDate,
+  contentPath,
+  type Entry,
+  routeTitles,
+} from "@/lib/content";
+export function Governance() {
   return (
     <>
-      <section className="about-banner" aria-labelledby="our-story-title">
-        <img
-          className="about-banner-photo"
-          src="/images/about-community-banner.png"
-          width={2048}
-          height={768}
-          alt="Children and a volunteer gathered for a community activity"
-          fetchPriority="high"
-        />
-        <div className="about-banner-inner container">
-          <div className="about-banner-copy">
-            <h1 id="our-story-title">
-              People at the heart <span>of change.</span>
-            </h1>
-            <p className="about-banner-description">
-              A shared belief in dignity. A commitment to work alongside
-              communities.
-            </p>
-            <a className="button light about-banner-link" href="#our-purpose">
-              Explore our story <ArrowRight size={17} aria-hidden="true" />
+      <PageHero
+        eyebrow="GOVERNANCE & ACCOUNTABILITY"
+        title="Governance"
+        description="Strategic direction, transparent systems and accountability across the foundation’s work."
+        compact
+      />
+      <section
+        className="section container governance-grid"
+        aria-label="Governance framework"
+      >
+        {governancePages.map(({ id, title, summary, href }, index) => (
+          <article
+            className="governance-card"
+            id={id}
+            key={id}
+            aria-labelledby={`${id}-title`}
+          >
+            <span className="governance-number" aria-hidden="true">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <h2 id={`${id}-title`}>{title}</h2>
+            <p>{summary}</p>
+            <a className="text-link governance-topic-link" href={href} aria-label={`Explore ${title}`}>
+              Explore topic <ArrowUpRight size={18} aria-hidden="true" />
             </a>
-          </div>
-        </div>
+          </article>
+        ))}
       </section>
-      <section id="our-purpose" className="about-purpose-section">
-        <div className="container intro-section about-purpose-grid">
-          <div className="intro-copy">
-            <p className="eyebrow">
-              ROOTED IN PURPOSE <span />
-            </p>
-            <h2>
-              Opportunity grows
-              <br />
-              when we grow <em>together.</em>
-            </h2>
-            <p className="lead">{o.about}</p>
+      <section className="section container tight-top">
+        <ButtonLink href="/resources/" secondary>
+          View published documents
+        </ButtonLink>
+      </section>
+    </>
+  );
+}
+export function About() {
+  return (
+    <>
+      <FoundationPoster topic="about" />
+      <section id="our-purpose" className="about-overview" aria-labelledby="about-overview-title">
+        <div className="container about-overview-grid">
+          <div className="about-overview-copy">
+            <h2 id="about-overview-title">About WBF</h2>
             <p>
-              Our work brings education, health, livelihoods, rights, and the
-              environment into one connected view of well-being. People and
-              their priorities remain at the centre.
+              Well Being Foundation is a non-governmental, non-profit
+              organisation working alongside underserved communities to improve
+              access to education, healthcare, skills and essential support.
+            </p>
+            <p>
+              We believe that education can change lives and open doors to
+              opportunity. By connecting individuals and families with practical
+              resources, training and care, we help them build greater
+              independence and a more secure future.
+            </p>
+            <p>
+              Our work brings education, health, women’s empowerment,
+              livelihoods, rights, sports, culture and the environment into one
+              connected view of well-being. We listen to local priorities and
+              work with communities, volunteers and institutions to turn shared
+              goals into action.
             </p>
             <p className="field-help">
-              {o.registration}{" "}
-              <a
-                href="https://wbfngo.org/about/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                View source ↗
-              </a>
+              Registered on 1 June 2015 · Registration No. 1018
             </p>
             <ButtonLink href="/profile/">
-              Read our organization profile
+              Know More
             </ButtonLink>
+            <nav
+              className="about-quick-links"
+              aria-label="Explore the foundation"
+            >
+              <a href="/our-team/">Meet the team</a>
+              <a href="/our-approach/">Our approach</a>
+              <a href="/our-impact/">Our impact</a>
+            </nav>
           </div>
-          <div className="about-purpose-art">
-            <img
-              src="/images/women-skill-training.jpeg"
-              alt="Women practising sewing at a WBF skills session"
-              loading="lazy"
-            />
+          <div id="mission-vision" className="about-overview-purpose" role="group" aria-label="Mission and vision">
+            <article className="about-overview-vision">
+              <h3>Vision</h3>
+              <p>{foundationVision}</p>
+            </article>
+            <article className="about-overview-mission">
+              <h3>Mission</h3>
+              <p>{foundationMission}</p>
+            </article>
           </div>
         </div>
       </section>
-      <section className="values-band about-purpose-values">
-        <div className="container values-grid">
-          {[
-            [Leaf, "Our mission", o.mission],
-            [BookOpen, "Our vision", o.vision],
-            [
-              HeartHandshake,
-              "Our values",
-              "Dignity, inclusion, participation, collaboration and care for our shared future.",
-            ],
-          ].map(([Icon, title, text]: any) => (
-            <div key={title}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </div>
-          ))}
-        </div>
+      <section className="container about-overview-commitment" aria-labelledby="about-commitment-title">
+        <h3 id="about-commitment-title">Our commitment</h3>
+        <p>Practical support today. Greater opportunity tomorrow. We aim to build trust through community participation, responsible use of resources and a clearer journey from support to outcome.</p>
       </section>
-      <section
-        className="about-journey-section"
-        aria-labelledby="about-journey-heading"
-      >
-        <div className="container">
-          <div className="about-journey-heading">
-            <p className="eyebrow">
-              LOOKING BACK. MOVING FORWARD. <span />
-            </p>
-            <h2 id="about-journey-heading">
-              A foundation built
-              <br />
-              on <em>participation.</em>
-            </h2>
-          </div>
-          <ol className="about-journey-milestones">
-            {[
-              {
-                date: "2015",
-                title: "A formal beginning",
-                text: "The foundation publishes its registration date as 1 June 2015.",
-                Icon: BookOpen,
-              },
-              {
-                date: "Today",
-                title: "Connected areas of work",
-                text: "Eight focus areas connect learning, well-being and sustainable development.",
-                Icon: Sprout,
-              },
-              {
-                date: "Together",
-                title: "The next chapter",
-                text: "Volunteers, communities and partners help shape what comes next.",
-                Icon: Users,
-              },
-            ].map(({ date, title, text, Icon }) => (
-              <li key={date}>
-                <span className="journey-dot" aria-hidden="true" />
-                <p className="journey-date">{date}</p>
-
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
+      <ProfileContent page="about" />
+      <AboutValues />
+      <AboutWork />
+      <AboutPeople />
+      <AboutCredentials />
       <CTABand />
     </>
   );
 }
-export function Work() {
+export function Work({ showThematicNavigation = true }: { showThematicNavigation?: boolean }) {
   const { content } = useSite();
   return (
     <>
       <PageHero
-        eyebrow="OUR WORK"
+        eyebrow="THEMATIC AREAS"
         title="Many ways to make a difference."
-        description="Eight connected focus areas. Practical action. People at the centre."
+        description="Connected thematic areas. Practical action. People at the centre."
         image="/images/education.jpg"
         imageAlt="Students learning in a classroom — illustrative photograph"
       >
@@ -193,6 +190,7 @@ export function Work() {
           Explore Our Work <ArrowRight size={18} aria-hidden="true" />
         </a>
       </PageHero>
+      {showThematicNavigation && <ThematicNavigation />}
       <section
         className="section work-focus-areas"
         id="work-focus-areas"
@@ -224,12 +222,29 @@ export function Work() {
 export function Approach() {
   return (
     <>
-      <PageHero
-        eyebrow="OUR APPROACH"
-        title="With people. For lasting change."
-        description="Listen first. Build together. Learn as we go."
-        image="/images/community.jpg"
-      />
+      <section className="approach-banner" aria-labelledby="approach-title">
+        <h1 id="approach-title" className="approach-banner-title">
+          Our Approach
+        </h1>
+        <img
+          src="/images/our-approach-banner.png"
+          alt="A woman and children sharing a conversation"
+          width={2048}
+          height={768}
+          fetchPriority="high"
+        />
+      </section>
+      <div className="approach-intro container">
+        <nav className="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Our Approach</span>
+        </nav>
+        <div className="approach-intro-copy">
+          <h2>With people. For lasting change.</h2>
+          <p>Listen first. Build together. Learn as we go.</p>
+        </div>
+      </div>
       <section className="section container approach-layout">
         <div>
           <p className="eyebrow">COMMUNITY COMES FIRST</p>
@@ -278,6 +293,7 @@ export function Approach() {
           ))}
         </div>
       </section>
+      <ProfileContent page="our-approach" />
       <CTABand />
     </>
   );
@@ -288,12 +304,9 @@ export function Impact() {
     reports = content.filter((x) => x.kind === "report");
   return (
     <>
-      <PageHero
-        eyebrow="OUR IMPACT"
-        title="People. Progress. Possibility."
-        description="Looking at the work through the communities it serves, and the evidence behind it."
-        image="/images/environment.jpg"
-      />
+      <ImpactPoster topic="our-impact" />
+      <ImpactContext />
+      <ProfileContent page="our-impact" />
       <section className="section container">
         <SectionTitle
           label="ACCOUNTABILITY MATTERS"
@@ -319,9 +332,9 @@ export function Impact() {
             <div>
               <h3>Evidence before numbers.</h3>
               <p>
-                The reference website’s headline figures are inconsistent. We’re
-                reserving this space for dated, sourced impact measures approved
-                by the foundation.
+                Impact measures will appear here once they are published by the
+                foundation. Contact the team for information about a particular
+                programme, location or reporting period.
               </p>
             </div>
             <a className="text-link" href="/contact/">
@@ -344,15 +357,15 @@ export function Impact() {
           <SectionTitle
             label="OPEN & ACCOUNTABLE"
             title="Reports & publications."
-            link="All resources"
-            href="/resources/"
+            link="Explore impact reports"
+            href="/impact-reports/"
           />
           {reports.length ? (
             <DocumentList items={reports} />
           ) : (
             <Empty
               title="Reports will be published here"
-              text="No annual or financial reports were available in the reference’s report listings at the time of review."
+              text="Published reports will appear here when available. Contact the foundation to request information about its work."
               href="/contact/"
               label="Request a report"
             />
@@ -362,80 +375,45 @@ export function Impact() {
     </>
   );
 }
-export function Team() {
+export function ImpactReports() {
   const { content } = useSite();
-  const [group, setGroup] = useState("All");
-  const people = content.filter((x) => x.kind === "team"),
-    groups = ["All", ...new Set(people.map((x) => x.data.group || "Team"))];
-  return (
-    <>
-      <PageHero
-        eyebrow="OUR PEOPLE"
-        title="Purpose brings us together."
-        description="Meet the people listed by the foundation, working together for a more inclusive future."
-        image="/images/volunteering.jpg"
-      />
-      <section className="section container">
-        <div className="filter-tabs">
-          {groups.map((g) => (
-            <button
-              className={g === group ? "active" : ""}
-              onClick={() => setGroup(g)}
-              key={g}
-            >
-              {g}
-            </button>
-          ))}
-        </div>
-        <div className="team-grid">
-          {people
-            .filter(
-              (p) => group === "All" || (p.data.group || "Team") === group,
-            )
-            .map((p) => (
-              <article className="team-card" key={p.id}>
-                {p.image ? (
-                  <img src={p.image} alt={p.title} />
-                ) : (
-                  <div className="team-monogram">
-                    <span>
-                      {p.title
-                        .split(" ")
-                        .map((n) => n[0])
-                        .join("")}
-                    </span>
-                  </div>
-                )}
-                <div>
-                  <h3>{p.title}</h3>
-                  <p>{p.summary}</p>
-                  {p.body && <p>{p.body}</p>}
-                  {p.data.url && (
-                    <a href={p.data.url} target="_blank" rel="noreferrer">
-                      View profile ↗
-                    </a>
-                  )}
-                </div>
-              </article>
-            ))}
-        </div>
-        <p className="field-help">
-          Names and roles reflect the{" "}
-          <a
-            href="https://wbfngo.org/our-team/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            public WBF team page
-          </a>
-          . Portraits are withheld where reuse permission is unavailable.
-        </p>
-      </section>
-      <CTABand />
-    </>
-  );
+  const reports = content.filter((item) => item.kind === "report");
+  return <>
+    <ImpactPoster topic="impact-reports" />
+    <section className="section container impact-publications" aria-labelledby="impact-publications-title">
+      <p className="eyebrow">FROM THE FOUNDATION</p>
+      <h2 id="impact-publications-title">Published reports.</h2>
+      <p className="muted">Browse available reports for programme information, annual updates and supporting evidence. Each document opens in a new tab.</p>
+      {reports.length ? <DocumentList items={reports} /> : <Empty title="No reports published yet" text="Reports will appear here once the foundation publishes them. For a specific programme or reporting period, contact the team." href="/contact/" label="Request a report" />}
+    </section>
+    <div className="container"><ProfilePublicationLink /></div>
+    <div className="foundation-band impact-reading-band"><ImpactContext reports /></div>
+    <ImpactResources />
+    <section className="section container foundation-contact-strip">
+      <div><h2>Looking for a particular report?</h2><p>Share the programme, year or information you need with the foundation.</p></div>
+      <ButtonLink href="/contact/">Request information</ButtonLink>
+    </section>
+  </>;
 }
+export function Team() {
+  return <CoreTeam />;
+}
+
 export function Involved({ internships = false }: { internships?: boolean }) {
+  if (internships) {
+    const topic = involvementPages.find((item) => item.id === "internships")!;
+    return <>
+      <InvolvementPoster topic="internships" />
+      <section className="section container involvement-application-intro">
+        <SectionTitle label="YOUR LEARNING JOURNEY" title="Tell us what you would like to learn." description={topic.introduction} />
+        <div className="foundation-contact-strip">
+          <div><h2>Ready to express your interest?</h2><p>The application covers your details, interests, skills, availability and motivation. You can review your answers before submitting.</p></div>
+          <ButtonLink href="/internships/apply/">Apply for an internship</ButtonLink>
+        </div>
+      </section>
+      <InvolvementGuide topic="internships" />
+    </>;
+  }
   return (
     <>
       <PageHero
@@ -450,34 +428,36 @@ export function Involved({ internships = false }: { internships?: boolean }) {
       />
       <section className="section container">
         <div className="opportunity-grid">
-          {[
+          {(
             [
-              HeartHandshake,
-              "Volunteer",
-              "Offer your time and skills to community-focused work.",
-              "/become-a-volunteer/",
-            ],
-            [
-              BookOpen,
-              "Internships",
-              "Learn through practical experience and shared purpose.",
-              "/internships/apply/",
-            ],
-            [
-              Users,
-              "Careers",
-              "Build a career connected to people and possibility.",
-              "/careers/",
-            ],
-            [
-              Leaf,
-              "Partner with us",
-              "Explore a thoughtful collaboration with your organization.",
-              "/csr-partnerships/",
-            ],
-          ].map(([Icon, title, text, href]: any) => (
+              [
+                "handshake",
+                "Volunteer",
+                "Offer your time and skills to community-focused work.",
+                "/become-a-volunteer/",
+              ],
+              [
+                "book-open",
+                "Internships",
+                "Learn through practical experience and shared purpose.",
+                "/internships/apply/",
+              ],
+              [
+                "users",
+                "Careers",
+                "Build a career connected to people and possibility.",
+                "/careers/",
+              ],
+              [
+                "leaf",
+                "Partner with us",
+                "Explore a thoughtful collaboration with your organization.",
+                "/csr-partnerships/",
+              ],
+            ] as [RealisticIconName, string, string, string][]
+          ).map(([icon, title, text, href]) => (
             <a className="opportunity-card" href={href} key={title}>
-              <Icon size={32} strokeWidth={1.3} />
+              <RealisticIcon name={icon} size={34} />
               <h2>{title}</h2>
               <p>{text}</p>
               <span className="text-link">
@@ -491,7 +471,79 @@ export function Involved({ internships = false }: { internships?: boolean }) {
     </>
   );
 }
+export function Apprenticeship() {
+  const { user } = useSite();
+  return (
+    <>
+      <InvolvementPoster topic="apprenticeship" />
+      <section className="section container narrow">
+        <h2>
+          {user
+            ? "Continue with your existing account."
+            : "Register your interest."}
+        </h2>
+        <p className="lead">
+          {user
+            ? "Contact the foundation to discuss apprenticeship opportunities and access on your existing account."
+            : "Select Apprenticeship when registering. The admin team reviews your request and provides login credentials after approval."}
+        </p>
+        <ButtonLink href={user ? "/contact/" : "/register/?as=apprenticeship"}>
+          {user ? "Contact the team" : "Register for Apprenticeship"}
+        </ButtonLink>
+      </section>
+      <InvolvementGuide topic="apprenticeship" />
+    </>
+  );
+}
+export function Membership() {
+  const { user } = useSite();
+  const isMember =
+    user?.account_type === "student" && user.roles.includes("member");
+  return (
+    <>
+      <PageHero
+        eyebrow="GROW WITH OUR COMMUNITY"
+        title="Membership"
+        description="Connect with the foundation and express your interest in becoming a member."
+        compact
+      />
+      <section className="section container contact-layout">
+        <div>
+          <p className="eyebrow">YOUR NEXT STEP</p>
+          <h2>
+            {isMember
+              ? "Your Member access is active."
+              : "Become part of the community."}
+          </h2>
+          <p>
+            {isMember
+              ? "You can view your access in My Account. For membership questions or updates, contact our team using this form."
+              : "Send a membership request to our team. Admin reviews your request and can enable Member access on your existing Student account."}
+          </p>
+          <p>
+            Your base role stays Student. If you already have an account, use
+            the same login—there’s no need to sign up again.
+          </p>
+          <ButtonLink href={user ? "/user/" : "/login/"}>
+            {user ? "My account" : "Log in to your account"}
+          </ButtonLink>
+          {!user && (
+            <p style={{ marginTop: 18 }}>
+              New here?{" "}
+              <a href="/register/" style={{ textDecoration: "underline" }}>
+                Create a Student account
+              </a>
+              .
+            </p>
+          )}
+        </div>
+        <ContactForm subject="Membership request" />
+      </section>
+    </>
+  );
+}
 export function Contact({ partnership = false }: { partnership?: boolean }) {
+  if (partnership) return <PartnerApplication />;
   return (
     <>
       <PageHero
@@ -542,18 +594,53 @@ export function Contact({ partnership = false }: { partnership?: boolean }) {
           subject={partnership ? "Partnership inquiry" : ""}
         />
       </section>
+      <ProfileContent page="contact" />
     </>
   );
 }
-export function Listings({ kind }: { kind: string }) {
+export function Listings({
+  kind,
+  news = false,
+  announcements = false,
+  eventView,
+  eventTopic,
+}: {
+  kind: string;
+  news?: boolean;
+  announcements?: boolean;
+  eventView?: string;
+  eventTopic?: EventTopic;
+}) {
   const { content } = useSite();
+  const eventPage = eventTopic ? eventPages.find((item) => item.id === eventTopic) : undefined;
+  const mediaTopic: MediaTopic | undefined = kind === "post" && !announcements ? (news ? "news" : "blog") : undefined;
+  const mediaPage = mediaPages.find((item) => item.id === mediaTopic);
+  const involvementPage = involvementPages.find((item) => item.id === (kind === "job" ? "careers" : announcements ? "rfps-and-announcements" : ""));
   const [q, setQ] = useState(""),
-    [filter, setFilter] = useState(kind === "event" ? "Upcoming" : "All"),
+    [filter, setFilter] = useState(
+      kind === "event"
+        ? eventView === "past"
+          ? "Past Events"
+          : eventView === "workshops"
+            ? "Workshops"
+            : "Upcoming Events"
+        : "All",
+    ),
     [page, setPage] = useState(1);
-  const items = content.filter((x) => x.kind === kind);
+  const items = content.filter((x) => {
+    if (x.kind !== kind) return false;
+    if (kind !== "post") return true;
+    const isAnnouncement = /\b(rfps?|announcements?)\b/i.test(x.category);
+    if (announcements) return isAnnouncement;
+    if (isAnnouncement) return false;
+    const isNews = /^news$/i.test(x.category.trim());
+    return news
+      ? isNews
+      : !isNews && !/^testimonials?$/i.test(x.category.trim());
+  });
   const cats =
     kind === "event"
-      ? ["Upcoming", "Past", "All"]
+      ? ["Upcoming Events", "Workshops", "Past Events", "All"]
       : ["All", ...new Set(items.map((x) => x.category).filter(Boolean))];
   const filtered = items
     .filter((x) =>
@@ -561,50 +648,62 @@ export function Listings({ kind }: { kind: string }) {
     )
     .filter((x) =>
       kind === "event"
-        ? filter === "All" ||
-          (filter === "Upcoming"
-            ? new Date(x.data.end).getTime() >= Date.now()
-            : new Date(x.data.end).getTime() < Date.now())
+        ? eventMatchesView(x, filter)
         : filter === "All" || x.category === filter,
     )
     .sort((a, b) =>
       kind === "event"
-        ? new Date(a.data.start).getTime() - new Date(b.data.start).getTime()
+        ? (filter === "Past Events" ? -1 : 1) *
+          (new Date(a.data.start).getTime() - new Date(b.data.start).getTime())
         : 0,
     );
   const paged = filtered.slice((page - 1) * 6, page * 6);
   return (
     <>
-      <PageHero
+      {eventTopic ? <EventPoster topic={eventTopic} /> : mediaTopic ? <MediaPoster topic={mediaTopic} /> : involvementPage ? <InvolvementPoster topic={involvementPage.id} /> : <PageHero
         eyebrow={
           kind === "event"
             ? "COME TOGETHER"
             : kind === "job"
               ? "WORK WITH PURPOSE"
-              : "NEWS & STORIES"
+              : announcements
+                ? "GET INVOLVED"
+                : "MEDIA"
         }
         title={
           kind === "event"
-            ? "Make a little time for community."
+            ? filter === "All"
+              ? "Events"
+              : filter
             : kind === "job"
               ? "Meaningful work starts with you."
-              : "Stories worth sharing."
+              : announcements
+                ? "RFPs and Announcements"
+                : news
+                  ? "News"
+                  : "Blogs"
         }
         description={
           kind === "job"
             ? "Explore roles published by WBF. Confirm current availability with the team."
-            : "Ideas, activities and updates that bring our shared purpose to life."
+            : announcements
+              ? "Published requests for proposals, notices and announcements from the foundation."
+              : "Ideas, activities and updates that bring our shared purpose to life."
         }
         image={kind === "event" ? "/images/community.jpg" : undefined}
         compact={kind !== "event"}
-      />
-      <section className="section container">
+      />}
+      <section className="section container" aria-label={eventPage ? `${eventPage.title} listings` : mediaPage ? `${mediaPage.title} listings` : involvementPage ? `${involvementPage.title} listings` : undefined}>
+        {eventPage && <SectionTitle label="PUBLISHED EVENTS" title={eventPage.title} description={eventPage.introduction} />}
+        {mediaPage && <SectionTitle label="FROM THE FOUNDATION" title={mediaPage.title} description={mediaPage.introduction} />}
+        {involvementPage && <SectionTitle label="PUBLISHED OPPORTUNITIES & NOTICES" title={involvementPage.title} description={involvementPage.introduction} />}
         <div className="listing-toolbar">
-          <div className="filter-tabs">
+          {!eventTopic && <div className="filter-tabs">
             {cats.map((c) => (
               <button
                 key={c}
                 className={filter === c ? "active" : ""}
+                aria-pressed={filter === c}
                 onClick={() => {
                   setFilter(c);
                   setPage(1);
@@ -613,7 +712,7 @@ export function Listings({ kind }: { kind: string }) {
                 {c}
               </button>
             ))}
-          </div>
+          </div>}
           <label className="search-field">
             <Search size={18} />
             <input
@@ -678,8 +777,8 @@ export function Listings({ kind }: { kind: string }) {
           )
         ) : (
           <Empty
-            title="No matches yet"
-            text="Try a different search or check back for new updates."
+            title={eventPage && !q.trim() ? eventPage.emptyTitle : (mediaPage || involvementPage) && !items.length && !q.trim() ? (mediaPage || involvementPage)!.emptyTitle : "No matches yet"}
+            text={eventPage && !q.trim() ? eventPage.emptyText : (mediaPage || involvementPage) && !items.length && !q.trim() ? (mediaPage || involvementPage)!.emptyText : "Try a different search or check back for new updates."}
           />
         )}
         {filtered.length > 6 && (
@@ -699,6 +798,10 @@ export function Listings({ kind }: { kind: string }) {
           </div>
         )}
       </section>
+      {eventTopic === "past-events" && <ProfileContent page="past-events" />}
+      {eventTopic && <EventGuide topic={eventTopic} />}
+      {mediaTopic && <MediaGuide topic={mediaTopic} />}
+      {involvementPage && <InvolvementGuide topic={involvementPage.id} />}
     </>
   );
 }
@@ -728,9 +831,35 @@ export function Detail({ item }: { item: Entry }) {
                   ? "OPPORTUNITY"
                   : niceDate(item.published_at)}
           </p>
-          {item.body.split("\n\n").map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
+          {item.body.split("\n\n").map((paragraph, i) => {
+            if (program && paragraph.startsWith("### "))
+              return <h3 key={i}>{paragraph.slice(4)}</h3>;
+            if (program && paragraph.startsWith("## "))
+              return (
+                <h2
+                  key={i}
+                  id={
+                    paragraph.includes("Recognition of Prior Learning")
+                      ? "recognition-of-prior-learning"
+                      : undefined
+                  }
+                >
+                  {paragraph.slice(3)}
+                </h2>
+              );
+            if (
+              program &&
+              paragraph.split("\n").every((line) => line.startsWith("- "))
+            )
+              return (
+                <ul key={i} className="program-outcomes">
+                  {paragraph.split("\n").map((line) => (
+                    <li key={line}>{line.slice(2)}</li>
+                  ))}
+                </ul>
+              );
+            return <p key={i}>{paragraph}</p>;
+          })}
           {event && (
             <div className="event-facts">
               <p>
@@ -816,6 +945,7 @@ export function Detail({ item }: { item: Entry }) {
           )}
         </aside>
       </section>
+      {program && <ProfileContent page={`focus-areas/${item.slug}`} />}
       {apply && (
         <section className="section container tight-top">
           <ApplicationForm kind={event ? "event" : "job"} opportunity={item} />
@@ -838,6 +968,11 @@ export function Detail({ item }: { item: Entry }) {
     </>
   );
 }
+function documentTitle(document: Entry) {
+  return document.category === "Profile"
+    ? document.title.replace(/\s+2025\b/g, "")
+    : document.title;
+}
 export function DocumentList({ items }: { items: Entry[] }) {
   return (
     <div className="document-grid">
@@ -851,7 +986,7 @@ export function DocumentList({ items }: { items: Entry[] }) {
         >
           <FileText size={30} strokeWidth={1.1} />
           <div>
-            <h3>{d.title}</h3>
+            <h3>{documentTitle(d)}</h3>
             <p>{d.summary}</p>
             <small>
               {d.data.fileType || "Document"} · Opens source document
@@ -864,15 +999,18 @@ export function DocumentList({ items }: { items: Entry[] }) {
   );
 }
 const resourceLinks = [
+  ["Annual Report", "Annual updates from the foundation.", "/annual-report/"],
+  [
+    "Certificate",
+    "Certificates published by the foundation.",
+    "/certificates/",
+  ],
+  ["License", "Registrations and licensing documents.", "/license/"],
+  ["Policies", "Governance and website policies.", "/policies/"],
+  ["Testimonials", "Experiences shared by our community.", "/testimonials/"],
   ["Organization profile", "The foundation in one place.", "/profile/"],
   ["Reports", "Program and annual reporting.", "/reports/"],
   ["Financials", "Financial publications.", "/financials/"],
-  [
-    "Registrations & licenses",
-    "Documents published by the foundation.",
-    "/license/",
-  ],
-  ["Policies", "Governance and website policies.", "/policies/"],
   [
     "Tax information",
     "Source certificates and donor information.",
@@ -881,14 +1019,21 @@ const resourceLinks = [
   ["Photos", "A visual introduction to our purpose.", "/photos/"],
   ["Videos", "Stories in motion.", "/videos/"],
 ];
-export function Resources({ page }: { page: string }) {
+export function Resources({ page, sourcePage }: { page: string; sourcePage?: string }) {
   const { content, organization: o } = useSite();
+  const resourcePage = resourcePages.find((item) => item.id === page);
   let docs = content.filter(
     (x) => x.kind === "document" || x.kind === "report",
   );
   if (page === "profile") docs = docs.filter((x) => x.category === "Profile");
   if (page === "license")
     docs = docs.filter((x) => x.category === "Registration");
+  if (page === "certificates")
+    docs = docs.filter((x) =>
+      /\bcertificates?\b/i.test(`${x.title} ${x.category}`),
+    );
+  if (page === "annual-report")
+    docs = docs.filter((x) => /\bannual\b/i.test(`${x.title} ${x.category}`));
   if (page === "reports" || page === "financials")
     docs = docs.filter(
       (x) =>
@@ -927,12 +1072,13 @@ export function Resources({ page }: { page: string }) {
             />
           </div>
           <div className="profile-publications">
+            <ProfilePublicationLink />
             {docs.length ? (
               docs.map((d) => (
                 <article className="profile-publication" key={d.id}>
                   <FileText size={40} strokeWidth={1.3} aria-hidden="true" />
                   <div>
-                    <h3>{d.title}</h3>
+                    <h3>{documentTitle(d)}</h3>
                     <p>{d.summary}</p>
                     <small>
                       {d.data.fileType || "PDF"} · Opens source document
@@ -948,15 +1094,10 @@ export function Resources({ page }: { page: string }) {
                   </a>
                 </article>
               ))
-            ) : (
-              <Empty
-                title="No publications available yet"
-                href="/contact/"
-                label="Request information"
-              />
-            )}
+            ) : null}
           </div>
         </section>
+        <ProfileArchive initialPage={sourcePage} />
         <section
           className="profile-purpose"
           aria-labelledby="profile-purpose-title"
@@ -979,13 +1120,14 @@ export function Resources({ page }: { page: string }) {
     );
   return (
     <>
-      <PageHero
+      {resourcePage ? <ResourcePoster topic={resourcePage.id} /> : <PageHero
         eyebrow="RESOURCES & TRANSPARENCY"
         title={routeTitles[page] || "Resources"}
         description="A clearer view of the foundation, its work, and its publicly available information."
         compact
-      />
-      <section className="section container">
+      />}
+      <section className="section container" aria-label={resourcePage ? `${resourcePage.title} collection` : undefined}>
+        {resourcePage && <SectionTitle label={page === "testimonials" ? "PUBLISHED EXPERIENCES" : "PUBLISHED RECORDS"} title={resourcePage.title} description={resourcePage.introduction} />}
         {page === "resources" || page === "content" ? (
           <div className="resource-links">
             {resourceLinks.map(([title, text, href]) => (
@@ -1015,7 +1157,25 @@ export function Resources({ page }: { page: string }) {
                 benefit claims.
               </Notice>
             )}
-            {page === "policies" ? (
+            {page === "testimonials" ? (
+              content.some(
+                (x) => x.kind === "post" && /^testimonials?$/i.test(x.category),
+              ) ? (
+                <StoryCards
+                  items={content.filter(
+                    (x) =>
+                      x.kind === "post" && /^testimonials?$/i.test(x.category),
+                  )}
+                />
+              ) : (
+                <Empty
+                  title={resourcePage?.emptyTitle || "Community experiences, coming soon"}
+                  text={resourcePage?.emptyText || "Testimonials will appear here once they are published by the foundation."}
+                  href="/contact/"
+                  label="Share your experience"
+                />
+              )
+            ) : page === "policies" ? (
               <>
                 <Notice>
                   The source governance document links were unavailable during
@@ -1040,8 +1200,8 @@ export function Resources({ page }: { page: string }) {
               <DocumentList items={docs} />
             ) : (
               <Empty
-                title="No publications available yet"
-                text="Documents will appear here once the foundation has published them."
+                title={resourcePage?.emptyTitle || "No publications available yet"}
+                text={resourcePage?.emptyText || "Documents will appear here once the foundation has published them."}
                 href="/contact/"
                 label="Request information"
               />
@@ -1049,14 +1209,26 @@ export function Resources({ page }: { page: string }) {
           </>
         )}
       </section>
+      {["resources", "reports", "content"].includes(page) && <div className="container"><ProfilePublicationLink /></div>}
+      {resourcePage && <ResourceGuide topic={resourcePage.id} />}
     </>
   );
 }
-export function Gallery({ video = false }: { video?: boolean }) {
+export function Gallery({
+  video = false,
+  films = false,
+}: {
+  video?: boolean;
+  films?: boolean;
+}) {
   const { content } = useSite();
   const [active, setActive] = useState<Entry | null>(null);
+  const mediaTopic = films ? "films" : video ? "videos" : "photos";
+  const mediaPage = mediaPages.find((item) => item.id === mediaTopic)!;
   const published = content.filter(
-    (x) => x.kind === (video ? "video" : "gallery"),
+    (x) =>
+      x.kind === (video ? "video" : "gallery") &&
+      (!video || /^films?$/i.test(x.category.trim()) === films),
   );
   const items = published.length
     ? published
@@ -1082,26 +1254,17 @@ export function Gallery({ video = false }: { video?: boolean }) {
         );
   return (
     <>
-      <PageHero
-        eyebrow={video ? "VIDEOS" : "PHOTO GALLERY"}
-        title={
-          video ? "Stories in motion." : "A world of possibility, in pictures."
-        }
-        description={
-          video
-            ? "Published films and stories from approved sources."
-            : "A visual introduction to learning, community and shared purpose."
-        }
-        compact
-      />
-      <section className="section container">
+      <MediaPoster topic={mediaTopic} />
+      <section className="section container" aria-label={`${mediaPage.title} collection`}>
+        <SectionTitle label="EXPLORE THE COLLECTION" title={mediaPage.title} description={mediaPage.introduction} />
+        {!video && !published.length && <p className="media-illustration-note">These introductory photographs are illustrative stock images, not documented WBF activities. Published gallery photographs will appear here when available.</p>}
         {items.length ? (
           <div className="gallery-grid">
             {items.map((p) => (
               <button onClick={() => setActive(p)} key={p.id}>
                 <img
                   src={p.image || "/images/community.jpg"}
-                  alt={p.title}
+                  alt={String(p.data.alt || p.title)}
                   loading="lazy"
                 />
                 <span>
@@ -1112,11 +1275,13 @@ export function Gallery({ video = false }: { video?: boolean }) {
           </div>
         ) : (
           <Empty
-            title="Films will appear here"
-            text="No approved video embeds have been published yet."
+            title={mediaPage.emptyTitle}
+            text={mediaPage.emptyText}
           />
         )}
       </section>
+      {!video && <ProfilePhotoCollection />}
+      <MediaGuide topic={mediaTopic} />
       {active && (
         <div
           className="modal-backdrop"
@@ -1136,7 +1301,7 @@ export function Gallery({ video = false }: { video?: boolean }) {
             </button>
             <img
               src={active.image || "/images/community.jpg"}
-              alt={active.title}
+              alt={String(active.data.alt || active.title)}
             />
             <h3>{active.title}</h3>
             <p>{active.summary}</p>
@@ -1157,9 +1322,15 @@ export function Gallery({ video = false }: { video?: boolean }) {
   );
 }
 export function Utility({ page }: { page: string }) {
-  const [cleared, setCleared] = useState(false);
+  const isPrivacy = page === "privacy" || page === "privacy-policy";
   const { content } = useSite();
   const cms = content.find((x) => x.kind === "page" && x.slug === page);
+  if (isPrivacy || page === "terms" || page === "terms-and-conditions") {
+    return <LegalPage kind={isPrivacy ? "privacy" : "terms"} cmsBody={cms?.body} />;
+  }
+  if (page === "refund" || page === "refund-policy" || page === "cookies") {
+    return <LegalPage kind={page === "cookies" ? "cookies" : "refund"} cmsBody={cms?.body} />;
+  }
   const faqs = [
     [
       "How can I volunteer?",
@@ -1185,7 +1356,7 @@ export function Utility({ page }: { page: string }) {
   return (
     <>
       <PageHero
-        eyebrow="HELP & INFORMATION"
+        eyebrow={isPrivacy ? "Policy" : "HELP & INFORMATION"}
         title={routeTitles[page] || "Information"}
         compact
       />
@@ -1205,38 +1376,6 @@ export function Utility({ page }: { page: string }) {
               </details>
             ))}
           </div>
-        ) : page === "cookies" ? (
-          <article className="prose">
-            <h2>Essential storage only.</h2>
-            <p>
-              This build uses an essential session cookie for sign-in.
-              Application drafts are stored in the current browser tab; your
-              shopping cart is stored on this device. No analytics or
-              advertising cookies are installed by this application.
-            </p>
-            <p>
-              External links and checkout providers have their own privacy
-              practices.
-            </p>
-            <button
-              className="button secondary"
-              onClick={() => {
-                Object.keys(sessionStorage)
-                  .filter((k) => k.startsWith("wbf-"))
-                  .forEach((k) => sessionStorage.removeItem(k));
-                localStorage.removeItem("wbf-cart");
-                setCleared(true);
-              }}
-            >
-              Clear saved drafts and cart
-            </button>
-            {cleared && (
-              <Notice>
-                Saved application drafts and the cart have been cleared from
-                this browser.
-              </Notice>
-            )}
-          </article>
         ) : page === "accessibility" ? (
           <article className="prose">
             <h2>Designed for participation.</h2>
@@ -1256,29 +1395,7 @@ export function Utility({ page }: { page: string }) {
               organization policies require review and publication by the
               foundation.
             </Notice>
-            {page.includes("privacy") ? (
-              <>
-                <h2>Your information</h2>
-                <p>
-                  Accounts store your name, email, optional phone number and a
-                  password hash. Applications, contact messages, donation
-                  records and E-Store inquiries are saved so authorized staff can
-                  review and respond to them.
-                </p>
-                <h2>Control and access</h2>
-                <p>
-                  Members can view their own records. Administrative access is
-                  limited by server-enforced permissions. Payment card details
-                  are not stored by this application.
-                </p>
-                <h2>Questions and requests</h2>
-                <p>
-                  Contact the site operator to request access, correction or
-                  deletion. A production retention schedule must be approved
-                  before public launch.
-                </p>
-              </>
-            ) : page.includes("refund") || page === "donation-policy" ? (
+            {page.includes("refund") || page === "donation-policy" ? (
               <>
                 <h2>Donation information</h2>
                 <p>

@@ -1,0 +1,87 @@
+.glass-site:is(.is-approach, .is-team)
+  .wbf-masthead:not([data-scrolled="true"])
+  .navigation-backdrop {
+  background: linear-gradient(120deg, #174a2b, #286646);
+}
+
+:is(.approach-banner, .team-banner) {
+  position: relative;
+  overflow: hidden;
+  background: #0b3824;
+}
+
+:is(.approach-banner, .team-banner) > img {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 32vw, 520px);
+  object-fit: cover;
+  object-position: center;
+}
+
+/* The artwork contains the visible title; retain a native accessible heading. */
+:is(.approach-banner-title, .team-banner-title) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:is(.approach-intro, .team-intro) {
+  padding-block: 28px 36px;
+  border-bottom: 1px solid #235c3626;
+}
+
+:is(.approach-intro, .team-intro) .breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 20px;
+  color: #466451;
+  font-size: 13px;
+}
+
+:is(.approach-intro, .team-intro) .breadcrumbs a {
+  text-underline-offset: 4px;
+}
+
+:is(.approach-intro-copy, .team-intro-copy) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 48px;
+}
+
+.glass-site #main-content :is(.approach-intro-copy, .team-intro-copy) h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.4vw, 38px);
+  line-height: 1.2;
+}
+
+.glass-site #main-content :is(.approach-intro-copy, .team-intro-copy) p {
+  margin: 0;
+  max-width: 360px;
+  color: #466451;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  :is(.approach-banner, .team-banner) > img {
+    height: auto;
+    object-fit: contain;
+  }
+
+  :is(.approach-intro-copy, .team-intro-copy) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  :is(.approach-intro, .team-intro) {
+    padding-block: 22px 28px;
+  }
+}

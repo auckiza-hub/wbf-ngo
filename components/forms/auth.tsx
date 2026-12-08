@@ -1,37 +1,70 @@
 "use client";
 import { useState, useEffect } from "react";
-import { ArrowUpRight, Eye, EyeOff, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  Eye,
+  EyeOff,
+  ShieldCheck,
+  UserRound,
+  Mail,
+  LockKeyhole,
+  Phone,
+} from "lucide-react";
 import { api } from "@/lib/client";
-import { Brand, Field, Notice, PageHero } from "../site/shared";
+import { Field, Notice } from "../site/shared";
 import { useSite } from "../site/context";
-export function AuthForm({ mode }: { mode: string }) {
+import { registrationTypes } from "@/lib/content";
+import { PartnerLoginLayout } from "./partner-login-layout";
+export function AuthForm({
+  mode,
+  initialRegistrationType,
+  partnerLogin = false,
+}: {
+  mode: string;
+  initialRegistrationType?: string;
+  partnerLogin?: boolean;
+}) {
   const [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
     [success, setSuccess] = useState(""),
-    [show, setShow] = useState(false);
+    [show, setShow] = useState(false),
+    [showConfirm, setShowConfirm] = useState(false);
+  const [loginType, setLoginType] = useState("student");
+  const [registrationReference, setRegistrationReference] = useState("");
   const { refreshUser } = useSite();
   const [ready, setReady] = useState(false);
-  useEffect(() => setReady(true), []);
+  useEffect(() => {
+    setReady(true);
+    const type = new URLSearchParams(location.search).get("type");
+    if (
+      !partnerLogin &&
+      type &&
+      ["student", "employee", "admin"].includes(type)
+    )
+      setLoginType(type);
+  }, [partnerLogin]);
   const register = mode === "register",
     forgot = mode === "forgot-password",
     reset = mode === "reset-password",
     verify = mode === "verify-email";
   const title = register
-    ? "A little care can change a lot."
+    ? "Register"
     : forgot
-      ? "Let’s get you back in."
+      ? "Reset password"
       : reset
-        ? "A fresh start."
+        ? "New password"
         : verify
-          ? "One last step."
-          : "Welcome back.";
+          ? "Verify email"
+          : partnerLogin
+            ? "Partner Login"
+            : "Sign in";
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setError("");
     setBusy(true);
     const data = Object.fromEntries(new FormData(e.currentTarget)) as any;
     try {
-      if ((register || reset) && data.password !== data.confirm)
+      if (reset && data.password !== data.confirm)
         throw new Error("Your passwords do not match.");
       let result;
       if (verify || reset) {
@@ -52,19 +85,22 @@ export function AuthForm({ mode }: { mode: string }) {
         result = await api(
           "auth/" + (register ? "register" : forgot ? "forgot" : "login"),
           "POST",
-          { ...data, consent: data.consent === "on" },
+          { ...data, loginType, consent: data.consent === "on" },
         );
         if (forgot || register) {
           setSuccess(result.message);
+          if (register) setRegistrationReference(result.reference);
           await refreshUser();
         } else {
           const signedIn = await refreshUser();
-          const staffHome = signedIn?.permissions?.length
-            ? signedIn.permissions.length === 1 &&
-              signedIn.permissions.includes("products")
-              ? "/admin/products/"
-              : "/admin/"
-            : "/user/";
+          const staffHome =
+            signedIn?.account_type === "employee" ||
+            signedIn?.account_type === "admin"
+              ? signedIn.permissions.length === 1 &&
+                signedIn.permissions.includes("products")
+                ? "/admin/products/"
+                : "/admin/"
+              : "/user/";
           const next = new URLSearchParams(location.search).get("next");
           location.assign(
             next &&
@@ -86,152 +122,340 @@ export function AuthForm({ mode }: { mode: string }) {
       setBusy(false);
     }
   }
-  return (
-    <>
-      <PageHero
-        eyebrow={register ? "JOIN THE COMMUNITY" : "YOUR WBF ACCOUNT"}
-        title={title}
-        description="Your time. Your ideas. Your compassion. They all have a place here."
-        compact
-      />
-      <section className="auth-section">
-        <div className="auth-panel">
-          <Brand />
-          <h2>
-            {register
-              ? "Create your account"
-              : forgot
-                ? "Reset your password"
-                : reset
-                  ? "Choose a new password"
-                  : verify
-                    ? "Verify your email"
-                    : "Sign in"}
-          </h2>
-          <p className="muted">
-            {register
-              ? "Create your account and take the first step."
-              : forgot
-                ? "Enter your email to request a password reset link."
-                : verify
-                  ? "Confirm your email address to activate applications."
-                  : reset
-                    ? "Choose a strong password for your account."
-                    : "Sign in to follow your applications and contributions."}
-          </p>
-          {error && <Notice error>{error}</Notice>}
-          {success ? (
-            <div>
-              <Notice>{success}</Notice>
-              <a
-                className="button"
-                href={
-                  forgot ? "/login/" : register || verify ? "/user/" : "/login/"
-                }
-              >
-                {register || verify ? "Go to my account" : "Back to sign in"}
-                <ArrowUpRight size={17} />
-              </a>
-            </div>
-          ) : (
-            <form method="post" onSubmit={submit}>
-              {register && (
-                <Field
-                  label="Full name"
-                  name="name"
-                  autoComplete="name"
-                  required
-                  maxLength={100}
-                />
-              )}{" "}
-              {!verify && !reset && (
-                <Field
-                  label="Email address"
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  required
-                />
-              )}
-              {!verify && !forgot && (
-                <div className="password-field">
-                  <Field
-                    label={reset ? "New password" : "Password"}
-                    name="password"
-                    type={show ? "text" : "password"}
-                    autoComplete={
-                      register || reset ? "new-password" : "current-password"
-                    }
-                    required
-                    minLength={register || reset ? 12 : 1}
-                    maxLength={72}
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setShow(!show)}
-                    aria-label={show ? "Hide password" : "Show password"}
-                  >
-                    {show ? <EyeOff size={18} /> : <Eye size={18} />}
-                  </button>
-                </div>
-              )}
-              {(register || reset) && (
-                <>
-                  <small className="field-help">
-                    Use at least 12 characters.
-                  </small>
-                  <Field
-                    label="Confirm password"
-                    name="confirm"
-                    type="password"
-                    autoComplete="new-password"
-                    required
-                  />
-                </>
-              )}
-              {register && (
-                <label className="check-label">
-                  <input type="checkbox" name="consent" required />
-                  <span>
-                    I agree to the <a href="/terms/">terms</a> and{" "}
-                    <a href="/privacy/">privacy notice</a>.
-                  </span>
-                </label>
-              )}
-              {!register && !forgot && !verify && !reset && (
-                <a className="forgot-link" href="/forgot-password/">
-                  Forgot your password?
-                </a>
-              )}
-              <button className="button full" disabled={busy || !ready}>
-                {busy
-                  ? "Please wait…"
-                  : register
-                    ? "Create my account"
-                    : forgot
-                      ? "Send reset link"
-                      : verify
-                        ? "Verify my email"
-                        : reset
-                          ? "Update password"
-                          : "Sign in"}
-                <ArrowUpRight size={17} />
-              </button>
-            </form>
-          )}
-          {!success && !verify && !reset && (
-            <p className="auth-switch">
-              {register ? "Already part of the community?" : "New to WBF?"}{" "}
-              <a href={register ? "/login/" : "/register/"}>
-                {register ? "Sign in" : "Create an account"}
-              </a>
+  const panel = (
+    <div className="emerald-auth-panel">
+      <h2>{title}</h2>
+      <p className="emerald-auth-subtitle">
+        {register
+          ? "Choose how you’d like to join. Admin will review your registration and provide login credentials after approval."
+          : forgot
+            ? "We’ll send you a password reset link."
+            : reset
+              ? "Choose a strong password for your account."
+              : verify
+                ? "Activate your account to continue."
+                : partnerLogin
+                  ? "Welcome back. Sign in with the WBF account you use for your partnership."
+                  : loginType === "employee"
+                    ? "Use the Employee ID and password provided by Admin."
+                    : loginType === "admin"
+                      ? "Sign in with your authorized administrator account."
+                      : "Use your existing Student account. No new signup is needed for extra access."}
+      </p>
+      {mode === "login" && !partnerLogin && (
+        <div
+          className="auth-account-types"
+          role="group"
+          aria-label="Account type"
+        >
+          {[
+            ["student", "Student"],
+            ["employee", "Employee"],
+            ["admin", "Admin"],
+          ].map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              aria-pressed={loginType === id}
+              disabled={busy}
+              onClick={() => {
+                setLoginType(id);
+                setError("");
+                setShow(false);
+              }}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
+      {error && <Notice error>{error}</Notice>}
+      {success ? (
+        <div className="emerald-auth-success">
+          <Notice>{success}</Notice>
+          {registrationReference && (
+            <p className="registration-reference">
+              Your reference: <strong>{registrationReference}</strong>
+              <br />
+              Keep this reference for follow-up. No password is needed at this
+              stage.
             </p>
           )}
-          <div className="secure-note">
-            <ShieldCheck size={16} /> Your information is kept private.
-          </div>
+          <a
+            className="emerald-auth-submit"
+            href={
+              verify ? "/user/" : partnerLogin ? "/partner-login/" : "/login/"
+            }
+          >
+            {verify
+              ? "Go to my account"
+              : register
+                ? "Already received credentials? Log in"
+                : "Back to sign in"}
+            <ArrowRight size={20} />
+          </a>
         </div>
-      </section>
-    </>
+      ) : (
+        <form
+          method="post"
+          onSubmit={submit}
+          key={mode === "login" ? loginType : mode}
+        >
+          {register && (
+            <fieldset className="registration-types">
+              <legend>
+                Register as <span aria-hidden="true">*</span>
+              </legend>
+              {registrationTypes.map(([value, label], index) => (
+                <label key={value}>
+                  <input
+                    type="radio"
+                    name="registrationType"
+                    value={value}
+                    defaultChecked={value === initialRegistrationType}
+                    required
+                  />
+                  <span>
+                    <small>0{index + 1}</small>
+                    {label}
+                  </span>
+                </label>
+              ))}
+            </fieldset>
+          )}
+          {register && (
+            <div className="emerald-auth-field">
+              <UserRound aria-hidden="true" size={21} />
+              <Field
+                label="Full name"
+                name="name"
+                placeholder="Your name"
+                autoComplete="name"
+                required
+                maxLength={100}
+              />
+            </div>
+          )}
+          {!verify && !reset && (
+            <div className="emerald-auth-field">
+              <Mail aria-hidden="true" size={21} />
+              <Field
+                label={
+                  mode === "login" && loginType === "employee"
+                    ? "Employee ID"
+                    : "Email address"
+                }
+                name={
+                  mode === "login" && loginType === "employee"
+                    ? "employeeId"
+                    : "email"
+                }
+                placeholder={
+                  mode === "login" && loginType === "employee"
+                    ? "WBF-…"
+                    : "Your email"
+                }
+                type={
+                  mode === "login" && loginType === "employee"
+                    ? "text"
+                    : "email"
+                }
+                autoComplete={mode === "login" ? "username" : "email"}
+                required
+              />
+            </div>
+          )}
+          {register && (
+            <div className="emerald-auth-field">
+              <Phone aria-hidden="true" size={21} />
+              <Field
+                label="Phone number (optional)"
+                name="phone"
+                type="tel"
+                placeholder="Phone number (optional)"
+                autoComplete="tel"
+                maxLength={30}
+              />
+            </div>
+          )}
+          {!verify && !forgot && !register && (
+            <div className="emerald-auth-field">
+              <LockKeyhole aria-hidden="true" size={21} />
+              <Field
+                label={reset ? "New password" : "Password"}
+                name="password"
+                placeholder={
+                  register
+                    ? "Create password"
+                    : reset
+                      ? "New password"
+                      : "Your password"
+                }
+                type={show ? "text" : "password"}
+                autoComplete={
+                  register || reset ? "new-password" : "current-password"
+                }
+                required
+                minLength={register || reset ? 12 : 1}
+                maxLength={72}
+                aria-describedby={
+                  register || reset ? "password-guidance" : undefined
+                }
+              />
+              <button
+                className="emerald-password-toggle"
+                type="button"
+                onClick={() => setShow(!show)}
+                aria-label={show ? "Hide password" : "Show password"}
+                aria-pressed={show}
+              >
+                {show ? <Eye size={20} /> : <EyeOff size={20} />}
+              </button>
+            </div>
+          )}
+          {reset && (
+            <>
+              <p id="password-guidance" className="emerald-auth-help">
+                Use at least 12 characters.
+              </p>
+              <div className="emerald-auth-field">
+                <LockKeyhole aria-hidden="true" size={21} />
+                <Field
+                  label="Confirm password"
+                  name="confirm"
+                  placeholder="Repeat password"
+                  type={showConfirm ? "text" : "password"}
+                  autoComplete="new-password"
+                  required
+                  minLength={12}
+                  maxLength={72}
+                />
+                <button
+                  className="emerald-password-toggle"
+                  type="button"
+                  onClick={() => setShowConfirm(!showConfirm)}
+                  aria-label={
+                    showConfirm
+                      ? "Hide confirm password"
+                      : "Show confirm password"
+                  }
+                  aria-pressed={showConfirm}
+                >
+                  {showConfirm ? <Eye size={20} /> : <EyeOff size={20} />}
+                </button>
+              </div>
+            </>
+          )}
+          {register && (
+            <label className="emerald-auth-consent">
+              <input type="checkbox" name="consent" required />
+              <span>
+                I agree to the <a href="/terms/">terms</a> and{" "}
+                <a href="/privacy/">privacy notice</a>.
+              </span>
+            </label>
+          )}
+          {!register && !forgot && !verify && !reset && (
+            <a
+              className="emerald-auth-forgot"
+              href={
+                partnerLogin
+                  ? "/forgot-password/?context=partner"
+                  : "/forgot-password/"
+              }
+            >
+              Forgot your password?
+            </a>
+          )}
+          <button className="emerald-auth-submit" disabled={busy || !ready}>
+            {busy
+              ? "Please wait…"
+              : register
+                ? "Submit registration"
+                : forgot
+                  ? "Send reset link"
+                  : verify
+                    ? "Verify my email"
+                    : reset
+                      ? "Update password"
+                      : partnerLogin
+                        ? "Partner sign in"
+                        : "Sign in"}
+            <ArrowRight size={22} aria-hidden="true" />
+          </button>
+        </form>
+      )}
+      {!success && !verify && !reset && !partnerLogin && (
+        <p className="emerald-auth-switch">
+          {register
+            ? "Already have an account?"
+            : partnerLogin
+              ? "New here?"
+              : "New student?"}{" "}
+          <a href={register ? "/login/" : "/register/"}>
+            {register ? "Sign in" : "Create Account"}
+          </a>
+        </p>
+      )}
+      {partnerLogin && forgot && (
+        <p className="emerald-auth-switch">
+          <a href="/partner-login/">Back to partner login</a>
+        </p>
+      )}
+      <p className="emerald-auth-security">
+        <ShieldCheck size={15} aria-hidden="true" /> Your information is kept
+        private.
+      </p>
+    </div>
+  );
+  if (partnerLogin) return <PartnerLoginLayout>{panel}</PartnerLoginLayout>;
+  return (
+    <section className="emerald-auth" aria-labelledby="auth-heading">
+      <div className="emerald-auth-layout">
+        <div className="emerald-auth-story">
+          <p className="emerald-auth-eyebrow">WELL BEING FOUNDATION</p>
+          <h1 id="auth-heading">
+            {register ? (
+              <>
+                Let’s Get
+                <br />
+                <span>Started</span>
+              </>
+            ) : forgot || reset ? (
+              <>
+                A Fresh
+                <br />
+                <span>Start</span>
+              </>
+            ) : verify ? (
+              <>
+                One Last
+                <br />
+                <span>Step</span>
+              </>
+            ) : (
+              <>
+                Welcome
+                <br />
+                <span>Back</span>
+              </>
+            )}
+          </h1>
+          <p>
+            {register
+              ? "Create your account and be a part of something meaningful. Together, we can make a positive change."
+              : forgot || reset
+                ? "A little help to get you back to the community. Reset your password and continue your journey."
+                : verify
+                  ? "Confirm your email and take the next step towards making a positive change."
+                  : partnerLogin
+                    ? "Shared purpose brings us together. Sign in to your WBF account and stay connected with the foundation."
+                    : "Your next step towards meaningful change starts here. Sign in and reconnect with your community."}
+          </p>
+          <span className="emerald-auth-accent" aria-hidden="true" />
+        </div>
+        {panel}
+      </div>
+    </section>
   );
 }

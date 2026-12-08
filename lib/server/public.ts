@@ -8,8 +8,10 @@ import {
 import { now } from "./security";
 import { paymentReady } from "./payments";
 import { config } from "./core";
+import { releaseExpiredStoreStock } from "./store-checkout";
 export async function publicData() {
   const db = await database();
+  await releaseExpiredStoreStock(db);
   const organization = await organizationSettings(db);
   return {
     organization,

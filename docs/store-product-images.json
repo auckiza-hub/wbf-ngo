@@ -1,0 +1,371 @@
+{
+  "source": "https://wbfngo.org/api/public/products",
+  "retrievedAt": "2026-11-07",
+  "note": "Original product photographs imported at the user’s request and optimized as WebP (maximum 1400px, aspect ratio preserved, no crop). Matched by product ID and slug; up to four photos per product in source order.",
+  "images": [
+    {
+      "productId": "product-69",
+      "slug": "crystal-beaded-bag",
+      "title": "Crystal Beaded Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20261007082358-ab4e169a60469e20.png",
+      "path": "/images/products/crystal-beaded-bag-1.webp"
+    },
+    {
+      "productId": "product-68",
+      "slug": "beaded-neck-chain",
+      "title": "Beaded Neck Chain",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081813-a29016a7432460c1.jpg",
+      "path": "/images/products/beaded-neck-chain-1.webp"
+    },
+    {
+      "productId": "product-68",
+      "slug": "beaded-neck-chain",
+      "title": "Beaded Neck Chain",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081813-4b688b21e138b7c6.jpg",
+      "path": "/images/products/beaded-neck-chain-2.webp"
+    },
+    {
+      "productId": "product-68",
+      "slug": "beaded-neck-chain",
+      "title": "Beaded Neck Chain",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081813-dfca070337587422.jpg",
+      "path": "/images/products/beaded-neck-chain-3.webp"
+    },
+    {
+      "productId": "product-67",
+      "slug": "crochet-sunglasses-mat",
+      "title": "Crochet Sunglasses Mat",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081642-7fa783b7e412be85.png",
+      "path": "/images/products/crochet-sunglasses-mat-1.webp"
+    },
+    {
+      "productId": "product-67",
+      "slug": "crochet-sunglasses-mat",
+      "title": "Crochet Sunglasses Mat",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081642-875d534389798de3.jpg",
+      "path": "/images/products/crochet-sunglasses-mat-2.webp"
+    },
+    {
+      "productId": "product-67",
+      "slug": "crochet-sunglasses-mat",
+      "title": "Crochet Sunglasses Mat",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081642-3d290bf1298a5d0e.jpg",
+      "path": "/images/products/crochet-sunglasses-mat-3.webp"
+    },
+    {
+      "productId": "product-67",
+      "slug": "crochet-sunglasses-mat",
+      "title": "Crochet Sunglasses Mat",
+      "source": "https://wbfngo.org/uploads/products/product-20261007081642-fa2942ae9e7eba6a.jpg",
+      "path": "/images/products/crochet-sunglasses-mat-4.webp"
+    },
+    {
+      "productId": "product-66",
+      "slug": "upcycled-bag",
+      "title": "Upcycled Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20261007080556-d5d7fc2ce8d1976e.png",
+      "path": "/images/products/upcycled-bag-1.webp"
+    },
+    {
+      "productId": "product-65",
+      "slug": "handmade-crochet-d-coratives",
+      "title": "Handmade Crochet Décoratives",
+      "source": "https://wbfngo.org/uploads/products/product-20261006132009-e06a74590b7c2023.png",
+      "path": "/images/products/handmade-crochet-d-coratives-1.webp"
+    },
+    {
+      "productId": "product-64",
+      "slug": "crochet-earrings",
+      "title": "Crochet Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20261006131332-a30f432c1ab5bf6f.jpg",
+      "path": "/images/products/crochet-earrings-1.webp"
+    },
+    {
+      "productId": "product-63",
+      "slug": "crochet-key-chain",
+      "title": "Crochet Key chain",
+      "source": "https://wbfngo.org/uploads/products/product-20261006130904-dc87159dfacc8f1e.png",
+      "path": "/images/products/crochet-key-chain-1.webp"
+    },
+    {
+      "productId": "product-63",
+      "slug": "crochet-key-chain",
+      "title": "Crochet Key chain",
+      "source": "https://wbfngo.org/uploads/products/product-20261006130918-2d22bc2f5f9bad06.png",
+      "path": "/images/products/crochet-key-chain-2.webp"
+    },
+    {
+      "productId": "product-62",
+      "slug": "handcrafted-cor-set-for-women",
+      "title": "Handcrafted Co-Ord Set for Women",
+      "source": "https://wbfngo.org/uploads/products/product-20260728090746-984d6ad1c01c5a7b.png",
+      "path": "/images/products/handcrafted-cor-set-for-women-1.webp"
+    },
+    {
+      "productId": "product-62",
+      "slug": "handcrafted-cor-set-for-women",
+      "title": "Handcrafted Co-Ord Set for Women",
+      "source": "https://wbfngo.org/uploads/products/product-20260728090825-616361c5da8cdfa3.png",
+      "path": "/images/products/handcrafted-cor-set-for-women-2.webp"
+    },
+    {
+      "productId": "product-62",
+      "slug": "handcrafted-cor-set-for-women",
+      "title": "Handcrafted Co-Ord Set for Women",
+      "source": "https://wbfngo.org/uploads/products/product-20260728090832-d8eda0665f2faec2.png",
+      "path": "/images/products/handcrafted-cor-set-for-women-3.webp"
+    },
+    {
+      "productId": "product-60",
+      "slug": "warli-art-laptop-bag",
+      "title": "Warli Art Laptop Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20260727133855-a5a30fc8de4bb9ae.png",
+      "path": "/images/products/warli-art-laptop-bag-1.webp"
+    },
+    {
+      "productId": "product-59",
+      "slug": "handcrafted-stole-traditional-indian-hand-painted-madhubani-art",
+      "title": "Handcrafted Stole | Traditional Indian Hand Painted Madhubani Art",
+      "source": "https://wbfngo.org/uploads/products/product-20260727131114-dfb86cefcedcc56f.png",
+      "path": "/images/products/handcrafted-stole-traditional-indian-hand-painted-madhubani-art-1.webp"
+    },
+    {
+      "productId": "product-58",
+      "slug": "madhubani-painted-paper-mache-bowl",
+      "title": "Madhubani Painted Paper Mache Bowl",
+      "source": "https://wbfngo.org/uploads/products/product-20260727130006-4480e8d0eebd232e.png",
+      "path": "/images/products/madhubani-painted-paper-mache-bowl-1.webp"
+    },
+    {
+      "productId": "product-57",
+      "slug": "madhubani-painted-paper-mache-planter",
+      "title": "Madhubani Painted Paper Mache Planter",
+      "source": "https://wbfngo.org/uploads/products/product-20260727125809-14b44ca148b71a1e.png",
+      "path": "/images/products/madhubani-painted-paper-mache-planter-1.webp"
+    },
+    {
+      "productId": "product-56",
+      "slug": "handcrafted-madhubani-painted-paper-mache-pen-stand",
+      "title": "Handcrafted Madhubani Painted Paper Mache Pen Stand",
+      "source": "https://wbfngo.org/uploads/products/product-20260727125546-9f1a5679962384be.png",
+      "path": "/images/products/handcrafted-madhubani-painted-paper-mache-pen-stand-1.webp"
+    },
+    {
+      "productId": "product-53",
+      "slug": "plantable-notebook",
+      "title": "Plantable Notebook",
+      "source": "https://wbfngo.org/uploads/products/product-20260704102816-c7456bed9e5028d5.png",
+      "path": "/images/products/plantable-notebook-1.webp"
+    },
+    {
+      "productId": "product-51",
+      "slug": "plantable-rakhi",
+      "title": "Plantable Rakhi",
+      "source": "https://wbfngo.org/uploads/products/product-20260704101423-613b599feb210ede.png",
+      "path": "/images/products/plantable-rakhi-1.webp"
+    },
+    {
+      "productId": "product-50",
+      "slug": "plantable-bookmark",
+      "title": "Plantable Bookmark",
+      "source": "https://wbfngo.org/uploads/products/product-20260704101235-9f133f74f2c6d360.png",
+      "path": "/images/products/plantable-bookmark-1.webp"
+    },
+    {
+      "productId": "product-49",
+      "slug": "handmade-terracotta-mini-vase",
+      "title": "Handmade Terracotta Mini Vase",
+      "source": "https://wbfngo.org/uploads/products/product-20260704100111-7b83a6905b7c5a03.png",
+      "path": "/images/products/handmade-terracotta-mini-vase-1.webp"
+    },
+    {
+      "productId": "product-43",
+      "slug": "plantable-coasters",
+      "title": "Plantable Coasters",
+      "source": "https://wbfngo.org/uploads/products/product-20260616174406-02d7fdb2080b2c46.png",
+      "path": "/images/products/plantable-coasters-1.webp"
+    },
+    {
+      "productId": "product-41",
+      "slug": "handmade-bracelet-1781631673",
+      "title": "Handmade Bracelet",
+      "source": "https://wbfngo.org/uploads/products/product-20260616174110-cdda725b9045efb0.png",
+      "path": "/images/products/handmade-bracelet-1781631673-1.webp"
+    },
+    {
+      "productId": "product-40",
+      "slug": "handmade-bracelet-1781631614",
+      "title": "Handmade Bracelet",
+      "source": "https://wbfngo.org/uploads/products/product-20260616173932-af4ff8afc7087111.png",
+      "path": "/images/products/handmade-bracelet-1781631614-1.webp"
+    },
+    {
+      "productId": "product-36",
+      "slug": "handmade-bracelet",
+      "title": "Handmade Bracelet",
+      "source": "https://wbfngo.org/uploads/products/product-20260616173439-53daf7807b325312.png",
+      "path": "/images/products/handmade-bracelet-1.webp"
+    },
+    {
+      "productId": "product-35",
+      "slug": "kurti-1781631228",
+      "title": "Kurti",
+      "source": "https://wbfngo.org/uploads/products/product-20260616173345-a2a5dd67be325b65.png",
+      "path": "/images/products/kurti-1781631228-1.webp"
+    },
+    {
+      "productId": "product-34",
+      "slug": "kurti-1781631177",
+      "title": "Kurti",
+      "source": "https://wbfngo.org/uploads/products/product-20260616173254-226a828e8f4c76ad.png",
+      "path": "/images/products/kurti-1781631177-1.webp"
+    },
+    {
+      "productId": "product-33",
+      "slug": "kurti",
+      "title": "Kurti",
+      "source": "https://wbfngo.org/uploads/products/product-20260616173202-6c2b26a5f61b8fd4.png",
+      "path": "/images/products/kurti-1.webp"
+    },
+    {
+      "productId": "product-32",
+      "slug": "handmade-bags",
+      "title": "Handmade Bags",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171840-a5f43251f8dbc9f8.png",
+      "path": "/images/products/handmade-bags-1.webp"
+    },
+    {
+      "productId": "product-31",
+      "slug": "handcrafted-coaster",
+      "title": "Handcrafted Coaster",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171626-6936b779df4ff125.png",
+      "path": "/images/products/handcrafted-coaster-1.webp"
+    },
+    {
+      "productId": "product-30",
+      "slug": "kitchen-towel",
+      "title": "kitchen Towel",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171445-976d5d72d778ce01.png",
+      "path": "/images/products/kitchen-towel-1.webp"
+    },
+    {
+      "productId": "product-30",
+      "slug": "kitchen-towel",
+      "title": "kitchen Towel",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171548-1f33f65737018001.png",
+      "path": "/images/products/kitchen-towel-2.webp"
+    },
+    {
+      "productId": "product-28",
+      "slug": "tote-bag-1781629919",
+      "title": "Tote Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171156-9176d536c33f5bde.png",
+      "path": "/images/products/tote-bag-1781629919-1.webp"
+    },
+    {
+      "productId": "product-27",
+      "slug": "tote-bag-1781629870",
+      "title": "Tote Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20260616171108-7b2aa27eecf4df4e.png",
+      "path": "/images/products/tote-bag-1781629870-1.webp"
+    },
+    {
+      "productId": "product-26",
+      "slug": "tote-bag",
+      "title": "Tote Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20260616170910-b39c81317738fb7c.png",
+      "path": "/images/products/tote-bag-1.webp"
+    },
+    {
+      "productId": "product-25",
+      "slug": "handmade-earrings-1781629518",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616170511-b581d7bf8767b468.png",
+      "path": "/images/products/handmade-earrings-1781629518-1.webp"
+    },
+    {
+      "productId": "product-24",
+      "slug": "handmade-earrings-1781629438",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616170355-f1357d50a39a767e.png",
+      "path": "/images/products/handmade-earrings-1781629438-1.webp"
+    },
+    {
+      "productId": "product-23",
+      "slug": "handmade-earrings-1781629361",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616170237-7e34dce5e2696a77.png",
+      "path": "/images/products/handmade-earrings-1781629361-1.webp"
+    },
+    {
+      "productId": "product-22",
+      "slug": "handmade-earrings-1781629291",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616170129-72a3061b4d8484ed.png",
+      "path": "/images/products/handmade-earrings-1781629291-1.webp"
+    },
+    {
+      "productId": "product-21",
+      "slug": "handmade-earrings-1781629111",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616165828-c7a7c50d9aa67f70.png",
+      "path": "/images/products/handmade-earrings-1781629111-1.webp"
+    },
+    {
+      "productId": "product-20",
+      "slug": "earrings",
+      "title": "Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616165656-2fe60f72885645fd.png",
+      "path": "/images/products/earrings-1.webp"
+    },
+    {
+      "productId": "product-19",
+      "slug": "handmade-earrings-1781628955",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616165552-87e940a10802e565.png",
+      "path": "/images/products/handmade-earrings-1781628955-1.webp"
+    },
+    {
+      "productId": "product-18",
+      "slug": "handmade-earrings-1781628890",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616165446-c870822d104e379d.png",
+      "path": "/images/products/handmade-earrings-1781628890-1.webp"
+    },
+    {
+      "productId": "product-17",
+      "slug": "handmade-earrings",
+      "title": "Handmade Earrings",
+      "source": "https://wbfngo.org/uploads/products/product-20260616165230-5f68ac8b731f9d10.png",
+      "path": "/images/products/handmade-earrings-1.webp"
+    },
+    {
+      "productId": "product-16",
+      "slug": "handmade-wax-rose-candle",
+      "title": "Handmade Wax Rose Candle",
+      "source": "https://wbfngo.org/uploads/products/product-20260616162737-94913e67a3cedc97.png",
+      "path": "/images/products/handmade-wax-rose-candle-1.webp"
+    },
+    {
+      "productId": "product-15",
+      "slug": "handmade-bag",
+      "title": "Handmade Bag",
+      "source": "https://wbfngo.org/uploads/products/product-20260616163225-28f114f9ed9307e9.png",
+      "path": "/images/products/handmade-bag-1.webp"
+    },
+    {
+      "productId": "product-14",
+      "slug": "hand-painted-jars-for-kitchen",
+      "title": "Hand Painted Jars for Kitchen",
+      "source": "https://wbfngo.org/uploads/products/product-20260616163318-ea5d7b7ee3e5c39b.png",
+      "path": "/images/products/hand-painted-jars-for-kitchen-1.webp"
+    },
+    {
+      "productId": "product-13",
+      "slug": "recycled-material-rajasthani-musician-bawla-puppets-idol",
+      "title": "Recycled Material Rajasthani Musician Bawla Puppets Idol",
+      "source": "https://wbfngo.org/uploads/products/product-20260616164524-3eb6b1172969fb08.png",
+      "path": "/images/products/recycled-material-rajasthani-musician-bawla-puppets-idol-1.webp"
+    }
+  ]
+}

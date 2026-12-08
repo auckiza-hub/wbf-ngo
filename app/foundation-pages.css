@@ -1,0 +1,737 @@
+.foundation-poster {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #123d2c;
+  color: white;
+}
+.foundation-poster > img,
+.foundation-poster-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.foundation-poster > img {
+  object-fit: cover;
+  object-position: center 30%;
+}
+.foundation-poster[data-topic="people"] > img {
+  object-position: center 18%;
+}
+.foundation-poster-shade {
+  background: linear-gradient(
+    90deg,
+    transparent 27%,
+    #082e211f 45%,
+    #082e21c4 73%,
+    #082e21e3
+  );
+}
+.foundation-poster-inner {
+  position: relative;
+  min-height: clamp(460px, 38vw, 620px);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-block: 45px;
+}
+.foundation-poster-copy {
+  width: min(470px, 43%);
+}
+.foundation-poster nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #e6efdf;
+  margin-bottom: 30px;
+}
+.foundation-poster nav a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.glass-site #main-content .foundation-poster .eyebrow {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #cde4ad;
+  letter-spacing: 0.12em;
+  margin-bottom: 14px;
+}
+.glass-site #main-content .foundation-poster h1 {
+  font-size: clamp(32px, 3.25vw, 49px);
+  line-height: 1.12;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  color: #fff;
+  text-wrap: balance;
+  margin: 0 0 22px;
+  text-shadow: 0 2px 14px #082e2166;
+}
+.foundation-poster-copy > p:last-child {
+  color: #edf3e5;
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0;
+}
+.foundation-topic-nav {
+  background: #f5f8ef;
+  border-bottom: 1px solid #dce5d4;
+}
+.foundation-topic-nav > div {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-block: 15px;
+}
+.foundation-topic-nav a {
+  padding: 10px 15px;
+  border-radius: 24px;
+  color: #375947;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+}
+.foundation-topic-nav a[aria-current="page"] {
+  color: white;
+  background: #205c40;
+}
+.foundation-topic-nav a:hover {
+  background: #e0ecd7;
+  color: #174a31;
+}
+.foundation-purpose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.foundation-purpose-grid article {
+  padding: clamp(26px, 3vw, 48px);
+  border-radius: 26px;
+  background: #f2f7ea;
+  border: 1px solid #dbe6d3;
+}
+.foundation-purpose-grid article:nth-child(2) {
+  background: #e8f1e7;
+}
+.foundation-purpose-grid article > svg {
+  display: block;
+  width: 32px;
+  height: 32px;
+  color: #327a48;
+  margin-bottom: 24px;
+}
+.foundation-purpose-grid article > p:last-child {
+  font-size: 17px;
+  line-height: 1.85;
+  color: #425d4b;
+}
+.foundation-band {
+  padding-block: 60px;
+  background: #eef4e8;
+  border-block: 1px solid #dfe9d7;
+}
+.foundation-content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.foundation-content-grid > :is(article, a) {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #dce6d7;
+  border-radius: 22px;
+  min-width: 0;
+  box-shadow: 0 12px 30px -24px #163d2b50;
+}
+.foundation-content-grid h3 {
+  margin: 17px 0 12px;
+  font-size: 21px;
+  line-height: 1.3;
+  color: #204831;
+}
+.foundation-content-grid p,
+.foundation-two-columns p,
+.foundation-contact-strip p,
+.foundation-steps p {
+  color: #536958;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+.foundation-content-grid svg {
+  color: #39754b;
+}
+.foundation-card-number {
+  font-size: 12px;
+  color: #57814b;
+  letter-spacing: 0.08em;
+}
+.foundation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 30px;
+}
+.foundation-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(30px, 6vw, 80px);
+}
+.foundation-two-columns h2 {
+  font-size: clamp(27px, 2.5vw, 36px);
+  line-height: 1.2;
+}
+.foundation-list {
+  display: grid;
+  gap: 12px;
+  padding-left: 21px;
+  color: #3e5c46;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 25px 0;
+}
+.foundation-list li::marker {
+  color: #4b8958;
+}
+.foundation-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding-left: 22px;
+}
+.foundation-steps li {
+  padding-left: 8px;
+}
+.foundation-steps li::marker {
+  color: #458054;
+  font-weight: 700;
+}
+.foundation-steps strong {
+  font-size: 19px;
+  color: #234732;
+}
+.foundation-steps p {
+  margin-top: 10px;
+}
+.foundation-link-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.foundation-link-card span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 24px;
+  color: #20613b;
+  font-size: 13px;
+  font-weight: 650;
+}
+.foundation-link-card:hover {
+  border-color: #77a16c;
+  box-shadow: 0 14px 30px -20px #204d3755;
+}
+.foundation-policy-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+.foundation-contact-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.foundation-contact-strip > div {
+  max-width: 700px;
+}
+.foundation-contact-strip > a {
+  flex-shrink: 0;
+}
+.governance-topic-intro .section-description {
+  max-width: 840px;
+}
+.governance-practice {
+  padding: 28px;
+  border: 1px solid #d8e4cf;
+  border-radius: 22px;
+  background: #ffffff9c;
+}
+.governance-practice h3 {
+  color: #254a34;
+  font-size: 19px;
+  margin: 0;
+}
+.governance-practice .foundation-list {
+  margin-bottom: 0;
+}
+.governance-contact-strip {
+  padding-top: 0;
+}
+.governance-topic-link {
+  margin-top: 18px;
+}
+
+/* ─── Graphical Artwork Banner for Board of Governance & Legal Compliance (100% Full-Width) ─── */
+.governance-artwork-banner {
+  position: relative;
+  width: 100%;
+  border-bottom: 1px solid #dce8df;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.governance-artwork-banner[data-topic="board-governance"] {
+  background: #ffffff;
+}
+
+.governance-artwork-banner[data-topic="legal-regulatory-compliance"] {
+  background: #ebfbf1;
+}
+
+.governance-banner-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.governance-breadcrumbs-bar {
+  padding-block: 18px 10px;
+}
+
+.governance-artwork-banner[data-topic="board-governance"] .governance-breadcrumbs-bar {
+  background: #ffffff;
+}
+
+.governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-breadcrumbs-bar {
+  background: #ebfbf1;
+}
+
+.governance-breadcrumbs-bar nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #3b5f46;
+}
+
+.governance-breadcrumbs-bar nav a {
+  color: #175e33;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.governance-breadcrumbs-bar nav a:hover {
+  color: #0d4022;
+  text-decoration: underline;
+}
+
+.governance-breadcrumbs-bar nav span[aria-current="page"] {
+  color: #1b3d27;
+  font-weight: 600;
+}
+
+.governance-artwork-full-banner {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.governance-artwork-banner[data-topic="board-governance"] .governance-artwork-full-banner {
+  background: #ffffff;
+}
+
+.governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-artwork-full-banner {
+  background: #ebfbf1;
+}
+
+.governance-artwork-full-banner > img {
+  display: block;
+  width: 100%;
+  max-width: 1400px;
+  height: auto;
+  object-fit: contain;
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+@media (max-width: 768px) {
+  .governance-breadcrumbs-bar {
+    padding-block: 12px 6px;
+  }
+  .governance-breadcrumbs-bar nav {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .governance-artwork-full-banner {
+    padding-bottom: 8px;
+  }
+}
+
+.governance-poster[data-topic="board-governance"] > img,
+.governance-poster[data-topic="ethics-accountability"] > img,
+.governance-poster[data-topic="programme-monitoring-impact"] > img {
+  object-position: center 20%;
+}
+.glass-site #main-content .team-editorial-heading h2 {
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -0.04em;
+  color: #204d38;
+  margin: 12px 0 20px;
+}
+@media (max-width: 900px) {
+  .foundation-content-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .foundation-poster-copy {
+    width: 49%;
+  }
+  .foundation-steps {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .governance-poster[data-topic] > img {
+    object-position: 30% center;
+  }
+  .foundation-poster > img {
+    object-position: 30% center;
+  }
+  .foundation-poster-shade {
+    background: linear-gradient(
+      0deg,
+      #072d20f5,
+      #072d20cc 35%,
+      #072d2033 70%,
+      transparent
+    );
+  }
+  .foundation-poster-inner {
+    min-height: 580px;
+    padding-top: 250px;
+    padding-bottom: 36px;
+    align-items: flex-end;
+  }
+  .foundation-poster-copy {
+    width: 100%;
+  }
+  .foundation-poster nav {
+    margin-bottom: 18px;
+  }
+  .foundation-poster-copy > p:last-child {
+    font-size: 14px;
+  }
+  .foundation-topic-nav > div {
+    gap: 5px;
+  }
+  .foundation-topic-nav a {
+    font-size: 12px;
+    padding-inline: 12px;
+  }
+  .foundation-purpose-grid,
+  .foundation-content-grid,
+  .foundation-two-columns {
+    grid-template-columns: 1fr;
+  }
+  .foundation-purpose-grid article > p:last-child {
+    font-size: 16px;
+  }
+  .foundation-band {
+    padding-block: 40px;
+  }
+  .foundation-content-grid > :is(article, a) {
+    padding: 25px;
+  }
+  .foundation-contact-strip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.thematic-topic-intro .section-description {
+  max-width: 840px;
+}
+.thematic-practice {
+  padding: 28px;
+  border: 1px solid #d7e6da;
+  border-radius: 22px;
+  background: #ffffffb3;
+}
+.thematic-contact-strip {
+  padding-top: 0;
+}
+.thematic-programmes {
+  padding-top: 0;
+}
+.thematic-programmes > h2 {
+  font-size: clamp(28px, 3vw, 42px);
+  margin-bottom: 12px;
+}
+.thematic-programmes > .program-grid {
+  margin-top: 30px;
+}
+.impact-topic-context .section-description {
+  max-width: 840px;
+}
+.impact-publications > h2 {
+  font-size: clamp(28px, 3vw, 42px);
+  margin-bottom: 16px;
+}
+.impact-publications > .muted {
+  max-width: 780px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+.impact-reading-band {
+  padding-block: 0;
+}
+.initiative-topic-intro .section-description {
+  max-width: 840px;
+}
+.initiative-practice {
+  padding: 28px;
+  border: 1px solid #d7e6da;
+  border-radius: 22px;
+  background: #ffffffb3;
+}
+.initiative-contact-strip,
+.initiative-workshop {
+  padding-top: 0;
+}
+.initiative-workshop-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 30px;
+  border: 1px solid #dce6d7;
+  border-radius: 22px;
+  background: white;
+}
+.initiative-workshop-card > div {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.initiative-workshop-card h3 {
+  color: #204831;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.initiative-workshop-card p {
+  color: #536958;
+  line-height: 1.8;
+}
+@media (min-width: 601px) {
+  .initiative-poster[data-topic="project-her"] > img {
+    object-position: center 18%;
+  }
+  .initiative-poster[data-topic="community-programmes"] > img {
+    object-position: center 60%;
+  }
+}
+.event-contact-strip {
+  padding-top: 45px;
+}
+.event-contact-strip svg {
+  color: #39754b;
+  margin-bottom: 12px;
+}
+.event-poster + .foundation-topic-nav + section .section-description {
+  max-width: 820px;
+}
+.media-contact-strip {
+  padding-top: 45px;
+}
+.media-contact-strip svg {
+  color: #39754b;
+  margin-bottom: 12px;
+}
+.media-poster + .foundation-topic-nav + section .section-description {
+  max-width: 820px;
+}
+.media-illustration-note {
+  padding: 18px 22px;
+  margin-bottom: 28px;
+  border: 1px solid #d7e6da;
+  border-radius: 16px;
+  background: #eef4e8;
+  color: #405d49;
+  font-size: 14px;
+  line-height: 1.7;
+}
+@media (min-width: 601px) {
+  .media-poster[data-topic="photos"] > img {
+    object-position: center 12%;
+  }
+}
+.resource-contact-strip {
+  padding-top: 45px;
+}
+.resource-contact-strip svg {
+  color: #39754b;
+  margin-bottom: 12px;
+}
+.resource-poster + .foundation-topic-nav + section .section-description {
+  max-width: 820px;
+}
+.resource-policy-links {
+  padding-block: 30px;
+  background: #f4f7ee;
+}
+.resource-policy-links h2 {
+  font-size: clamp(25px, 2.6vw, 36px);
+  color: #204831;
+}
+@media (min-width: 601px) {
+  .resource-poster[data-topic="annual-report"] > img {
+    object-position: center 15%;
+  }
+}
+.involvement-contact-strip {
+  padding-top: 45px;
+}
+
+.policy-library {
+  background: #f5f7f0;
+  border-bottom: 1px solid #dce6d7;
+}
+.policy-library-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+.policy-library-heading h2 {
+  color: #204831;
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+.policy-library-heading p:not(.eyebrow) {
+  max-width: 650px;
+  color: #536958;
+  line-height: 1.75;
+  margin: 0;
+}
+.policy-library-heading a {
+  color: #245d37;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.policy-library-count {
+  flex-shrink: 0;
+  padding: 10px 16px;
+  border: 1px solid #cdddc8;
+  border-radius: 100px;
+  color: #315b3e;
+  font-size: 13px;
+  font-weight: 600;
+}
+.policy-cover-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.policy-cover-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dce6d7;
+  border-radius: 16px;
+  background: #fff;
+  text-decoration: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.policy-cover-card:hover {
+  border-color: #779a6b;
+  box-shadow: 0 12px 28px -18px #20483160;
+}
+.policy-cover-card:focus-visible {
+  outline: 3px solid #39754b;
+  outline-offset: 4px;
+}
+.policy-cover-image {
+  padding: 14px;
+  border-bottom: 1px solid #e7eddf;
+}
+.policy-cover-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 819 / 1024;
+  object-fit: contain;
+}
+.policy-cover-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px;
+}
+.policy-cover-number {
+  color: #647c59;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+.policy-cover-details h3 {
+  color: #204831;
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 10px 0 24px;
+}
+.policy-cover-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  color: #315b3e;
+  font-size: 13px;
+  font-weight: 600;
+}
+@media (max-width: 1000px) {
+  .policy-cover-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .policy-cover-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .policy-library-heading { flex-direction: column; }
+}
+@media (max-width: 480px) {
+  .policy-cover-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.involvement-contact-strip svg {
+  color: #39754b;
+  margin-bottom: 12px;
+}
+.involvement-poster + .foundation-topic-nav + section .section-description {
+  max-width: 820px;
+}
+.involvement-application-intro .foundation-contact-strip {
+  gap: 30px;
+}
+@media (min-width: 601px) {
+  .involvement-poster[data-topic="careers"] > img,
+  .involvement-poster[data-topic="apprenticeship"] > img {
+    object-position: center 15%;
+  }
+}

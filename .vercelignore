@@ -1,0 +1,14 @@
+outputs/
+work/
+.env*
+.dev.vars*
+local-access.json
+.agents/
+.codex/
+.git/
+.vercel/
+.next/
+node_modules/
+test-results/
+playwright-report/
+tests/

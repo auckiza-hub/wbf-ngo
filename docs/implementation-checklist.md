@@ -9,7 +9,7 @@ Admin: /admin/, /admin/content/, /admin/applications/, /admin/donations/, /admin
 
 ## Architecture
 
-React 19 / TypeScript with Next-compatible Vinext routes; Sites Cloudflare Worker hosting; Drizzle migrations with D1 relational SQLite; R2 objects; bcrypt password hashes and opaque cookie sessions; server-enforced roles. This portable managed architecture uses D1 instead of suggested PostgreSQL, preserving a relational schema and parameterized SQL. The explicit user requirement for email/password accounts takes precedence over Sites' usual platform-only identity; private hosting also retains the platform access gate. Payment integration: Razorpay server orders and HMAC-verified captured payment webhooks, test keys only. Email: configurable Resend and persisted outbox. No real transactions or messages to existing WBF contacts during development.
+Next.js App Router on Vercel Node 22; Supabase PostgreSQL for records and private Supabase Storage for uploaded files. Application authentication remains bcrypt with opaque sessions and server-enforced roles. Payment and email providers are configured independently.
 
 ## Work stages
 

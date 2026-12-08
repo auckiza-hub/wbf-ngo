@@ -1,0 +1,170 @@
+/* Shared header palette for every viewport, including desktop and tablet. */
+.glass-site .wbf-masthead :is(.masthead-donate, .mobile-contribute) > .lucide-heart {
+  color: #ed0000;
+  fill: none;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] {
+  --nav-ink: #176b3f;
+  --nav-glass: #fff;
+  --nav-edge: #dce9dd;
+  background: #fff;
+  color: #176b3f;
+  border-bottom: 1px solid #dce9dd;
+  box-shadow: 0 4px 18px #173e2e08;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel) {
+  background: #fff;
+  color: #176b3f;
+  border-color: #dce9dd;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .brand-full > img { filter: none; }
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.brand-full strong, .brand-full small, .brand-tagline, .brand-tagline i, .masthead-topline > span, .masthead-location strong, .masthead-location small) {
+  color: #176b3f;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .brand-wordmark { border-color: #dce9dd; }
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-search, .header-action, .masthead-toggle, .mobile-contribute, .masthead-location) {
+  background: #fff;
+  color: #176b3f;
+  border-color: #d1e3d5;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-search input, .masthead-search button, .masthead-nav-label) {
+  color: #176b3f;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-search input::placeholder {
+  color: #486d55;
+  opacity: 1;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-nav-label {
+  background: #fff;
+  border-color: transparent;
+  box-shadow: none;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
+  background: linear-gradient(115deg, #ffffffed, #edf8f0de 55%, #ffffffeb);
+  color: #176b3f;
+  border-color: #ffffffd9;
+  box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 #d8eade99, 0 20px 48px #123f2924;
+  backdrop-filter: blur(24px) saturate(135%);
+  -webkit-backdrop-filter: blur(24px) saturate(135%);
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-heading > span, .header-account-summary strong, .masthead-mega-links > a > svg) {
+  color: #176b3f;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .header-account-summary small { color: #486d55; }
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .header-account-menu > button, .masthead-mega-heading > button) {
+  background: #fff;
+  color: #176b3f;
+  border-color: #dce9dd;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.header-action:hover, .masthead-toggle:hover, .mobile-contribute:hover, .masthead-location:hover, .masthead-nav-label:hover, .masthead-nav-label:focus-within, .masthead-nav-item.is-active > .masthead-nav-label, .masthead-mega-links > a:hover, .masthead-mega-links > a[aria-current="page"], .header-account-menu > a:hover, .header-account-menu > button:hover) {
+  background: #edf7ed;
+  color: #0b6536;
+  border-color: #c4dfcb;
+  box-shadow: none;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(a, button):focus-visible {
+  outline-color: #176b3f;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-search:focus-within {
+  border-color: #43885b;
+  box-shadow: 0 0 0 3px #176b3f12;
+}
+
+/* Desktop mega menu: open white space and green links across the header. */
+@media (min-width: 1101px) {
+  .glass-site .wbf-masthead .masthead-bar {
+    position: static;
+  }
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-mega {
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    max-height: calc(100dvh - var(--site-header-height, 220px) - 16px);
+    overflow-y: auto;
+    padding: 24px max(40px, calc((100% - 1440px) / 2)) 48px;
+    border-inline: 0;
+    border-radius: 0 0 24px 24px;
+    animation: header-menu-reveal 160ms ease-out;
+  }
+  .glass-site .wbf-masthead .masthead-mega-heading {
+    margin-bottom: 12px;
+  }
+  .glass-site .wbf-masthead .masthead-mega-heading > span {
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .glass-site .wbf-masthead .masthead-mega-heading > button {
+    width: 36px;
+    height: 36px;
+  }
+  .glass-site .wbf-masthead .masthead-mega-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px 36px;
+  }
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-mega-links > a {
+    justify-content: space-between;
+    min-height: 56px;
+    padding: 16px 20px;
+    border: 1px solid #ffffffd9;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .glass-site .wbf-masthead .masthead-nav-label > button[aria-expanded="true"] > svg {
+    transform: rotate(180deg);
+  }
+  .glass-site .wbf-masthead .header-account-menu::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+    height: 14px;
+  }
+}
+/* Glass tiles share the same treatment across all navigation groups. */
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .masthead-mega-heading > button) {
+  background: linear-gradient(125deg, #ffffffb8, #ffffff52);
+  border-color: #ffffffd9;
+  box-shadow: inset 0 1px 0 #ffffffeb, 0 3px 12px #163e2608;
+  transition: background 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .masthead-mega-heading > button):is(:hover, :focus-visible, [aria-current="page"]) {
+  background: linear-gradient(125deg, #ffffffeb, #daf0dccc);
+  border-color: #aecfb9;
+  color: #0b5934;
+  box-shadow: inset 0 1px 0 #fff, 0 6px 18px #164b3014;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
+    background: #f2f8f3;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
+    background: #f2f8f3;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+@keyframes header-menu-reveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .masthead-mega-heading > button) {
+    transition: none;
+  }
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-mega {
+    animation: none;
+  }
+}

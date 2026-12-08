@@ -1,14 +1,15 @@
 import {
-  sqliteTable,
+  pgTable,
   text,
   integer,
+  bigint,
   index,
   uniqueIndex,
-} from "drizzle-orm/sqlite-core";
+} from "drizzle-orm/pg-core";
 
 const id = () => text("id").primaryKey();
 const created = () => text("created_at").notNull();
-export const users = sqliteTable("users", {
+export const users = pgTable("users", {
   id: id(),
   name: text("name").notNull(),
   email: text("email").notNull().unique(),
@@ -16,17 +17,56 @@ export const users = sqliteTable("users", {
   phone: text("phone").notNull().default(""),
   verified: integer("verified").notNull().default(0),
   active: integer("active").notNull().default(1),
+  accountType: text("account_type").notNull().default("student"),
+  employeeId: text("employee_id").unique(),
   createdAt: created(),
 });
-export const roles = sqliteTable("roles", {
+export const roles = pgTable("roles", {
   id: id(),
   name: text("name").notNull().unique(),
 });
-export const permissions = sqliteTable("permissions", {
+export const appointments = pgTable(
+  "appointments",
+  {
+    id: id(),
+    title: text("title").notNull(),
+    name: text("name").notNull(),
+    email: text("email").notNull().default(""),
+    phone: text("phone").notNull().default(""),
+    startsAt: text("starts_at").notNull(),
+    duration: integer("duration").notNull().default(30),
+    location: text("location").notNull().default(""),
+    notes: text("notes").notNull().default(""),
+    status: text("status").notNull().default("scheduled"),
+    createdBy: text("created_by").references(() => users.id),
+    createdAt: created(),
+    updatedAt: text("updated_at").notNull(),
+  },
+  (t) => [
+    index("appointments_schedule").on(t.startsAt),
+    index("appointments_status").on(t.status),
+  ],
+);
+export const registrationRequests = pgTable("registration_requests", {
+  id: id(),
+  reference: text("reference").notNull().unique(),
+  userId: text("user_id")
+    .notNull()
+    .unique()
+    .references(() => users.id),
+  kind: text("kind").notNull(),
+  status: text("status").notNull().default("pending"),
+  note: text("note").notNull().default(""),
+  reviewerId: text("reviewer_id").references(() => users.id),
+  decisionToken: text("decision_token"),
+  createdAt: created(),
+  updatedAt: text("updated_at").notNull(),
+});
+export const permissions = pgTable("permissions", {
   id: id(),
   name: text("name").notNull().unique(),
 });
-export const userRoles = sqliteTable(
+export const userRoles = pgTable(
   "user_roles",
   {
     id: id(),
@@ -39,7 +79,7 @@ export const userRoles = sqliteTable(
   },
   (t) => [uniqueIndex("user_role_unique").on(t.userId, t.roleId)],
 );
-export const rolePermissions = sqliteTable(
+export const rolePermissions = pgTable(
   "role_permissions",
   {
     id: id(),
@@ -52,7 +92,7 @@ export const rolePermissions = sqliteTable(
   },
   (t) => [uniqueIndex("role_permission_unique").on(t.roleId, t.permissionId)],
 );
-export const sessions = sqliteTable(
+export const sessions = pgTable(
   "sessions",
   {
     id: id(),
@@ -64,7 +104,7 @@ export const sessions = sqliteTable(
   },
   (t) => [index("sessions_user").on(t.userId)],
 );
-export const tokens = sqliteTable("tokens", {
+export const tokens = pgTable("tokens", {
   id: id(),
   userId: text("user_id")
     .notNull()
@@ -73,12 +113,12 @@ export const tokens = sqliteTable("tokens", {
   expiresAt: text("expires_at").notNull(),
   createdAt: created(),
 });
-export const settings = sqliteTable("settings", {
+export const settings = pgTable("settings", {
   id: id(),
   value: text("value").notNull(),
   updatedAt: text("updated_at").notNull(),
 });
-export const content = sqliteTable(
+export const content = pgTable(
   "content",
   {
     id: id(),
@@ -102,7 +142,7 @@ export const content = sqliteTable(
     index("content_public").on(t.kind, t.status),
   ],
 );
-export const revisions = sqliteTable("content_revisions", {
+export const revisions = pgTable("content_revisions", {
   id: id(),
   contentId: text("content_id")
     .notNull()
@@ -111,7 +151,7 @@ export const revisions = sqliteTable("content_revisions", {
   userId: text("user_id").references(() => users.id),
   createdAt: created(),
 });
-export const applications = sqliteTable(
+export const applications = pgTable(
   "applications",
   {
     id: id(),
@@ -133,7 +173,7 @@ export const applications = sqliteTable(
   },
   (t) => [index("application_user").on(t.userId)],
 );
-export const applicationHistory = sqliteTable("application_history", {
+export const applicationHistory = pgTable("application_history", {
   id: id(),
   applicationId: text("application_id")
     .notNull()
@@ -143,7 +183,7 @@ export const applicationHistory = sqliteTable("application_history", {
   actorId: text("actor_id").references(() => users.id),
   createdAt: created(),
 });
-export const contacts = sqliteTable("contacts", {
+export const contacts = pgTable("contacts", {
   id: id(),
   name: text("name").notNull(),
   email: text("email").notNull(),
@@ -153,7 +193,7 @@ export const contacts = sqliteTable("contacts", {
   notes: text("notes").notNull().default(""),
   createdAt: created(),
 });
-export const donations = sqliteTable(
+export const donations = pgTable(
   "donations",
   {
     id: id(),
@@ -172,7 +212,7 @@ export const donations = sqliteTable(
   },
   (t) => [index("donations_user").on(t.userId)],
 );
-export const paymentOrders = sqliteTable("payment_orders", {
+export const paymentOrders = pgTable("payment_orders", {
   id: id(),
   donationId: text("donation_id")
     .notNull()
@@ -183,7 +223,7 @@ export const paymentOrders = sqliteTable("payment_orders", {
   status: text("status").notNull().default("created"),
   createdAt: created(),
 });
-export const transactions = sqliteTable("payment_transactions", {
+export const transactions = pgTable("payment_transactions", {
   id: id(),
   orderId: text("order_id")
     .notNull()
@@ -193,7 +233,7 @@ export const transactions = sqliteTable("payment_transactions", {
   status: text("status").notNull(),
   createdAt: created(),
 });
-export const receipts = sqliteTable("receipts", {
+export const receipts = pgTable("receipts", {
   id: id(),
   donationId: text("donation_id")
     .notNull()
@@ -202,12 +242,12 @@ export const receipts = sqliteTable("receipts", {
   number: text("number").notNull().unique(),
   createdAt: created(),
 });
-export const webhookEvents = sqliteTable("webhook_events", {
+export const webhookEvents = pgTable("webhook_events", {
   id: id(),
   type: text("type").notNull(),
   createdAt: created(),
 });
-export const notifications = sqliteTable("notifications", {
+export const notifications = pgTable("notifications", {
   id: id(),
   userId: text("user_id").references(() => users.id),
   email: text("email").notNull(),
@@ -217,7 +257,7 @@ export const notifications = sqliteTable("notifications", {
   attempts: integer("attempts").notNull().default(0),
   createdAt: created(),
 });
-export const media = sqliteTable("media", {
+export const media = pgTable("media", {
   id: id(),
   userId: text("user_id")
     .notNull()
@@ -231,7 +271,7 @@ export const media = sqliteTable("media", {
   visibility: text("visibility").notNull().default("public"),
   createdAt: created(),
 });
-export const auditLogs = sqliteTable("audit_logs", {
+export const auditLogs = pgTable("audit_logs", {
   id: id(),
   userId: text("user_id").references(() => users.id),
   action: text("action").notNull(),
@@ -239,12 +279,12 @@ export const auditLogs = sqliteTable("audit_logs", {
   detail: text("detail").notNull().default(""),
   createdAt: created(),
 });
-export const rateLimits = sqliteTable("rate_limits", {
+export const rateLimits = pgTable("rate_limits", {
   id: id(),
   count: integer("count").notNull(),
-  expiresAt: integer("expires_at").notNull(),
+  expiresAt: bigint("expires_at", { mode: "number" }).notNull(),
 });
-export const storeOrders = sqliteTable("store_orders", {
+export const storeOrders = pgTable("store_orders", {
   id: id(),
   userId: text("user_id")
     .notNull()
@@ -255,7 +295,7 @@ export const storeOrders = sqliteTable("store_orders", {
   address: text("address").notNull(),
   createdAt: created(),
 });
-export const storeItems = sqliteTable("store_items", {
+export const storeItems = pgTable("store_items", {
   id: id(),
   orderId: text("order_id")
     .notNull()
@@ -265,4 +305,19 @@ export const storeItems = sqliteTable("store_items", {
     .references(() => content.id),
   quantity: integer("quantity").notNull(),
   unitAmount: integer("unit_amount").notNull(),
+});
+export const storeCheckouts = pgTable("store_checkouts", {
+  id: id(),
+  orderId: text("order_id")
+    .notNull()
+    .unique()
+    .references(() => storeOrders.id),
+  dedupe: text("dedupe").notNull().unique(),
+  fingerprint: text("fingerprint").notNull(),
+  providerId: text("provider_id").unique(),
+  paymentId: text("payment_id").unique(),
+  currency: text("currency").notNull().default("INR"),
+  mode: text("mode").notNull(),
+  expiresAt: text("expires_at").notNull(),
+  createdAt: created(),
 });

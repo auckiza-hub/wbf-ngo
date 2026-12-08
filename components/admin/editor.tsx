@@ -258,6 +258,34 @@ export function ContentEditor({
             {["document", "report", "video", "partner", "team"].includes(
               kind,
             ) && df("Document, video or profile URL", "url")}
+            {["document", "report"].includes(kind) && (
+              <>
+                <div className="form-grid">
+                  <Field label="Downloads category">
+                    <select
+                      value={form.data.downloadCategory || ""}
+                      onChange={(e) =>
+                        detail("downloadCategory", e.target.value)
+                      }
+                    >
+                      <option value="">Automatic from category</option>
+                      <option value="news">News & newsletters</option>
+                      <option value="organization">
+                        Organization documents
+                      </option>
+                      <option value="reports">Reports & financials</option>
+                      <option value="other">Other downloads</option>
+                    </select>
+                  </Field>
+                  {df("File type (e.g. PDF, DOCX)", "fileType")}
+                </div>
+                <p className="field-help">
+                  Use Admin → Downloads to upload and publish files on the
+                  Downloads page. Other documents and reports stay in their
+                  respective sections.
+                </p>
+              </>
+            )}
             {kind === "product" && (
               <div className="form-grid">
                 {df("Regular price (paise)", "price", "number", true)}

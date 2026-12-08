@@ -1,4 +1,503 @@
-/* The supplied artwork already includes the desktop headline. */
+/* About overview: introduction alongside the foundation's vision and mission. */
+
+/* ─── Cinematic About hero (matches the Team page poster) ─── */
+.about-cinematic-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 560px;
+  height: clamp(560px, 49vw, 780px);
+  background: #081d18;
+  color: #fff;
+}
+.about-cinematic-hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
+}
+.about-cinematic-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #041610e8 0%,
+    #041610b0 28%,
+    #04161032 55%,
+    #04161045 70%,
+    #041610ed 100%
+  );
+}
+.about-cinematic-hero::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  width: 380px;
+  height: 380px;
+  border: 55px solid #d9eee410;
+  border-radius: 50%;
+  right: -170px;
+  top: -190px;
+  pointer-events: none;
+}
+.about-cinematic-poster-title {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 28px 20px 0;
+}
+.glass-site #main-content .about-cinematic-poster-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  color: #d6e5db;
+  margin: 0 0 16px;
+}
+.glass-site #main-content .about-cinematic-hero h1 {
+  margin: 0;
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.065em;
+  color: #57dd95;
+}
+.about-cinematic-built {
+  display: block;
+  font: 400 clamp(25px, 3vw, 48px)/1.2 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: #edf3ed;
+  margin: 0 0 12px;
+  padding-left: 0.3em;
+}
+.about-cinematic-word {
+  display: block;
+  font-family: var(--sans);
+  font-size: clamp(56px, 12vw, 200px);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+  color: #57dd95;
+  text-shadow: 0 4px 30px #081d1830;
+}
+.about-cinematic-poster-footer {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  width: min(1600px, calc(100% - 80px));
+  margin-inline: auto;
+}
+.glass-site #main-content .about-cinematic-poster-footer p {
+  color: #e1eee4;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+.glass-site #main-content .about-cinematic-poster-footer .about-cinematic-poster-kicker {
+  color: #83e8ac;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  margin-bottom: 10px;
+}
+.about-cinematic-poster-footer a {
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 13px 22px;
+  border: 1px solid #95ddac66;
+  border-radius: 30px;
+  color: #f0fff4;
+  background: #102e22cc;
+  font-size: 13px;
+}
+.about-cinematic-poster-footer a:hover {
+  background: #245c3b;
+}
+@media (max-width: 700px) {
+  .about-cinematic-hero {
+    min-height: 550px;
+    height: 550px;
+  }
+  .about-cinematic-poster-title {
+    padding: 36px 12px 0;
+  }
+  .glass-site #main-content .about-cinematic-poster-label {
+    font-size: 8px;
+    letter-spacing: 0.18em;
+    margin-bottom: 28px;
+  }
+  .about-cinematic-built {
+    font-size: 26px;
+    margin-bottom: 14px;
+  }
+  .about-cinematic-hero-photo {
+    object-position: 50% center;
+  }
+  .about-cinematic-poster-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    bottom: 24px;
+    gap: 18px;
+    width: calc(100% - 32px);
+  }
+  .glass-site #main-content .about-cinematic-poster-footer p {
+    font-size: 12px;
+  }
+}
+
+/* ─── Original About photo‐hero (kept for partners) ─── */
+.glass-site .about-photo-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(460px, 40vw, 600px);
+  overflow: hidden;
+  padding: 0;
+  background: #103c2b;
+  color: #fff;
+}
+.about-photo-hero > img {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: block;
+  width: 52%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  z-index: -2;
+}
+.about-photo-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 42%, #103c2b4d 47%, #103c2b 52%);
+}
+.about-photo-hero-inner {
+  min-width: 0;
+  width: 48%;
+  margin-left: auto;
+  padding: 44px clamp(28px, 5vw, 80px) 44px clamp(24px, 3vw, 48px);
+}
+.about-photo-hero nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  color: #e4eddf;
+}
+.about-photo-hero nav a { text-decoration: underline; text-underline-offset: 4px; }
+.glass-site #main-content .about-photo-hero .eyebrow {
+  color: #cde4ad;
+  font-size: 11px;
+  letter-spacing: .12em;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+.glass-site #main-content .about-photo-hero h1 {
+  color: #fff;
+  font-size: clamp(34px, 4vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  font-weight: 700;
+  text-wrap: balance;
+  margin: 0 0 24px;
+}
+.glass-site #main-content .about-photo-hero-copy > p:last-child {
+  color: #e6eedf;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.7;
+  margin: 0;
+}
+.about-photo-hero a:focus-visible { outline: 2px solid #e4eddf; outline-offset: 5px; }
+@media (max-width: 700px) {
+  .glass-site .about-photo-hero {
+    display: block;
+    min-height: 0;
+  }
+  .about-photo-hero > img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-position: center 65%;
+    z-index: 0;
+  }
+  .about-photo-hero::before { display: none; }
+  .about-photo-hero-inner {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 28px 24px 36px;
+  }
+  .about-photo-hero-inner::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: 44px;
+    background: linear-gradient(0deg, #103c2b, transparent);
+  }
+  .about-photo-hero nav { margin-bottom: 24px; }
+  .glass-site #main-content .about-photo-hero h1 { font-size: clamp(32px, 8vw, 44px); }
+}
+.glass-site .about-overview {
+  background: #fff;
+  padding-block: clamp(40px, 6vw, 88px);
+}
+.about-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: clamp(32px, 5vw, 88px);
+}
+.about-overview-grid > * { min-width: 0; }
+.glass-site .about-overview-copy h2 {
+  color: #214d35;
+  font-size: clamp(30px, 3.2vw, 46px);
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  margin: 0 0 26px;
+}
+.glass-site .about-overview-copy > p,
+.glass-site .about-overview-purpose p {
+  color: #3e5649;
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+.glass-site .about-overview-copy > .field-help {
+  font-size: 13px;
+  color: #5c7163;
+  margin-block: 24px;
+}
+.glass-site .about-overview-copy > .button {
+  border-radius: 10px;
+  min-height: 48px;
+  padding: 12px 24px;
+}
+.about-overview-purpose {
+  display: grid;
+  gap: 24px;
+}
+.glass-site .about-overview-purpose > article {
+  padding: clamp(24px, 2.6vw, 40px);
+  border: 1px solid #d7e7e0;
+  border-radius: 20px;
+}
+.glass-site .about-overview-purpose .about-overview-vision {
+  background: linear-gradient(110deg, #e0eef1, #f1f7f6);
+}
+.glass-site .about-overview-purpose .about-overview-mission {
+  background: linear-gradient(110deg, #e0edcc, #f1f6e9);
+  border-color: #dce8d0;
+}
+.glass-site .about-overview-purpose h3 {
+  color: #226345;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+  margin: 0 0 16px;
+}
+.glass-site .about-overview-purpose p { margin: 0; }
+.glass-site .about-overview-commitment {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 32px;
+  border-top: 1px solid #dce7df;
+  padding-block: 32px;
+}
+.glass-site .about-overview-commitment h3 {
+  font-size: 22px;
+  color: #214d35;
+  margin: 0;
+}
+.glass-site .about-overview-commitment p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #526559;
+  margin: 0;
+}
+@media (max-width: 800px) {
+  .about-overview-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-overview-purpose { gap: 18px; }
+  .glass-site .about-overview-copy > p,
+  .glass-site .about-overview-purpose p { font-size: 16px; }
+  .glass-site .about-overview-commitment { grid-template-columns: 1fr; gap: 12px; }
+  .about-overview-copy .about-quick-links { gap: 8px 20px; }
+  .about-overview-copy .about-quick-links a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+.about-quick-links,
+.about-content-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin-top: 24px;
+}
+.about-quick-links a {
+  color: #245a3d;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.about-section-lead {
+  max-width: 800px;
+  margin: 18px 0 32px;
+  color: #526559;
+  line-height: 1.8;
+}
+.about-values-cards,
+.about-work-cards,
+.about-explore-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+.about-values-cards article,
+.about-work-cards article,
+.about-explore-cards > a {
+  padding: 30px;
+  border: 1px solid #dce6d8;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #fffffff5, #f6faf0d9);
+  box-shadow: 0 10px 32px #173e2610;
+}
+.about-values-cards svg {
+  color: #367449;
+  margin-bottom: 18px;
+}
+.about-detail-section h3 {
+  font-size: 21px;
+  line-height: 1.35;
+  margin: 0 0 14px;
+}
+.about-detail-section article p,
+.about-explore-cards p,
+.about-locations > p {
+  color: #526559;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+.about-work-number {
+  display: block;
+  margin-bottom: 22px;
+  color: #63905a;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.about-work-cards + .button {
+  margin-top: 30px;
+}
+.about-explore-cards > a {
+  display: flex;
+  flex-direction: column;
+  color: #214d35;
+}
+.about-explore-cards > a:hover {
+  background: #edf5e7;
+  border-color: #9dbb96;
+}
+.about-explore-cards svg {
+  margin-top: 24px;
+}
+.about-registration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid #dce6d8;
+  border-radius: 22px;
+  background: #ffffffd9;
+}
+.about-registration-grid > div {
+  padding: 22px 28px;
+  border-bottom: 1px solid #e4ebdf;
+}
+.about-registration-grid > div:nth-child(odd) {
+  border-right: 1px solid #e4ebdf;
+}
+.about-registration-grid dt {
+  font-size: 13px;
+  color: #667469;
+  margin-bottom: 8px;
+}
+.about-registration-grid dd {
+  margin: 0;
+  color: #214d35;
+  font-size: 17px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.about-locations {
+  margin-top: 48px;
+  padding: 32px;
+  border-radius: 22px;
+  background: #e9f1e2;
+  border: 1px solid #d5e2cb;
+}
+.about-locations ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 25px 0;
+  list-style: none;
+}
+.about-locations li {
+  padding: 8px 13px;
+  border: 1px solid #d6e2ce;
+  border-radius: 10px;
+  color: #365340;
+  background: #ffffffcf;
+  font-size: 13px;
+}
+@media (max-width: 1000px) {
+  .about-values-cards,
+  .about-work-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .about-explore-cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .about-values-cards,
+  .about-work-cards,
+  .about-registration-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-values-cards article,
+  .about-work-cards article,
+  .about-explore-cards > a,
+  .about-locations {
+    padding: 24px;
+  }
+  .about-registration-grid > div {
+    padding: 20px 24px;
+  }
+  .about-registration-grid > div:nth-child(odd) {
+    border-right: 0;
+  }
+}
 .glass-site.is-about {
   --site-header-height: 190px;
 }
@@ -28,7 +527,7 @@
 .glass-site.is-about
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: linear-gradient(120deg, #174a2bf5, #286646ed);
+  background: linear-gradient(120deg, #174a2b, #286646);
 }
 .glass-site .about-banner-link {
   background: #eef6e4dc;
@@ -41,7 +540,8 @@
   -webkit-backdrop-filter: blur(16px);
   font-weight: 650;
 }
-#our-purpose {
+#our-purpose,
+#mission-vision {
   /* The document already contributes 145px of scroll padding. */
   scroll-margin-top: max(0px, calc(var(--site-header-height) + 20px - 145px));
 }
@@ -100,7 +600,8 @@
   }
 }
 @media (max-width: 600px) {
-  #our-purpose {
+  #our-purpose,
+  #mission-vision {
     scroll-margin-top: max(0px, calc(var(--site-header-height) + 20px - 105px));
   }
   .about-banner-copy {

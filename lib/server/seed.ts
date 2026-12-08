@@ -1,3 +1,9 @@
+import type { Database } from "../../db/types";
+import {
+  updateEducationAndSkills,
+  updateWomenEnterpriseAndHealth,
+  updateCultureEnvironmentReliefRightsAndSports,
+} from "./thematic-update";
 import { focusAreas, navigation } from "../content";
 import imported from "./reference-seed.json";
 export const defaults = {
@@ -33,7 +39,35 @@ export const defaults = {
   })),
 };
 const now = "2026-10-24T00:00:00.000Z";
-export async function seed(db: D1Database) {
+async function updateStorePhotos(db: Database) {
+  const marker = "store-product-photos-v1";
+  if (
+    await db.prepare("SELECT id FROM settings WHERE id=?").bind(marker).first()
+  )
+    return;
+
+  // Only fill untouched imported listings; retain staff photos and product data.
+  const current = (await db.prepare("SELECT id,slug,source,image,data FROM content WHERE kind='product' AND COALESCE(TRIM(image),'')=''").all<{ id: string; slug: string; source: string; image: string; data: string }>()).results;
+  const updates = [];
+  for (const row of imported.filter((row) => row.kind === "product" && row.image)) {
+    const saved = current.find((item) => item.id === row.id && item.slug === row.slug && item.source === row.source);
+    if (!saved || !row.image) continue;
+    const data = JSON.parse(String(saved.data || "{}"));
+    if (Array.isArray(data.images) && data.images.length) continue;
+    // Compare the original value to avoid overwriting a concurrent staff edit.
+    updates.push(db.prepare("UPDATE content SET image=?,data=? WHERE id=? AND data=? AND COALESCE(TRIM(image),'')=''")
+      .bind(row.image, JSON.stringify({ ...data, images: row.data.images }), row.id, saved.data));
+  }
+  updates.push(
+    db
+      .prepare(
+        "INSERT OR IGNORE INTO settings(id,value,updated_at) VALUES(?,?,?)",
+      )
+      .bind(marker, "true", new Date().toISOString()),
+  );
+  await db.batch(updates);
+}
+export async function seed(db: Database) {
   // Upgrade existing installations without reseeding their content or settings.
   if (
     !(await db
@@ -64,8 +98,13 @@ export async function seed(db: D1Database) {
     ]);
   }
 
-  if (await db.prepare("SELECT id FROM settings WHERE id='seed-v1'").first())
+  if (await db.prepare("SELECT id FROM settings WHERE id='seed-v1'").first()) {
+    await updateEducationAndSkills(db);
+    await updateWomenEnterpriseAndHealth(db);
+    await updateCultureEnvironmentReliefRightsAndSports(db);
+    await updateStorePhotos(db);
     return;
+  }
   const rows: any[] = [
     ...focusAreas.map((f, i) => ({
       id: "program-" + f[0],
@@ -115,6 +154,9 @@ export async function seed(db: D1Database) {
       .bind("organization", JSON.stringify(defaults), now),
   );
   const roles: Record<string, string[]> = {
+    student: [],
+    internship: [],
+    apprenticeship: [],
     member: [],
     volunteer: [],
     staff: ["applications", "inbox"],
@@ -164,4 +206,8 @@ export async function seed(db: D1Database) {
     )
     .bind("seed-v1", "true", now)
     .run();
+  await updateEducationAndSkills(db);
+  await updateWomenEnterpriseAndHealth(db);
+  await updateCultureEnvironmentReliefRightsAndSports(db);
+  await updateStorePhotos(db);
 }

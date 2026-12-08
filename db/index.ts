@@ -1,13 +1,16 @@
-import { env } from "cloudflare:workers";
-import { drizzle } from "drizzle-orm/d1";
-import * as schema from "./schema";
-
-export function getDb() {
-  if (!env.DB) {
-    throw new Error(
-      "Cloudflare D1 binding `DB` is unavailable. Set the `d1` field in .openai/hosting.json to `DB` or let your control plane inject the real binding values before using the database."
-    );
+import { connectPostgres } from "./postgres";
+import { connectPglite } from "./pglite";
+import { config } from "../lib/server/env";
+import type { Database } from "./types";
+// Each warm Vercel Node instance keeps one connection to Supabase's pooler.
+// Lazy initialization keeps database access out of the build step.
+let connection: { database: Database } | undefined;
+export function getDb(): Database {
+  if (!config.DATABASE_URL) throw new Error("DATABASE_URL is required.");
+  if (!connection) {
+    connection = config.DATABASE_URL.startsWith("pglite://")
+      ? connectPglite(config.DATABASE_URL)
+      : connectPostgres(config.DATABASE_URL);
   }
-
-  return drizzle(env.DB, { schema });
+  return connection.database;
 }

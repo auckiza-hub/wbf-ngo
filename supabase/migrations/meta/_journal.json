@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795108754914,
+      "tag": "0000_unknown_mongu",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795108754915,
+      "tag": "0001_access_and_stock",
+      "breakpoints": true
+    }
+  ]
+}

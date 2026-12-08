@@ -16,6 +16,7 @@ import {
   type City,
 } from "@/lib/cities";
 import { useSite } from "./context";
+import { lockPageScroll } from "@/lib/scroll-lock";
 import { CityLandmark } from "./city-landmark";
 
 const storageKey = "wbf-preferred-city";
@@ -41,11 +42,7 @@ export function LocationPicker() {
   }, []);
   useEffect(() => {
     if (!open) return;
-    const previous = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.body.style.overflow = previous;
-    };
+    return lockPageScroll();
   }, [open]);
   const close = () => dialog.current?.close();
   const choose = (city: City) => setDraft(city);

@@ -1,54 +1,80 @@
-# Deployment and service configuration
+# Vercel deployment
 
-## Hosting
+## What goes where
 
-The Sites project is declared in `.openai/hosting.json`. It uses the `DB` D1 binding and `BUCKET` R2 binding. Private hosting keeps the platform's ChatGPT access gate in addition to the application's own accounts. Application roles still govern every protected API call.
+- **Vercel:** Next.js website, API handlers, static assets and scheduled cleanup.
+- **Supabase PostgreSQL:** accounts, sessions, roles, CMS edits, submissions, appointments, orders, payments, media metadata and other persistent application records.
+- **Supabase Storage:** uploaded images, PDFs and partnership documents in the private `wbf-files` bucket.
+- Bundled files under `public/` deploy with the website. Temporary shopping-bag/UI preferences may remain in the browser until a submission is completed.
 
-Build with `npm run build`. The generated Worker is under `dist/server`, with static assets under the build outputs. Sites packaging must include the manifest, matching build and generated Drizzle migrations. Publish the exact pushed commit. Sites provisions D1/R2 and applies schema migrations before deployment. Local `.wrangler/state`, `.dev.vars`, generated admin credentials and test artifacts must never be uploaded.
+The current workspace already points to `qpxwshgvrscluvfixiyl`. The earlier migration verified 402 records across 27 application tables. The original 11 uploaded objects (9,587,611 bytes) are preserved in `outputs/storage-backup/` with SHA-256 checksums. Those bytes still need importing into Storage. This code change does not publish a Vercel deployment or activate Storage without its server key.
 
-Standalone compatible Cloudflare hosting can use the generated Worker configuration, real D1/R2 IDs, HTTPS, managed secrets and the same migrations. Do not deploy this Worker to a static-only host. PostgreSQL migration would require replacing the persistence adapter and migrations.
+## 1. Finish Supabase configuration locally
 
-## Environment variables
+Use Node 22. The current `.env.local` already contains the database connection. Preserve it. In a new checkout, copy `.env.example` to `.env.local` and fill the variables.
 
-| Name                         | Purpose                                                                            |
-| ---------------------------- | ---------------------------------------------------------------------------------- |
-| `SETUP_TOKEN`                | Random 32+ character secret for one-time admin bootstrap. Remove after bootstrap.  |
-| `RAZORPAY_TEST_ENABLED`      | Exactly `true` to allow sandbox checkout.                                          |
-| `RAZORPAY_KEY_ID`            | Razorpay test public key; must start `rzp_test_`.                                  |
-| `RAZORPAY_KEY_SECRET`        | Razorpay test secret; server-only.                                                 |
-| `RAZORPAY_WEBHOOK_SECRET`    | HMAC secret for `/api/payments/webhook`.                                           |
-| `RESEND_API_KEY`             | Outbound email provider credential.                                                |
-| `EMAIL_FROM`                 | Verified sending identity owned by the actual operator.                            |
-| `CONTACT_NOTIFICATION_EMAIL` | Optional authorized inbox destination. No WBF address is automatically subscribed. |
+From Supabase **Settings → API Keys**, copy a server secret key into `.env.local` as `SUPABASE_SECRET_KEY`. A legacy `SUPABASE_SERVICE_ROLE_KEY` is also supported. The publishable key and database password do not replace this Storage credential. Keep secrets out of chat, Git and frontend variables.
 
-Use `.dev.vars` locally and managed runtime secrets in hosting. Never put secrets in the hosting manifest or frontend bundle.
+```sh
+npm ci
+npm run db:migrate
+npm run storage:setup
+npm run storage:import
+npm run storage:check
+npm run deploy:check
+npm run typecheck
+npm run build
+```
 
-## First administrator
+`db:migrate` applies only pending, checksummed SQL migrations. It includes the new private upload-ticket table and preserves existing records. `storage:setup` creates/configures a private bucket with a 10 MiB ceiling and the application's allowed formats. `storage:import` reads the local backup, verifies each source checksum, copies missing objects, downloads and verifies the result, and refuses to overwrite different destination bytes. It is resumable. Keep the backup after successful migration. To restore a relocated backup, run `npm run storage:import -- /absolute/path/manifest.json`.
 
-Use `scripts/bootstrap-admin.mjs` against the selected site with its setup token. For private hosting, the operator can run the request from an authenticated browser or an authorized existing service-access token. The endpoint requires the secret and refuses any subsequent bootstrap once an admin exists. Generated credentials belong in a local password manager or ignored local-access.json; change the password in My Account after handoff.
+The build does not migrate or seed the database. Do not put a migration command in Vercel's build command.
 
-Do not create an admin through public registration fields. Administrators can promote an already-registered, verified member in People & Access. Role changes revoke old sessions immediately.
+## 2. Import into Vercel
 
-## Razorpay sandbox
+Push the app source to your Git repository, then use **Vercel → Add New → Project → Import**. This workspace's Git root is `wbf/`: if your repository starts at that directory, choose root `.`; if your repository contains the parent `WBF/` layout, choose root `wbf`.
 
-1. Provide merchant-owned sandbox credentials and a webhook signing secret.
-2. Configure a webhook to the site's `/api/payments/webhook` URL for `payment.captured`, `payment.failed` and `refund.processed`.
-3. The route must be reachable by Razorpay. A private Sites access gate blocks unauthenticated provider callbacks; use an organization-approved public deployment or supported ingress before provider end-to-end testing. Do not change sharing automatically.
-4. Test order creation, captured verification, failure/cancellation, retries, duplicates, amount mismatch and refunds with the provider sandbox.
-5. Check the database and download an acknowledgement only after verified capture.
+| Setting | Value |
+| --- | --- |
+| Framework preset | Next.js |
+| Node.js version | 22.x |
+| Install command | `npm ci` |
+| Build command | `npm run build` |
+| Output directory | Leave Next.js default; do not enter `dist` |
+| Function region | Singapore (`sin1`), declared in `vercel.json` |
 
-The code rejects live keys. Enabling real payments is a separate reviewed release, requiring merchant identity, organization authorization, policies, reconciliation operations and verified receipt/tax wording. This build has no recurring-subscription or store-payment integration.
+Add these **server environment variables** under Project Settings → Environment Variables. Copy their values from `.env.local`; the file itself is excluded from deployment.
 
-## Email
+| Variable | Value / purpose |
+| --- | --- |
+| `DATABASE_URL` | Supabase transaction-pooler URI on port 6543; username `postgres.qpxwshgvrscluvfixiyl`; password must be URL-encoded |
+| `SUPABASE_URL` | `https://qpxwshgvrscluvfixiyl.supabase.co` |
+| `SUPABASE_SECRET_KEY` | Server secret from Supabase API Keys |
+| `SUPABASE_STORAGE_BUCKET` | `wbf-files` |
+| `CRON_SECRET` | Existing random value in `.env.local`; authorizes daily staging cleanup |
 
-Configure a verified sending domain before sending email. Verification and reset links are single use with expiry. Pending emails are stored in the outbox, not falsely marked delivered. Staff can retry queued/failed messages after configuration. Delivery status means provider acceptance, not proof that a mailbox received/read it. No background queue scheduler is installed; configure an authorized queue/cron consumer if automated retries are required.
+`APP_URL` can be set to the final HTTPS custom domain for social metadata. Otherwise the Vercel project domain is used.
 
-## Operations
+`DATABASE_MIGRATION_URL` is optional for local migration tools and not needed in Vercel. `SETUP_TOKEN` is only for bootstrapping an empty installation; the existing administrator is already migrated. Do not create a replacement account.
 
-- Configure and test D1 backup/export and recovery and R2 object retention. Do not assume a backup exists because storage is managed.
-- Add organization-approved error monitoring. The Worker logs server error messages; credentials and password fields are not logged.
-- Review permissions using separate editor, applications and finance accounts. Use least privilege.
-- Approve a personal-data retention schedule. Expired rate-limit buckets are cleaned during requests; session expiry is enforced on every request. Plan periodic removal of expired sessions/tokens, old drafts and obsolete personal records.
-- Link and verify the real domain, configure HTTPS, and verify canonical/OG links on that host.
-- Before public launch, replace preview policy notices with reviewed organization policies; confirm event/job/product validity, content rights, impact evidence and contact information.
-- Test accessibility with assistive technology and additional browsers/devices; the current browser report covers Chromium desktop, tablet and mobile dimensions.
+Set production values for **Production**. Use a separate Supabase test project for Preview/Development: sharing production credentials means preview writes also modify production data. Do not attach production secrets to untrusted pull-request previews.
+
+Optional integrations keep their existing variables: `RAZORPAY_TEST_ENABLED`, `STORE_PAYMENTS_ENABLED`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RESEND_API_KEY`, `EMAIL_FROM` and `CONTACT_NOTIFICATION_EMAIL`. Payment and email functionality remains disabled/queued until configured.
+
+Click **Deploy** after the local checks pass. The CLI alternative, from the app root, is `npx vercel` followed by `npx vercel --prod` after linking the correct project and configuring its variables. No CLI token or deployment has been created by this migration.
+
+## 3. Check the deployed app
+
+Open the homepage, sign in to `/admin/` using the existing account, create a clearly named test record, reload and confirm it is retained. Upload a public image and a private PDF. Verify public delivery, signed-in private delivery and signed-out denial. Test a file above 4.5 MB but within the app limit to confirm direct Storage uploads. Remove test records through the app when finished.
+
+Add your domain in Vercel and follow its DNS instructions. Point payment webhooks at the final HTTPS domain: `/api/payments/webhook` and `/api/store/payments/webhook`. Configure your email sender separately.
+
+`vercel.json` schedules `/api/cron/uploads` daily at 03:00 UTC. Vercel sends `CRON_SECRET` as a bearer token. This removes up to 1,000 expired staging objects per run, after signed upload URLs expire. You can also run `npm run storage:cleanup` locally; monitor failures/backlogs and increase scheduling if traffic warrants it.
+
+## Upload behavior
+
+Vercel functions have a [4.5 MB request/response body limit](https://vercel.com/docs/functions/limitations). Browser uploads therefore use [signed Supabase Storage upload URLs](https://supabase.com/docs/reference/javascript/storage-from-createsigneduploadurl). Completion requests contain only fields and opaque one-time tickets. The API enforces account permissions, expiry, purpose, size and file signature before publishing an object under a separate final key. Downloads redirect to a signed Storage URL lasting 60 seconds after the app checks access. The bucket remains private; do not add anonymous write policies or make it public.
+
+## Recovery and local state
+
+Old hosting configuration and original local state are archived under ignored `outputs/previous-hosting/`; they are not runtime dependencies and are excluded from Vercel deployment. Existing externally hosted resources have not been remotely deleted. SQL and file backups are private data, excluded by `.gitignore` and `.vercelignore`.

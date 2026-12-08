@@ -1,8 +1,8 @@
 /* One reading hierarchy across public pages, forms and the workspace. */
 :root {
   --sans: "DM Sans", Arial, sans-serif;
-  --serif: "Manrope", "DM Sans", Arial, sans-serif;
-  --heading-font: "Manrope", "DM Sans", Arial, sans-serif;
+  --serif: var(--sans);
+  --heading-font: var(--sans);
 }
 body {
   font-weight: 500;

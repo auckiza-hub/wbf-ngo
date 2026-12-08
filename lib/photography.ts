@@ -8,9 +8,21 @@ export const programPhotos: Record<
     src: "/images/focus/youth-education.jpeg",
     alt: "Participants learning practical skills at a WBF training centre",
   },
+  "skills-upskilling": {
+    src: "/images/focus/youth-education.jpeg",
+    alt: "Participants developing practical skills at a WBF training centre",
+  },
   "women-empowerment": {
     src: "/images/women-skill-training.jpeg",
     alt: "Women practising sewing during a WBF skills session",
+  },
+  "disaster-response-humanitarian-relief": {
+    src: "/images/focus/from-local-to.jpeg",
+    alt: "Community outreach with women and families",
+  },
+  entrepreneurship: {
+    src: "/images/women-skill-training.jpeg",
+    alt: "Women developing practical skills during a WBF training session",
   },
   "health-hygiene": {
     src: "/images/focus/community-healthcare.jpeg",

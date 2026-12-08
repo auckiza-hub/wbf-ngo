@@ -1,15 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  CalendarDays,
-  MapPin,
-  Pause,
-  Play,
-} from "lucide-react";
+import { useEffect, useState } from "react";
+import { ArrowRight, ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
 import { niceDate } from "@/lib/content";
 import { useSite } from "./context";
+import { FocusCarousel } from "./focus-carousel";
+import { StoriesMotion } from "./stories-motion";
+import { HappyInterns } from "./happy-interns";
 import {
   ButtonLink,
   SectionTitle,
@@ -18,22 +14,6 @@ import {
   CTABand,
 } from "./shared";
 
-const partners = [
-  ["inDrive", "indrive.svg", "https://indrive.com/"],
-  ["Medanta", "medanta.svg", "https://www.medanta.org/"],
-  [
-    "National Skill Development Corporation",
-    "nsdc.svg",
-    "https://nsdcindia.org/",
-  ],
-  ["Skill Council for Green Jobs", "scgj.jpg", "https://sscgj.in/"],
-  ["Skill India", "skill-india.svg", "https://www.skillindiadigital.gov.in/"],
-  [
-    "Ministry of Skill Development and Entrepreneurship",
-    "government-partners.jpg",
-    "https://www.msde.gov.in/",
-  ],
-];
 const pathways = [
   { value: "volunteer", label: "Give my time", href: "/become-a-volunteer/" },
   {
@@ -49,11 +29,23 @@ const pathways = [
   { value: "support", label: "Support the work", href: "/donate/" },
 ];
 
+const bannerPhotos = [
+  { image: "/images/home-community-pexels.jpg", width: 4608, height: 3072, alt: "A woman holding a young child among women and children at a gathering" },
+  { image: "/images/home-sewing-pexels.jpg", width: 5472, height: 3648, alt: "A woman in a red sari seated at a sewing machine" },
+];
+
 export function Home() {
   const { content, organization: o, user } = useSite();
-  const partnerViewport = useRef<HTMLDivElement>(null);
-  const [partnersPaused, setPartnersPaused] = useState(false);
   const [pathway, setPathway] = useState(pathways[0].value);
+  const [bannerIndex, setBannerIndex] = useState(0);
+  useEffect(() => {
+    // Start independently of image load events, which can precede hydration
+    // when a banner photo is already cached.
+    const timer = window.setInterval(() => {
+      if (!document.hidden) setBannerIndex((index) => (index + 1) % bannerPhotos.length);
+    }, 5000);
+    return () => window.clearInterval(timer);
+  }, []);
   const programs = content.filter((x) => x.kind === "program");
   const posts = content.filter((x) => x.kind === "post").slice(0, 3);
   const events = content
@@ -72,27 +64,30 @@ export function Home() {
     text:
       o.heroText ||
       "Together, we create opportunities for people to learn, thrive and build a better future.",
-    image: "/images/community-landscape-banner.png",
-    width: 1672,
-    height: 941,
-    alt: "Community gathering beneath a tree overlooking a lake and mountains — illustrative image",
     link: "/our-work/",
     action: "Explore our work",
-    note: "Illustrative image",
   };
   return (
     <>
-      <section className="portal-hero" aria-label="Welcome to WBF">
+      <section
+        className="portal-hero"
+        aria-label="Welcome to WBF"
+        aria-roledescription="carousel"
+        data-banner-slide={bannerIndex}
+      >
         <div className="portal-hero-stage">
-          <img
-            className="hero-photo portal-hero-photo"
-            src={hero.image}
-            alt={hero.alt}
-            width={hero.width}
-            height={hero.height}
-            fetchPriority="high"
-          />
-          <div className="portal-hero-shade" aria-hidden="true" />
+          {bannerPhotos.map((photo, index) => <img
+            key={photo.image}
+            className={"hero-photo portal-hero-photo portal-carousel-photo" + (bannerIndex === index ? " is-active" : "")}
+            src={photo.image}
+            alt={photo.alt}
+            width={photo.width}
+            height={photo.height}
+            aria-hidden={bannerIndex !== index}
+            fetchPriority={index === 0 ? "high" : "auto"}
+            loading="eager"
+            decoding={index === 0 ? "auto" : "async"}
+          />)}
           <div className="container portal-hero-inner">
             <div className="portal-hero-copy">
               <p className="eyebrow">{hero.eyebrow}</p>
@@ -109,96 +104,6 @@ export function Home() {
                   Become a volunteer <ArrowRight size={17} />
                 </a>
               </div>
-            </div>
-            <span className="portal-photo-note">{hero.note}</span>
-          </div>
-        </div>
-      </section>
-
-      <section className="portal-partners" aria-labelledby="partners-title">
-        <div className="container">
-          <div className="portal-section-heading">
-            <p className="eyebrow">TOGETHER, WE GO FURTHER</p>
-            <h2 id="partners-title">Our CSR &amp; Government Partners</h2>
-          </div>
-          <div className="portal-partner-toolbar">
-            <button
-              type="button"
-              className="portal-partner-pause"
-              aria-label={
-                partnersPaused ? "Resume partner logos" : "Pause partner logos"
-              }
-              aria-pressed={partnersPaused}
-              onClick={() => {
-                if (partnersPaused && partnerViewport.current)
-                  partnerViewport.current.scrollLeft = 0;
-                setPartnersPaused(!partnersPaused);
-              }}
-            >
-              {partnersPaused ? (
-                <Play size={14} aria-hidden="true" />
-              ) : (
-                <Pause size={14} aria-hidden="true" />
-              )}
-              {partnersPaused ? "Resume" : "Pause"}
-            </button>
-          </div>
-          <div
-            className="portal-partner-viewport"
-            ref={partnerViewport}
-            onScroll={(event) => {
-              if (event.currentTarget.scrollLeft > 0) setPartnersPaused(true);
-            }}
-            onBlur={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget))
-                event.currentTarget.scrollLeft = 0;
-            }}
-            onPointerDown={(event) => {
-              if (event.pointerType === "touch") setPartnersPaused(true);
-            }}
-          >
-            <div className="portal-partner-track" data-paused={partnersPaused}>
-              {[false, true].map((duplicate) => (
-                <ul
-                  className="portal-partner-grid"
-                  key={String(duplicate)}
-                  aria-label={duplicate ? undefined : "Foundation partners"}
-                  aria-hidden={duplicate || undefined}
-                >
-                  {partners.map(([name, src, url]) => (
-                    <li key={name}>
-                      <a
-                        href={url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`${name} — official website`}
-                        tabIndex={duplicate ? -1 : undefined}
-                      >
-                        {src === "government-partners.jpg" ? (
-                          <svg
-                            viewBox="0 0 222 60"
-                            role="img"
-                            aria-label={name}
-                          >
-                            <title>{name}</title>
-                            <image
-                              href="/partners/government-partners.jpg"
-                              width="900"
-                              height="60"
-                            />
-                          </svg>
-                        ) : (
-                          <img
-                            src={`/partners/${src}`}
-                            alt={name}
-                            loading="lazy"
-                          />
-                        )}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              ))}
             </div>
           </div>
         </div>
@@ -432,7 +337,7 @@ export function Home() {
           link="View all focus areas"
           href="/our-work/"
         />
-        <ProgramGrid items={programs} photographic />
+        <FocusCarousel><ProgramGrid items={programs} photographic /></FocusCarousel>
       </section>
 
       <section className="portal-account-band">
@@ -468,6 +373,8 @@ export function Home() {
         </div>
       </section>
 
+      <HappyInterns />
+      <StoriesMotion />
       <section className="section container portal-stories">
         <SectionTitle
           label="NEWS & STORIES"

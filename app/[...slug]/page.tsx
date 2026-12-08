@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { Site } from "@/components/site/app";
 import { publicData } from "@/lib/server/public";
 import { routeTitles } from "@/lib/content";
@@ -43,6 +43,7 @@ export async function generateMetadata({
       "admin",
       "user",
       "login",
+      "partner-login",
       "register",
       "reset-password",
       "verify-email",
@@ -61,6 +62,11 @@ export default async function Page({
 }) {
   const { slug } = await params;
   const query = await searchParams;
+  if (slug[0] === "csr-government-partners") redirect("/partners/#partner-logos");
+  if (slug[0] === "login" && query.context === "partner") {
+    const next = query.next ? `?next=${encodeURIComponent(query.next)}` : "";
+    redirect(`/partner-login/${next}`);
+  }
   const data = await publicData();
   if (
     slug[0] !== "admin" &&
@@ -84,11 +90,16 @@ export default async function Page({
     slug[1] &&
     ![
       "content",
+      "downloads",
+      "gallery",
       "applications",
+      "appointments",
       "donations",
       "store",
       "products",
       "users",
+      "employees",
+      "registrations",
       "media",
       "inbox",
       "notifications",

@@ -1,0 +1,124 @@
+.appointments-toolbar,
+.appointments-toolbar > div,
+.appointments-toolbar > span,
+.appointment-form-actions,
+.appointments-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.appointments-toolbar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.appointments-toolbar > span {
+  color: #526b5c;
+  font-size: 13px;
+}
+.appointments-toolbar > div {
+  flex-wrap: wrap;
+}
+.appointment-editor {
+  background: #fff;
+  border: 1px solid #dce8df;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.appointment-editor h2 {
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+.appointment-editor > p {
+  color: #637568;
+  font-size: 14px;
+}
+.appointment-editor fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.appointment-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.appointment-form-actions {
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.appointments-filters {
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.appointments-filters .search-field {
+  flex: 1;
+  min-width: min(280px, 100%);
+}
+.appointments-filters > select {
+  width: auto;
+  min-height: 44px;
+}
+.appointments-table {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e2eae4;
+  border-radius: 14px;
+}
+.appointments-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+.appointments-table th,
+.appointments-table td {
+  text-align: left;
+  padding: 16px;
+  border-bottom: 1px solid #e8eee9;
+  font-size: 14px;
+}
+.appointments-table th {
+  background: #f3f8f3;
+  color: #365c43;
+  font-size: 12px;
+}
+.appointments-table small {
+  display: block;
+  color: #64746a;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+.appointments-manager .status-requested {
+  background: #fff3dc;
+  color: #885b13;
+}
+.appointments-manager .status-scheduled {
+  background: #edf3ff;
+  color: #375b9d;
+}
+.appointments-manager .status-confirmed {
+  background: #e5f5ea;
+  color: #1f743b;
+}
+.appointments-manager .status-completed {
+  background: #eef0f1;
+  color: #4e5c58;
+}
+.appointments-manager .status-cancelled {
+  background: #fcebea;
+  color: #a13932;
+}
+@media (max-width: 650px) {
+  .appointment-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .appointment-editor {
+    padding: 16px;
+  }
+  .appointments-filters > select {
+    width: 100%;
+  }
+}

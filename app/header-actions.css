@@ -1,0 +1,107 @@
+/* Header action order: search, download, contribute, account, partner. */
+.glass-site .header-partner .header-account-menu {
+  width: 220px;
+}
+#partner-form {
+  scroll-margin-top: var(--site-header-height, 220px);
+}
+@media (max-width: 900px) {
+  .glass-site .header-partner .header-account-menu {
+    left: 0;
+    right: auto;
+    width: min(200px, calc(66.666vw - 28px));
+  }
+}
+.glass-site .masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.glass-site .masthead-actions > .header-action,
+.glass-site .masthead-actions .masthead-donate,
+.glass-site .header-account > .header-action {
+  min-height: 46px;
+  padding: 10px 12px;
+  font-size: 13px;
+  border-radius: 12px;
+}
+.glass-site .header-account-name {
+  max-width: 145px;
+}
+@media (min-width: 1200px) {
+  .glass-site .masthead-bar {
+    grid-template-columns: auto minmax(180px, 1fr) auto;
+    column-gap: 18px;
+  }
+  .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
+    width: 100%;
+    max-width: 480px;
+    justify-self: center;
+  }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .glass-site .masthead-bar {
+    grid-template-columns: auto minmax(220px, 1fr);
+  }
+  .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    max-width: 520px;
+    justify-self: end;
+  }
+  .glass-site .masthead-tools {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+  }
+  .glass-site .masthead-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .glass-site .masthead-actions.is-guest {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .glass-site .header-account > .header-action {
+    width: 100%;
+  }
+  .glass-site .masthead-nav {
+    grid-row: 3;
+  }
+}
+@media (max-width: 900px) {
+  .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    margin: 0;
+  }
+  .glass-site .masthead-nav > .mobile-search {
+    display: none;
+  }
+  .glass-site .masthead-actions,
+  .glass-site .masthead-actions.is-guest {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-row: 3;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 7px;
+  }
+  .glass-site .masthead-actions > .header-action,
+  .glass-site .masthead-actions .masthead-donate,
+  .glass-site .header-account > .header-action {
+    width: 100%;
+    min-width: 0;
+    padding: 9px 6px;
+    min-height: 44px;
+    font-size: 12px;
+  }
+  .glass-site .header-account-name {
+    max-width: 100%;
+  }
+}

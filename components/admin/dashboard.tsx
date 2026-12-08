@@ -25,6 +25,10 @@ import {
   ClipboardList,
   Eye,
   RefreshCw,
+  UserRoundCog,
+  ShieldCheck,
+  Package,
+  CalendarDays,
 } from "lucide-react";
 import { useSite } from "../site/context";
 import {
@@ -39,16 +43,33 @@ import {
 import { StoreManager } from "./store-manager";
 import { NavigationEditor } from "./navigation-editor";
 import { ContentEditor } from "./editor";
+import { Employees } from "./employees";
+import { Registrations } from "./registrations";
+import { DownloadsManager } from "./downloads-manager";
+import { GalleryManager } from "./gallery-manager";
+import { Appointments } from "./appointments";
 import { api } from "@/lib/client";
-import { money, niceDate, contentKinds, roleNames } from "@/lib/content";
+import { useMobileDrawer } from "@/hooks/use-mobile-drawer";
+import {
+  money,
+  niceDate,
+  contentKinds,
+  employeeRoles,
+  studentAccessRoles,
+} from "@/lib/content";
 const nav = [
   ["overview", "Overview", LayoutDashboard, ""],
   ["content", "Content studio", FileText, "content"],
+  ["downloads", "Downloads", Download, "content"],
+  ["gallery", "Gallery", ImageIcon, "content"],
   ["applications", "Applications", ClipboardList, "applications"],
+  ["appointments", "Appointments", CalendarDays, "inbox"],
   ["donations", "Donations", Heart, "donations"],
   ["products", "E-Store", ShoppingBag, "products"],
-  ["store", "E-Store inquiries", ShoppingBag, "donations"],
+  ["store", "E-Store orders", ShoppingBag, "donations"],
   ["users", "People & access", Users, "users"],
+  ["registrations", "Registrations", ClipboardList, "users"],
+  ["employees", "Employees", UserRoundCog, "users"],
   ["media", "Media library", ImageIcon, "media"],
   ["inbox", "Contact inbox", Inbox, "inbox"],
   ["notifications", "Email outbox", Mail, "notifications"],
@@ -69,7 +90,9 @@ export function Admin({ section = "overview" }: { section?: string }) {
     [editor, setEditor] = useState<any>(null),
     [detail, setDetail] = useState<any>(null),
     [busy, setBusy] = useState(false),
-    [mobile, setMobile] = useState(false);
+    [mobile, setMobile] = useState(false),
+    [toolSearch, setToolSearch] = useState("");
+  useMobileDrawer(mobile, setMobile, ".admin-sidebar", ".admin-main", ".admin-topbar .mobile-toggle", 760);
   const params = new URLSearchParams({
     q: query,
     status,
@@ -87,9 +110,25 @@ export function Admin({ section = "overview" }: { section?: string }) {
     }
   }
   useEffect(() => {
-    if (!user?.permissions?.length || section === "products") return;
+    if (
+      !user?.permissions?.length ||
+      ["products", "employees", "registrations", "downloads", "gallery", "appointments"].includes(section)
+    )
+      return;
     const timeout = setTimeout(() => load(), 180);
     return () => clearTimeout(timeout);
+  }, [user?.id, section, query, status, kind, page, from, to]);
+  useEffect(() => {
+    if (section !== "users" || !user?.permissions?.includes("users")) return;
+    const refresh = () => {
+      if (document.visibilityState === "visible") load();
+    };
+    window.addEventListener("focus", refresh);
+    const interval = setInterval(refresh, 30000);
+    return () => {
+      window.removeEventListener("focus", refresh);
+      clearInterval(interval);
+    };
   }, [user?.id, section, query, status, kind, page, from, to]);
   useEffect(() => {
     if (
@@ -134,11 +173,14 @@ export function Admin({ section = "overview" }: { section?: string }) {
           title="Welcome to the WBF workspace"
           text="Sign in with an authorized staff account to manage the foundation’s work."
           href={
-            "/login/?next=/admin/" +
+            "/login/?type=admin&next=/admin/" +
             (section === "overview" ? "" : section + "/")
           }
-          label="Sign in"
+          label="Admin login"
         />
+        <a className="button secondary" href="/login/?type=employee">
+          Employee ID login
+        </a>
       </div>
     );
   if (!user.permissions?.length)
@@ -190,12 +232,23 @@ export function Admin({ section = "overview" }: { section?: string }) {
       : filteredContent;
   return (
     <div className="admin-app">
-      <aside className={"admin-sidebar " + (mobile ? "open" : "")}>
+      {mobile && <button type="button" className="workspace-menu-backdrop admin-backdrop" aria-label="Dismiss administration menu" onClick={() => setMobile(false)} />}
+      <aside className={"admin-sidebar " + (mobile ? "open" : "")} id="admin-navigation">
+        <button type="button" className="workspace-menu-close admin-drawer-close" aria-label="Close administration menu" onClick={() => setMobile(false)}><X size={22} /></button>
         <Brand light />
         <p className="workspace-label">FOUNDATION WORKSPACE</p>
         <nav aria-label="Administration">
           {nav
-            .filter((n) => !n[3] || user.permissions.includes(n[3]))
+            .filter(
+              (n) =>
+                (!n[3] || user.permissions.includes(n[3])) &&
+                (!["employees", "downloads"].includes(n[0]) || user.roles.includes("admin")),
+            )
+            .filter(
+              (item) =>
+                !toolSearch ||
+                item[1].toLowerCase().includes(toolSearch.toLowerCase()),
+            )
             .map(([key, label, Icon]) => (
               <a
                 className={section === key ? "active" : ""}
@@ -208,6 +261,16 @@ export function Admin({ section = "overview" }: { section?: string }) {
             ))}
         </nav>
         <div className="admin-sidebar-bottom">
+          {user.roles.includes("admin") && (
+            <a className="admin-team-promo" href="/admin/employees/">
+              <ShieldCheck size={23} />
+              <strong>Build your team</strong>
+              <span>Create employees and assign the right access.</span>
+              <b>
+                Manage employees <ArrowUpRight size={15} />
+              </b>
+            </a>
+          )}
           <a href="/" target="_blank">
             <ArrowUpRight size={17} /> View website
           </a>
@@ -218,7 +281,11 @@ export function Admin({ section = "overview" }: { section?: string }) {
             onClick={async () => {
               await api("auth/logout", "POST", {});
               await refreshUser();
-              location.assign("/login/");
+              location.assign(
+                user.account_type === "employee"
+                  ? "/login/?type=employee"
+                  : "/login/?type=admin",
+              );
             }}
           >
             <LogOut size={17} /> Sign out
@@ -231,12 +298,23 @@ export function Admin({ section = "overview" }: { section?: string }) {
             className="mobile-toggle icon-button"
             onClick={() => setMobile(!mobile)}
             aria-label="Toggle administration menu"
+            aria-expanded={mobile}
+            aria-controls="admin-navigation"
           >
             {mobile ? <X /> : <Menu />}
           </button>
           <span>
             Workspace <span className="muted">/ {label}</span>
           </span>
+          <label className="admin-tool-search">
+            <Search size={17} />
+            <input
+              aria-label="Find workspace tool"
+              placeholder="Find a workspace tool…"
+              value={toolSearch}
+              onChange={(event) => setToolSearch(event.target.value)}
+            />
+          </label>
           <div>
             <span className="admin-avatar">{user.name[0]}</span>
             <span>
@@ -261,11 +339,23 @@ export function Admin({ section = "overview" }: { section?: string }) {
               <p>
                 {section === "overview"
                   ? "Your community’s work, at a glance."
+                  : section === "appointments"
+                    ? "Review website requests, schedule meetings and track appointment status."
+                  : section === "gallery"
+                    ? "Add photos and video links, and manage what appears in the public galleries."
                   : section === "products"
                     ? "Manage products, images, prices and availability in your store."
                     : section === "content"
                       ? "Create, refine, and publish the stories behind your work."
-                      : "Keep every record clear, current, and connected."}
+                      : section === "downloads"
+                        ? "Upload files and manage what appears on the public Downloads page."
+                      : section === "users"
+                        ? "Student accounts and team access, with their account status and latest sign-in. Students keep their base role when access changes."
+                        : section === "registrations"
+                          ? "Review participation requests and generate approved account credentials."
+                          : section === "employees"
+                            ? "Create employee accounts, assign their work and manage team access."
+                            : "Keep every record clear, current, and connected."}
               </p>
             </div>
             {section === "content" ? (
@@ -288,7 +378,9 @@ export function Admin({ section = "overview" }: { section?: string }) {
               >
                 <Plus size={17} /> Create content
               </button>
-            ) : section === "products" ? null : (
+            ) : ["products", "employees", "registrations", "downloads", "gallery", "appointments"].includes(
+                section,
+              ) ? null : (
               <button className="button secondary small" onClick={load}>
                 <RefreshCw size={15} /> Refresh
               </button>
@@ -304,21 +396,18 @@ export function Admin({ section = "overview" }: { section?: string }) {
               </button>
             </Notice>
           )}
-          {section === "overview" && (
-            <div className="admin-shortcuts">
-              {nav
-                .filter((n) => n[3] && user.permissions.includes(n[3]))
-                .map(([key, label, Icon]) => (
-                  <a href={`/admin/${key}/`} key={key}>
-                    <Icon size={19} />
-                    <span>{label}</span>
-                    <ArrowUpRight size={15} />
-                  </a>
-                ))}
-            </div>
-          )}
-          {section === "products" ? (
+          {section === "appointments" ? (
+            <Appointments />
+          ) : section === "gallery" ? (
+            <GalleryManager />
+          ) : section === "downloads" ? (
+            <DownloadsManager />
+          ) : section === "products" ? (
             <StoreManager />
+          ) : section === "employees" ? (
+            <Employees />
+          ) : section === "registrations" ? (
+            <Registrations />
           ) : section === "overview" ? (
             <>
               <div className="overview-controls">
@@ -333,44 +422,99 @@ export function Admin({ section = "overview" }: { section?: string }) {
                 <Loading />
               ) : (
                 <>
-                  <div className="admin-stat-grid">
-                    {[
-                      [
-                        Heart,
-                        "Verified test donations",
-                        data.donations ? money(data.donations.amount) : null,
-                        "From captured payments",
-                      ],
-                      [
-                        ClipboardList,
-                        "Applications",
-                        data.applications?.total,
-                        "Submitted applications",
-                      ],
-                      [
-                        Users,
-                        "Community accounts",
-                        data.users?.total,
-                        "Registered members",
-                      ],
-                      [
-                        FileText,
-                        "Published content",
-                        data.content?.total,
-                        "Visible on the website",
-                      ],
-                    ]
-                      .filter((x) => x[2] !== null && x[2] !== undefined)
-                      .map(([Icon, label, value, note]: any) => (
-                        <div className="admin-stat" key={label}>
-                          <span>
-                            <Icon size={20} />
-                          </span>
-                          <p>{label}</p>
-                          <strong>{value}</strong>
-                          <small>{note}</small>
+                  <div className="admin-summary-grid">
+                    <div className="admin-stat-grid">
+                      {[
+                        [
+                          Heart,
+                          "Verified test donations",
+                          data.donations ? money(data.donations.amount) : null,
+                          "From captured payments",
+                        ],
+                        [
+                          ClipboardList,
+                          "Applications",
+                          data.applications?.total,
+                          "Submitted applications",
+                        ],
+                        [
+                          Users,
+                          "Community accounts",
+                          data.users?.total,
+                          "Registered members",
+                        ],
+                        [
+                          FileText,
+                          "Published content",
+                          data.content?.total,
+                          "Visible on the website",
+                        ],
+                      ]
+                        .filter((x) => x[2] !== null && x[2] !== undefined)
+                        .map(([Icon, label, value, note]: any) => (
+                          <div className="admin-stat" key={label}>
+                            <span>
+                              <Icon size={20} />
+                            </span>
+                            <p>{label}</p>
+                            <strong>{value}</strong>
+                            <small>{note}</small>
+                          </div>
+                        ))}
+                    </div>
+                    <div className="admin-card admin-product-statistic">
+                      <div className="admin-panel-heading">
+                        <div>
+                          <h2>Product overview</h2>
+                          <p className="muted">Your catalog, at a glance.</p>
                         </div>
-                      ))}
+                        <Package size={22} />
+                      </div>
+                      {data.products ? (
+                        <>
+                          <div
+                            className="admin-product-donut"
+                            role="img"
+                            aria-label={`${data.products.total} products: ${data.products.published} published, ${data.products.draft} drafts, ${data.products.archived} archived`}
+                            style={{
+                              background: data.products.total
+                                ? `conic-gradient(#075b35 0% ${(data.products.published / data.products.total) * 100}%, #49b67c ${(data.products.published / data.products.total) * 100}% ${((data.products.published + data.products.draft) / data.products.total) * 100}%, #bbe4cd ${((data.products.published + data.products.draft) / data.products.total) * 100}% 100%)`
+                                : "#e4efea",
+                            }}
+                          >
+                            <span>
+                              <small>Total</small>
+                              <strong>{data.products.total}</strong>
+                              <small>Products</small>
+                            </span>
+                          </div>
+                          <div className="admin-product-legend">
+                            {[
+                              ["Published", data.products.published],
+                              ["Draft", data.products.draft],
+                              ["Archived", data.products.archived],
+                            ].map(([label, value], index) => (
+                              <div key={label}>
+                                <i className={`legend-${index}`} />
+                                <span>{label}</span>
+                                <strong>{value}</strong>
+                              </div>
+                            ))}
+                          </div>
+                          <a className="text-link" href="/admin/products/">
+                            Manage products <ArrowUpRight size={15} />
+                          </a>
+                        </>
+                      ) : (
+                        <div className="admin-workspace-tip">
+                          <ShieldCheck size={35} />
+                          <h3>Welcome to your workspace</h3>
+                          <p>
+                            Your assigned tools are available in the sidebar.
+                          </p>
+                        </div>
+                      )}
+                    </div>
                   </div>
                   <div className="overview-grid">
                     <div className="admin-card">
@@ -425,6 +569,53 @@ export function Admin({ section = "overview" }: { section?: string }) {
                       </a>
                     </div>
                   </div>
+                  {data.recentDonations && (
+                    <div className="admin-card">
+                      <div className="admin-panel-heading">
+                        <div>
+                          <h2>Recent contributions</h2>
+                          <p className="muted">
+                            Latest donation records and payment status.
+                          </p>
+                        </div>
+                        <a className="text-link" href="/admin/donations/">
+                          View all <ArrowUpRight size={15} />
+                        </a>
+                      </div>
+                      {data.recentDonations.length ? (
+                        <div className="table-scroll">
+                          <table>
+                            <thead>
+                              <tr>
+                                <th>Contributor</th>
+                                <th>Purpose</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {data.recentDonations.map((donation: any) => (
+                                <tr key={donation.id}>
+                                  <td>{donation.name}</td>
+                                  <td>{donation.purpose}</td>
+                                  <td>{money(donation.amount)}</td>
+                                  <td>
+                                    <Status status={donation.status} />
+                                  </td>
+                                  <td>{niceDate(donation.created_at)}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      ) : (
+                        <p className="muted">
+                          New contribution records will appear here.
+                        </p>
+                      )}
+                    </div>
+                  )}
                   {data.activity && (
                     <div className="admin-card">
                       <h2>Recent activity</h2>
@@ -595,8 +786,13 @@ export function Admin({ section = "overview" }: { section?: string }) {
                               ? ["new", "read", "resolved"]
                               : section === "store"
                                 ? [
-                                    "inquiry",
-                                    "contacted",
+                                    "payment_pending",
+                                    "paid",
+                                    "processing",
+                                    "shipped",
+                                    "delivered",
+                                    "paid_review",
+                                    "refunded",
                                     "cancelled",
                                     "fulfilled",
                                   ]
@@ -713,9 +909,11 @@ export function Admin({ section = "overview" }: { section?: string }) {
                           ) : section === "users" ? (
                             <>
                               <th>Person</th>
-                              <th>Role</th>
+                              <th>Account & access</th>
                               <th>Verified</th>
                               <th>Access</th>
+                              <th>Joined</th>
+                              <th>Last sign-in</th>
                               <th>Actions</th>
                             </>
                           ) : section === "audit" ? (
@@ -796,20 +994,69 @@ export function Admin({ section = "overview" }: { section?: string }) {
                                   <strong>{r.name}</strong>
                                   <small>{r.email}</small>
                                 </td>
-                                <td>{r.roles.join(", ")}</td>
+                                <td>
+                                  <strong
+                                    style={{ textTransform: "capitalize" }}
+                                  >
+                                    {r.account_type}
+                                  </strong>
+                                  <small>
+                                    {r.roles
+                                      .filter(
+                                        (role: string) =>
+                                          role !== r.account_type,
+                                      )
+                                      .join(", ") || "Base access"}
+                                  </small>
+                                  {r.employee_id && (
+                                    <small className="employee-id">
+                                      {r.employee_id}
+                                    </small>
+                                  )}
+                                </td>
                                 <td>{r.verified ? "Verified" : "Pending"}</td>
                                 <td>
                                   <Status
-                                    status={r.active ? "active" : "inactive"}
+                                    status={
+                                      r.registration_status &&
+                                      r.registration_status !== "approved"
+                                        ? r.registration_status
+                                        : r.active
+                                          ? "active"
+                                          : "inactive"
+                                    }
                                   />
                                 </td>
+                                <td>{niceDate(r.created_at)}</td>
                                 <td>
-                                  <button
-                                    className="table-button"
-                                    onClick={() => setDetail(r)}
-                                  >
-                                    Manage
-                                  </button>
+                                  {r.last_login_at
+                                    ? new Date(r.last_login_at).toLocaleString(
+                                        "en-IN",
+                                        {
+                                          timeZone: "Asia/Kolkata",
+                                          dateStyle: "medium",
+                                          timeStyle: "short",
+                                        },
+                                      ) + " IST"
+                                    : "Not signed in yet"}
+                                </td>
+                                <td>
+                                  {r.registration_status &&
+                                  r.registration_status !== "approved" ? (
+                                    <a
+                                      className="table-button"
+                                      href="/admin/registrations/"
+                                    >
+                                      Review registration
+                                    </a>
+                                  ) : (
+                                    <button
+                                      className="table-button"
+                                      onClick={() => setDetail(r)}
+                                    >
+                                      Manage
+                                    </button>
+                                  )}
                                 </td>
                               </>
                             ) : section === "audit" ? (
@@ -984,7 +1231,10 @@ function RecordDetail({ section, item, busy, onClose, onSave }: any) {
         {section === "inbox" && (
           <div className="message-body">
             <h3>{item.subject}</h3>
-            <p>{item.message}</p>
+            <p style={{ whiteSpace: "pre-wrap" }}>{item.message}</p>
+            {Array.from(new Set<string>(String(item.message).match(/\/api\/partner-documents\/[a-f0-9-]{36}\/[0-2]\.(?:pdf|doc|jpg|png)\b/g) || [])).map((url, index) => (
+              <p key={url}><a href={url} download>Download supporting document {index + 1}</a></p>
+            ))}
           </div>
         )}
         {section === "store" && (
@@ -1051,19 +1301,56 @@ function RecordDetail({ section, item, busy, onClose, onSave }: any) {
               if (section === "users") {
                 b.active = b.active === "on";
                 b.verified = b.verified === "on";
+                if (item.account_type === "student")
+                  b.access = new FormData(e.currentTarget).getAll("access");
               }
               onSave(b);
             }}
           >
             {section === "users" ? (
               <>
-                <Field label="Role">
-                  <select name="role" defaultValue={item.roles[0] || "member"}>
-                    {roleNames.map((r) => (
-                      <option key={r}>{r}</option>
-                    ))}
-                  </select>
-                </Field>
+                {item.account_type === "student" ? (
+                  <>
+                    <Notice>
+                      <strong>Permanent base role: Student</strong>
+                      <br />
+                      Extra access is added to the same account. The Student
+                      identity and login remain unchanged.
+                    </Notice>
+                    <input type="hidden" name="role" value="student" />
+                    <fieldset className="student-access-options">
+                      <legend>Additional access</legend>
+                      {studentAccessRoles.map((access) => (
+                        <label className="check-label" key={access}>
+                          <input
+                            type="checkbox"
+                            name="access"
+                            value={access}
+                            defaultChecked={item.roles.includes(access)}
+                          />
+                          {access.charAt(0).toUpperCase() + access.slice(1)}
+                        </label>
+                      ))}
+                    </fieldset>
+                  </>
+                ) : (
+                  <Field
+                    label={
+                      item.account_type === "employee"
+                        ? "Assigned employee work"
+                        : "Base role"
+                    }
+                  >
+                    <select name="role" defaultValue={item.roles[0]}>
+                      {(item.account_type === "employee"
+                        ? employeeRoles
+                        : ["admin"]
+                      ).map((r) => (
+                        <option key={r}>{r}</option>
+                      ))}
+                    </select>
+                  </Field>
+                )}
                 <label className="check-label">
                   <input
                     type="checkbox"
@@ -1114,7 +1401,29 @@ function RecordDetail({ section, item, busy, onClose, onSave }: any) {
                         ]
                       : section === "inbox"
                         ? ["new", "read", "resolved"]
-                        : ["inquiry", "contacted", "cancelled", "fulfilled"]
+                        : [
+                            item.status,
+                            ...((
+                              {
+                                paid: [
+                                  "processing",
+                                  "shipped",
+                                  "delivered",
+                                  "fulfilled",
+                                ],
+                                processing: [
+                                  "shipped",
+                                  "delivered",
+                                  "fulfilled",
+                                ],
+                                shipped: ["delivered", "fulfilled"],
+                                delivered: ["fulfilled"],
+                                payment_pending: ["cancelled"],
+                                inquiry: ["cancelled"],
+                                contacted: ["cancelled"],
+                              } as Record<string, string[]>
+                            )[item.status] || []),
+                          ]
                     ).map((s) => (
                       <option key={s}>{s}</option>
                     ))}
@@ -1232,8 +1541,8 @@ function SettingsPanel({ data, onSave, busy }: any) {
       >
         <h2>Role permissions</h2>
         <p className="muted">
-          Grant the minimum access a role needs. Administrator permissions are
-          fixed.
+          Configure employee work profiles. Student, Member and Volunteer access
+          never grants administration. Administrator permissions are fixed.
         </p>
         <Field label="Role">
           <select
@@ -1247,11 +1556,9 @@ function SettingsPanel({ data, onSave, busy }: any) {
               );
             }}
           >
-            {roleNames
-              .filter((r) => r !== "admin")
-              .map((r) => (
-                <option key={r}>{r}</option>
-              ))}
+            {employeeRoles.map((r) => (
+              <option key={r}>{r}</option>
+            ))}
           </select>
         </Field>
         <div className="interest-grid">
@@ -1262,10 +1569,6 @@ function SettingsPanel({ data, onSave, busy }: any) {
             "applications",
             "donations",
             "inbox",
-            "users",
-            "settings",
-            "audit",
-            "notifications",
           ].map((p) => (
             <label className="check-label" key={p}>
               <input

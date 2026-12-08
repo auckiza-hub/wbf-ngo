@@ -114,8 +114,8 @@ test("header and city selection fit narrow screens, and a long city name stays c
     await page.goto("/");
     const trigger = page.locator(".masthead-location");
     const box = await trigger.boundingBox();
-    const actions = await page.locator(".masthead-actions").boundingBox();
-    expect(box!.x + box!.width).toBeLessThanOrEqual(actions!.x + 1);
+    expect(box!.x).toBeGreaterThanOrEqual(0);
+    expect(box!.x + box!.width).toBeLessThanOrEqual(width + 1);
     await trigger.click();
     const dialog = page.getByRole("dialog");
     const search = dialog.getByRole("textbox", {
@@ -141,9 +141,8 @@ test("header and city selection fit narrow screens, and a long city name stays c
       ),
     ).toBeTruthy();
     const after = await trigger.boundingBox();
-    const actionAfter = await page.locator(".masthead-actions").boundingBox();
-    expect(after!.x + after!.width).toBeLessThanOrEqual(actionAfter!.x + 1);
-    if (width < 901) {
+    expect(after!.x + after!.width).toBeLessThanOrEqual(width + 1);
+    if (width <= 1100) {
       await page
         .getByRole("button", { name: "Open menu", exact: true })
         .click();

@@ -396,6 +396,7 @@
     "slug": "saad-khan",
     "title": "Saad Khan",
     "summary": "Media & Communication Head",
+    "image": "/images/saad-khan.jpeg",
     "body": "",
     "sort": 0,
     "source": "https://wbfngo.org/our-team/",
@@ -409,6 +410,7 @@
     "slug": "farha-naaz",
     "title": "Farha Naaz",
     "summary": "Chief Operating Officer",
+    "image": "/images/farha-naaz.jpeg",
     "body": "",
     "sort": 1,
     "source": "https://wbfngo.org/our-team/",
@@ -422,6 +424,7 @@
     "slug": "shivam-mehrotra",
     "title": "Shivam Mehrotra",
     "summary": "Chief Executive Officer",
+    "image": "/images/shivam-mehrotra.jpeg",
     "body": "",
     "sort": 2,
     "source": "https://wbfngo.org/our-team/",
@@ -435,6 +438,7 @@
     "slug": "zahid-khan",
     "title": "Zahid Khan",
     "summary": "Manager",
+    "image": "/images/zahid-khan.jpeg",
     "body": "",
     "sort": 3,
     "source": "https://wbfngo.org/our-team/",
@@ -454,8 +458,12 @@
       "price": 499900,
       "salePrice": 199900,
       "saleUntil": "2026-12-31T13:53",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/crystal-beaded-bag-1.webp"
+      ]
+    },
+    "image": "/images/products/crystal-beaded-bag-1.webp"
   },
   {
     "id": "product-68",
@@ -469,8 +477,14 @@
       "price": 45000,
       "salePrice": 29900,
       "saleUntil": "2026-12-31T13:47",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/beaded-neck-chain-1.webp",
+        "/images/products/beaded-neck-chain-2.webp",
+        "/images/products/beaded-neck-chain-3.webp"
+      ]
+    },
+    "image": "/images/products/beaded-neck-chain-1.webp"
   },
   {
     "id": "product-67",
@@ -484,8 +498,15 @@
       "price": 45000,
       "salePrice": 29900,
       "saleUntil": "2026-12-31T13:46",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/crochet-sunglasses-mat-1.webp",
+        "/images/products/crochet-sunglasses-mat-2.webp",
+        "/images/products/crochet-sunglasses-mat-3.webp",
+        "/images/products/crochet-sunglasses-mat-4.webp"
+      ]
+    },
+    "image": "/images/products/crochet-sunglasses-mat-1.webp"
   },
   {
     "id": "product-66",
@@ -499,14 +520,18 @@
       "price": 99900,
       "salePrice": 25000,
       "saleUntil": "2026-12-31T13:35",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/upcycled-bag-1.webp"
+      ]
+    },
+    "image": "/images/products/upcycled-bag-1.webp"
   },
   {
     "id": "product-65",
     "kind": "product",
     "slug": "handmade-crochet-d-coratives",
-    "title": "Handmade Crochet D\u00e9coratives",
+    "title": "Handmade Crochet Décoratives",
     "summary": "Handcrafted item listed in the WBF store.",
     "category": "Handcrafted",
     "source": "https://wbfngo.org/store/",
@@ -514,8 +539,12 @@
       "price": 199900,
       "salePrice": 39900,
       "saleUntil": "2026-12-31T18:45",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-crochet-d-coratives-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-crochet-d-coratives-1.webp"
   },
   {
     "id": "product-64",
@@ -529,8 +558,12 @@
       "price": 49900,
       "salePrice": 10000,
       "saleUntil": "2026-12-01T18:43",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/crochet-earrings-1.webp"
+      ]
+    },
+    "image": "/images/products/crochet-earrings-1.webp"
   },
   {
     "id": "product-63",
@@ -544,8 +577,13 @@
       "price": 109900,
       "salePrice": 49900,
       "saleUntil": "2026-10-31T18:37",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/crochet-key-chain-1.webp",
+        "/images/products/crochet-key-chain-2.webp"
+      ]
+    },
+    "image": "/images/products/crochet-key-chain-1.webp"
   },
   {
     "id": "product-62",
@@ -559,8 +597,14 @@
       "price": 599900,
       "salePrice": 349900,
       "saleUntil": "2026-08-31T14:32",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handcrafted-cor-set-for-women-1.webp",
+        "/images/products/handcrafted-cor-set-for-women-2.webp",
+        "/images/products/handcrafted-cor-set-for-women-3.webp"
+      ]
+    },
+    "image": "/images/products/handcrafted-cor-set-for-women-1.webp"
   },
   {
     "id": "product-60",
@@ -574,8 +618,12 @@
       "price": 299900,
       "salePrice": 259900,
       "saleUntil": "2026-08-01T18:51",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/warli-art-laptop-bag-1.webp"
+      ]
+    },
+    "image": "/images/products/warli-art-laptop-bag-1.webp"
   },
   {
     "id": "product-59",
@@ -589,8 +637,12 @@
       "price": 1000000,
       "salePrice": 399900,
       "saleUntil": "2026-10-01T18:39",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handcrafted-stole-traditional-indian-hand-painted-madhubani-art-1.webp"
+      ]
+    },
+    "image": "/images/products/handcrafted-stole-traditional-indian-hand-painted-madhubani-art-1.webp"
   },
   {
     "id": "product-58",
@@ -604,8 +656,12 @@
       "price": 399900,
       "salePrice": 159900,
       "saleUntil": "2026-10-01T18:29",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/madhubani-painted-paper-mache-bowl-1.webp"
+      ]
+    },
+    "image": "/images/products/madhubani-painted-paper-mache-bowl-1.webp"
   },
   {
     "id": "product-57",
@@ -619,8 +675,12 @@
       "price": 399900,
       "salePrice": 199900,
       "saleUntil": "2026-09-01T18:27",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/madhubani-painted-paper-mache-planter-1.webp"
+      ]
+    },
+    "image": "/images/products/madhubani-painted-paper-mache-planter-1.webp"
   },
   {
     "id": "product-56",
@@ -634,8 +694,12 @@
       "price": 199900,
       "salePrice": 109900,
       "saleUntil": "2026-08-31T18:24",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handcrafted-madhubani-painted-paper-mache-pen-stand-1.webp"
+      ]
+    },
+    "image": "/images/products/handcrafted-madhubani-painted-paper-mache-pen-stand-1.webp"
   },
   {
     "id": "product-53",
@@ -649,8 +713,12 @@
       "price": 109900,
       "salePrice": 99900,
       "saleUntil": "2026-08-31T15:57",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/plantable-notebook-1.webp"
+      ]
+    },
+    "image": "/images/products/plantable-notebook-1.webp"
   },
   {
     "id": "product-51",
@@ -664,8 +732,12 @@
       "price": 79900,
       "salePrice": 59900,
       "saleUntil": "2026-07-31T15:44",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/plantable-rakhi-1.webp"
+      ]
+    },
+    "image": "/images/products/plantable-rakhi-1.webp"
   },
   {
     "id": "product-50",
@@ -679,8 +751,12 @@
       "price": 100000,
       "salePrice": 59900,
       "saleUntil": "2026-07-31T15:39",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/plantable-bookmark-1.webp"
+      ]
+    },
+    "image": "/images/products/plantable-bookmark-1.webp"
   },
   {
     "id": "product-49",
@@ -694,8 +770,12 @@
       "price": 299900,
       "salePrice": 199900,
       "saleUntil": "2026-09-01T15:30",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-terracotta-mini-vase-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-terracotta-mini-vase-1.webp"
   },
   {
     "id": "product-43",
@@ -709,8 +789,12 @@
       "price": 350900,
       "salePrice": 299900,
       "saleUntil": "2026-08-01T23:16",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/plantable-coasters-1.webp"
+      ]
+    },
+    "image": "/images/products/plantable-coasters-1.webp"
   },
   {
     "id": "product-41",
@@ -724,8 +808,12 @@
       "price": 59900,
       "salePrice": 29900,
       "saleUntil": "2026-12-31T23:10",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-bracelet-1781631673-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-bracelet-1781631673-1.webp"
   },
   {
     "id": "product-40",
@@ -739,8 +827,12 @@
       "price": 59900,
       "salePrice": 29900,
       "saleUntil": "2026-12-31T23:10",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-bracelet-1781631614-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-bracelet-1781631614-1.webp"
   },
   {
     "id": "product-36",
@@ -754,8 +846,12 @@
       "price": 59900,
       "salePrice": 29900,
       "saleUntil": "2026-12-31T23:05",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-bracelet-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-bracelet-1.webp"
   },
   {
     "id": "product-35",
@@ -769,8 +865,12 @@
       "price": 150000,
       "salePrice": 120000,
       "saleUntil": "2026-08-01T23:03",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/kurti-1781631228-1.webp"
+      ]
+    },
+    "image": "/images/products/kurti-1781631228-1.webp"
   },
   {
     "id": "product-34",
@@ -784,8 +884,12 @@
       "price": 150000,
       "salePrice": 120000,
       "saleUntil": "2026-08-01T23:02",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/kurti-1781631177-1.webp"
+      ]
+    },
+    "image": "/images/products/kurti-1781631177-1.webp"
   },
   {
     "id": "product-33",
@@ -799,8 +903,12 @@
       "price": 150000,
       "salePrice": 120000,
       "saleUntil": "2026-09-01T23:01",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/kurti-1.webp"
+      ]
+    },
+    "image": "/images/products/kurti-1.webp"
   },
   {
     "id": "product-32",
@@ -814,8 +922,12 @@
       "price": 120000,
       "salePrice": 79900,
       "saleUntil": "2026-09-01T22:49",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-bags-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-bags-1.webp"
   },
   {
     "id": "product-31",
@@ -829,8 +941,12 @@
       "price": 79900,
       "salePrice": 69900,
       "saleUntil": "2026-08-01T22:48",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handcrafted-coaster-1.webp"
+      ]
+    },
+    "image": "/images/products/handcrafted-coaster-1.webp"
   },
   {
     "id": "product-30",
@@ -844,8 +960,13 @@
       "price": 100000,
       "salePrice": 79900,
       "saleUntil": "2026-09-01T22:45",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/kitchen-towel-1.webp",
+        "/images/products/kitchen-towel-2.webp"
+      ]
+    },
+    "image": "/images/products/kitchen-towel-1.webp"
   },
   {
     "id": "product-28",
@@ -859,8 +980,12 @@
       "price": 69900,
       "salePrice": 49900,
       "saleUntil": "2026-09-01T22:41",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/tote-bag-1781629919-1.webp"
+      ]
+    },
+    "image": "/images/products/tote-bag-1781629919-1.webp"
   },
   {
     "id": "product-27",
@@ -874,8 +999,12 @@
       "price": 69900,
       "salePrice": 49900,
       "saleUntil": null,
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/tote-bag-1781629870-1.webp"
+      ]
+    },
+    "image": "/images/products/tote-bag-1781629870-1.webp"
   },
   {
     "id": "product-26",
@@ -889,8 +1018,12 @@
       "price": 69900,
       "salePrice": 49900,
       "saleUntil": "2026-08-01T22:38",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/tote-bag-1.webp"
+      ]
+    },
+    "image": "/images/products/tote-bag-1.webp"
   },
   {
     "id": "product-25",
@@ -904,8 +1037,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:34",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781629518-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781629518-1.webp"
   },
   {
     "id": "product-24",
@@ -919,8 +1056,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:33",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781629438-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781629438-1.webp"
   },
   {
     "id": "product-23",
@@ -934,8 +1075,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-06-16T22:32",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781629361-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781629361-1.webp"
   },
   {
     "id": "product-22",
@@ -949,8 +1094,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:31",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781629291-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781629291-1.webp"
   },
   {
     "id": "product-21",
@@ -964,8 +1113,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:27",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781629111-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781629111-1.webp"
   },
   {
     "id": "product-20",
@@ -979,8 +1132,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:26",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/earrings-1.webp"
+      ]
+    },
+    "image": "/images/products/earrings-1.webp"
   },
   {
     "id": "product-19",
@@ -994,8 +1151,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-07-01T22:25",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781628955-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781628955-1.webp"
   },
   {
     "id": "product-18",
@@ -1009,8 +1170,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-06-30T22:23",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1781628890-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1781628890-1.webp"
   },
   {
     "id": "product-17",
@@ -1024,8 +1189,12 @@
       "price": 40000,
       "salePrice": 35000,
       "saleUntil": "2026-06-30T12:30",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-earrings-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-earrings-1.webp"
   },
   {
     "id": "product-16",
@@ -1039,8 +1208,12 @@
       "price": 79900,
       "salePrice": 49900,
       "saleUntil": null,
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-wax-rose-candle-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-wax-rose-candle-1.webp"
   },
   {
     "id": "product-15",
@@ -1054,8 +1227,12 @@
       "price": 45000,
       "salePrice": 30000,
       "saleUntil": "2026-06-30T21:08",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/handmade-bag-1.webp"
+      ]
+    },
+    "image": "/images/products/handmade-bag-1.webp"
   },
   {
     "id": "product-14",
@@ -1069,8 +1246,12 @@
       "price": 90000,
       "salePrice": 60000,
       "saleUntil": "2026-06-30T21:04",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/hand-painted-jars-for-kitchen-1.webp"
+      ]
+    },
+    "image": "/images/products/hand-painted-jars-for-kitchen-1.webp"
   },
   {
     "id": "product-13",
@@ -1084,8 +1265,12 @@
       "price": 80000,
       "salePrice": 59000,
       "saleUntil": "2026-06-30T21:03",
-      "referenceOnly": true
-    }
+      "referenceOnly": true,
+      "images": [
+        "/images/products/recycled-material-rajasthani-musician-bawla-puppets-idol-1.webp"
+      ]
+    },
+    "image": "/images/products/recycled-material-rajasthani-musician-bawla-puppets-idol-1.webp"
   },
   {
     "id": "document-0",

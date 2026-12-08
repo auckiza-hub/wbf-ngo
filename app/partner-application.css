@@ -1,0 +1,825 @@
+.partner-application-page {
+  background:
+    radial-gradient(ellipse at 3% 40%, #fafffb 10%, transparent 60%),
+    linear-gradient(125deg, #f0f9f2, #e1f0e4);
+  padding: 28px 28px 40px;
+  color: #102c25;
+}
+.partner-application-page.pa-embedded {
+  padding: 48px 24px 72px;
+}
+.pa-embedded .pa-layout {
+  display: block;
+  max-width: 1240px;
+}
+@media (max-width: 600px) {
+  .partner-application-page.pa-embedded { padding: 24px 12px 40px; }
+}
+.glass-site .partner-application-page :is(.lucide-leaf, .lucide-sprout) {
+  display: block;
+}
+.pa-layout {
+  max-width: 1560px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.57fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.pa-story {
+  padding: 34px 0 0 18px;
+  position: relative;
+}
+.glass-site #main-content .pa-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: #14752a;
+  margin: 0 0 15px;
+}
+.glass-site #main-content .pa-story h1 {
+  font-size: clamp(38px, 3.8vw, 60px);
+  line-height: 1.08;
+  font-weight: 780;
+  letter-spacing: -0.045em;
+  color: #071417;
+  margin: 0 0 17px;
+}
+.pa-story h1 span {
+  display: block;
+  color: #16752c;
+}
+.glass-site #main-content .pa-intro {
+  color: #46535b;
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 480px;
+}
+.pa-values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 26px;
+  text-align: center;
+}
+.pa-values > div > span {
+  display: grid;
+  place-items: center;
+  background: #e0f2df;
+  color: #11732a;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+}
+.glass-site #main-content .pa-values p {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0;
+  color: #102c25;
+}
+.pa-collage {
+  height: 410px;
+  position: relative;
+  margin: 28px -12px 12px -46px;
+  isolation: isolate;
+}
+.pa-globe {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  right: 0;
+  top: 0;
+  color: #c6e8c7;
+  stroke-width: 0.5;
+  z-index: -1;
+  opacity: 0.7;
+}
+.pa-hands {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 73%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12% 65% 30% 34% / 10% 32% 34% 55%;
+  transform: rotate(3deg);
+  border: 4px solid #f2faf1;
+}
+.pa-children {
+  position: absolute;
+  right: 0;
+  top: 120px;
+  width: 38%;
+  height: 265px;
+  object-fit: cover;
+  border-radius: 50% 50% 12% 30%;
+  border: 5px solid #f4faf1;
+}
+.glass-site #main-content .pa-collage blockquote {
+  position: absolute;
+  bottom: 6px;
+  left: 25px;
+  width: 66%;
+  border: 1px solid #fff;
+  border-radius: 28px 55px 55px 25px;
+  background: linear-gradient(120deg, #ffffffed, #dff0dbf5);
+  color: #162c25;
+  padding: 24px 20px 20px;
+  font:
+    italic 20px/1.25 var(--sans);
+  box-shadow: 0 12px 28px #2b764309;
+  margin: 0;
+}
+.pa-collage blockquote > span {
+  display: block;
+  color: #2b9138;
+  font:
+    700 38px/0.5 var(--sans);
+  margin-bottom: 9px;
+}
+.pa-collage blockquote > svg {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  right: 20px;
+  top: 28px;
+  color: #4b9e35;
+}
+.pa-principles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 22px 12px 0 0;
+  text-align: center;
+}
+.pa-principles > div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #ffffffd4;
+  border: 1px solid #fff;
+  border-radius: 22px;
+  padding: 15px 6px;
+}
+.pa-principles svg {
+  color: #1a862c;
+}
+.pa-principles strong {
+  font-size: 21px;
+  color: #0b513d;
+  line-height: 1.5;
+}
+.pa-principles span {
+  font-size: 11px;
+  color: #53605e;
+}
+.pa-form-card {
+  min-width: 0;
+  background: #ffffffb8;
+  border: 1px solid #fff;
+  box-shadow: 0 15px 50px #28743c09;
+  border-radius: 22px;
+  padding: 14px;
+  scroll-margin-top: calc(var(--site-header-height, 220px) + 15px) !important;
+}
+.pa-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 24px;
+  background: linear-gradient(110deg, #004e29, #0d6426);
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 190px;
+  padding-right: 38%;
+}
+.pa-banner > .pa-banner-photo {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 35%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  mask-image: linear-gradient(90deg, transparent, black 24%);
+}
+.pa-banner-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  background: #ffffff14;
+  border: 1px solid #ffffff29;
+}
+.glass-site #main-content .pa-banner p {
+  color: #fff;
+  letter-spacing: 0.3em;
+  font-size: 10px;
+  font-weight: 650;
+  margin: 0 0 5px;
+}
+.glass-site #main-content .pa-banner h2 {
+  font-size: clamp(25px, 2.4vw, 37px);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin: 0 0 7px;
+  color: #fff;
+  font-weight: 750;
+}
+.pa-banner div > span {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.pa-form-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.pa-form-fields:disabled {
+  opacity: 0.7;
+}
+.pa-section {
+  background: #ffffff73;
+  border: 1px solid #e9efeb;
+  border-radius: 14px;
+  padding: 13px;
+  margin-top: 12px;
+}
+.pa-section-heading {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  margin: 0 0 15px;
+}
+.pa-step {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 32px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  background: linear-gradient(130deg, #48a643, #087424);
+}
+.glass-site #main-content .pa-section h2 {
+  font-size: 17px;
+  line-height: 1.3;
+  margin: 0 0 2px;
+  letter-spacing: -0.025em;
+  color: #0a513d;
+  font-weight: 750;
+}
+.glass-site #main-content .pa-section-heading p {
+  font-size: 12px;
+  color: #6c767f;
+  line-height: 1.4;
+  margin: 0;
+}
+.pa-choices {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  min-width: 0;
+}
+.pa-choices legend,
+.pa-field-grid > label,
+.pa-proposal-grid > label,
+.pa-upload-field > label:first-child {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #182a30;
+}
+.pa-choices legend {
+  margin-bottom: 7px;
+}
+.pa-choices legend > span,
+.pa-section em {
+  font-style: normal;
+  color: #c83d36;
+}
+.pa-section small {
+  font-size: inherit;
+  font-weight: 400;
+}
+.pa-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 8px;
+}
+.pa-types .pa-options {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.pa-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #e0e6e3;
+  border-radius: 7px;
+  padding: 9px 10px;
+  min-height: 36px;
+  cursor: pointer;
+  background: linear-gradient(120deg, #fff, #fafcfb);
+  color: #53605e;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+.pa-option input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  margin: 0;
+}
+.pa-option > svg {
+  color: #086040;
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+}
+.pa-option > span {
+  font-size: 11px;
+  line-height: 1.35;
+}
+.pa-types .pa-option {
+  padding: 10px 8px;
+  gap: 7px;
+  min-height: 47px;
+}
+.pa-types .pa-option > span {
+  font-size: 10px;
+}
+.pa-option:has(input:checked) {
+  border-color: #80c68a;
+  background: #eafaeb;
+  color: #064c2b;
+}
+.pa-option:has(input:focus-visible) {
+  outline: 2px solid #207635;
+  outline-offset: 3px;
+}
+.pa-option:hover {
+  border-color: #90bf9b;
+  background: #f3faf3;
+}
+.pa-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 20px;
+  margin-top: 12px;
+}
+.glass-site .pa-field-grid input,
+.glass-site .pa-message textarea {
+  display: block;
+  margin-top: 5px;
+  border: 1px solid #dde5e0;
+  border-radius: 7px;
+  background: #ffffffa6;
+  color: #173d2d;
+  width: 100%;
+  min-width: 0;
+  padding: 9px 12px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  box-shadow: none;
+}
+.pa-field-grid input {
+  height: 36px;
+}
+.pa-field-grid input::placeholder,
+.pa-message textarea::placeholder {
+  color: #89938f;
+  opacity: 1;
+}
+.pa-section :is(input, textarea, button, a):focus-visible {
+  outline: 2px solid #207635;
+  outline-offset: 3px;
+}
+.pa-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.pa-proposal-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 22px;
+}
+.pa-message {
+  position: relative;
+}
+.pa-message textarea {
+  min-height: 92px;
+  resize: vertical;
+  padding-bottom: 22px;
+}
+.pa-message > span {
+  position: absolute;
+  right: 8px;
+  bottom: 7px;
+  font-size: 9px;
+  color: #7a8680;
+  font-weight: 400;
+}
+.pa-upload {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 92px;
+  margin-top: 5px;
+  padding: 9px;
+  border-radius: 8px;
+  border: 1px dashed #9acaa3;
+  background: #edf7ef;
+  color: #0b6240;
+  cursor: pointer;
+}
+.pa-upload input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.pa-upload > span {
+  color: #5c6b66;
+  font-size: 10px;
+  text-align: center;
+}
+.pa-upload strong {
+  color: #146b32;
+  font-weight: 500;
+}
+.pa-upload small {
+  font-size: 9px;
+  color: #62766c;
+  text-align: center;
+}
+.pa-upload:focus-within {
+  outline: 2px solid #207635;
+  outline-offset: 3px;
+}
+.pa-upload.is-dragging {
+  background: #d5efda;
+  border-color: #197b36;
+}
+.pa-file-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.pa-file-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  margin: 4px 0;
+}
+.pa-file-list li > span {
+  overflow-wrap: anywhere;
+  flex: 1;
+}
+.pa-file-list button {
+  display: grid;
+  place-items: center;
+  background: transparent;
+  color: #265c3f;
+  border: 0;
+  cursor: pointer;
+  padding: 5px;
+}
+.pa-consent {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  font-size: 10px;
+  color: #56625d;
+  margin: 14px 0 12px;
+  line-height: 1.5;
+}
+.pa-consent input {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  margin: 0;
+  accent-color: #208431;
+}
+.pa-consent a {
+  color: #0d6d2a;
+  text-decoration: underline;
+}
+.pa-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+.pa-form-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 8px;
+  border: 1px solid #c7d4cb;
+  background: transparent;
+  padding: 12px 18px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+}
+.pa-form-actions button[type="submit"] {
+  width: 45%;
+  background: linear-gradient(115deg, #318f37, #13752a);
+  border-color: #247c30;
+  color: #fff;
+  font-size: 12px;
+}
+.pa-form-actions button:hover {
+  filter: brightness(0.96);
+}
+.pa-form-actions button:disabled {
+  cursor: wait;
+}
+.glass-site #main-content .pa-error {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff0ed;
+  color: #982929;
+  font-size: 12px;
+}
+.pa-success {
+  text-align: center;
+  padding: 64px 25px;
+  color: #145932;
+  outline: none;
+}
+.pa-success svg {
+  margin: 0 auto 20px;
+}
+.glass-site #main-content .pa-success h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+.glass-site #main-content .pa-success p {
+  font-size: 16px;
+  margin: 12px auto;
+  max-width: 450px;
+}
+.pa-success a {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: underline;
+}
+@media (min-width: 1600px) {
+  .pa-story {
+    padding-top: 40px;
+  }
+  .pa-collage {
+    height: 440px;
+  }
+}
+@media (max-width: 1200px) {
+  .partner-application-page {
+    padding: 24px 20px;
+  }
+  .pa-layout {
+    grid-template-columns: minmax(0, 0.47fr) minmax(0, 1fr);
+    gap: 20px;
+  }
+  .pa-story {
+    padding-left: 0;
+  }
+  .glass-site #main-content .pa-story h1 {
+    font-size: 40px;
+  }
+  .glass-site #main-content .pa-intro {
+    font-size: 14px;
+  }
+  .pa-values {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 10px;
+  }
+  .pa-collage {
+    margin-left: -20px;
+    height: 400px;
+  }
+  .pa-hands {
+    width: 92%;
+    height: 260px;
+  }
+  .pa-children {
+    top: 170px;
+    height: 170px;
+    width: 50%;
+  }
+  .glass-site #main-content .pa-collage blockquote {
+    width: 85%;
+    left: 10px;
+    bottom: 0;
+    font-size: 18px;
+  }
+  .pa-types .pa-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pa-types .pa-option > span {
+    font-size: 11px;
+  }
+  .pa-details-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .pa-banner {
+    padding: 20px 38% 20px 16px;
+    gap: 14px;
+  }
+  .pa-banner-icon {
+    width: 56px;
+    height: 56px;
+    flex-basis: 56px;
+  }
+  .pa-banner-icon svg {
+    width: 34px;
+  }
+  .pa-principles {
+    gap: 6px;
+    margin-right: 0;
+  }
+  .pa-principles strong {
+    font-size: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .pa-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    max-width: 760px;
+  }
+  .pa-story {
+    padding: 12px 12px 0;
+  }
+  .glass-site #main-content .pa-story h1 {
+    font-size: 44px;
+  }
+  .glass-site #main-content .pa-intro {
+    max-width: 580px;
+    font-size: 15px;
+  }
+  .pa-values {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .pa-collage,
+  .pa-principles {
+    display: none;
+  }
+  .pa-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pa-option {
+    min-height: 44px;
+  }
+  .pa-form-card {
+    padding: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .partner-application-page {
+    padding: 24px 12px;
+  }
+  .pa-story {
+    padding: 0 6px;
+  }
+  .glass-site #main-content .pa-story h1 {
+    font-size: 39px;
+  }
+  .glass-site #main-content .pa-eyebrow {
+    font-size: 10px;
+  }
+  .glass-site #main-content .pa-values p {
+    font-size: 10px;
+  }
+  .pa-values {
+    gap: 5px;
+    margin-top: 20px;
+  }
+  .pa-values > div > span {
+    width: 40px;
+    height: 40px;
+  }
+  .pa-form-card {
+    padding: 8px;
+    border-radius: 16px;
+  }
+  .pa-banner {
+    gap: 12px;
+    padding: 22px 13px 200px;
+    align-items: flex-start;
+  }
+  .pa-banner > .pa-banner-photo {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 180px;
+    object-position: center 40%;
+    mask-image: linear-gradient(180deg, transparent, black 20%);
+  }
+  .pa-banner-icon {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+  }
+  .pa-banner-icon svg {
+    width: 27px;
+  }
+  .glass-site #main-content .pa-banner p {
+    font-size: 8px;
+    letter-spacing: 0.2em;
+  }
+  .glass-site #main-content .pa-banner h2 {
+    font-size: 25px;
+  }
+  .pa-banner div > span {
+    font-size: 11px;
+  }
+  .pa-section {
+    padding: 12px 10px;
+  }
+  .glass-site #main-content .pa-section h2 {
+    font-size: 16px;
+  }
+  .glass-site #main-content .pa-section-heading p {
+    font-size: 11px;
+  }
+  .pa-types .pa-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pa-field-grid,
+  .pa-details-grid,
+  .pa-proposal-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .glass-site .pa-field-grid input,
+  .glass-site .pa-message textarea {
+    font-size: 16px;
+  }
+  .pa-field-grid input {
+    height: 44px;
+  }
+  .pa-choices legend,
+  .pa-field-grid > label,
+  .pa-proposal-grid > label,
+  .pa-upload-field > label:first-child {
+    font-size: 12px;
+  }
+  .pa-option > span,
+  .pa-types .pa-option > span {
+    font-size: 11px;
+  }
+  .pa-upload {
+    min-height: 115px;
+  }
+  .pa-upload > span {
+    font-size: 12px;
+  }
+  .pa-consent {
+    font-size: 11px;
+  }
+  .pa-consent input {
+    width: 18px;
+    height: 18px;
+    flex-basis: 18px;
+  }
+  .pa-form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .pa-form-actions button,
+  .pa-form-actions button[type="submit"] {
+    width: 100%;
+    min-height: 44px;
+    font-size: 12px;
+  }
+}

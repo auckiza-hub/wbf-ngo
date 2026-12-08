@@ -4,16 +4,17 @@ A full-stack NGO website and staff workspace built from the supplied visual refe
 
 ## Run locally
 
-Requires Node 22.15+ and npm. The application uses React 19, TypeScript, Next-compatible Vinext, Cloudflare Workers, Drizzle/D1 and R2. D1 is relational SQLite; this implementation does **not** use PostgreSQL/Prisma.
+Requires Node 22 and npm. The application runs standard Next.js on Vercel. All persistent application records use Supabase PostgreSQL; uploaded files use private Supabase Storage. See [Vercel deployment](docs/deployment.md) and [Supabase setup](docs/supabase-setup.md).
 
 ```sh
 npm ci
-cp .env.example .dev.vars
-# Set a cryptographically random 32+ character SETUP_TOKEN in .dev.vars.
-npm run build
+# For a new checkout only: copy .env.example to .env.local and fill in the server variables.
 npm run db:migrate
+npm run storage:setup
 npm run dev -- --hostname 127.0.0.1
 ```
+
+The current workspace already has `.env.local` and migrated database records. Do not overwrite it or bootstrap another administrator. Storage activation requires `SUPABASE_SECRET_KEY`; see the setup guide to import the preserved uploaded files.
 
 Open the printed local URL (normally http://127.0.0.1:5173). In another terminal, create the first administrator:
 
@@ -31,9 +32,9 @@ This uses the setup token, creates a generated password and writes it to **local
 - `/get-involved/`, `/become-a-volunteer/`, `/internships/`, `/careers/`, `/csr-partnerships/`
 - `/blog/`, `/events/`, `/photos/`, `/videos/`, `/resources/` and document sections
 - `/profile/`: **public organization profile**, as on the reference
-- `/user/`: private member profile, applications, donations and store inquiries
+- `/user/`: private Student/account profile, additional access, applications, donations and store orders
 - `/admin/`: authorized staff workspace
-- `/store/`, `/product/?slug=…`: source catalog, device-local cart and persisted inquiries
+- `/store/`, `/product/?slug=…`: catalog, shopping bag, Buy Now, secure checkout and order tracking
 
 All 48 audited public routes are retained, with additional account recovery, accessibility and alias routes. Original query-based article/job/product URLs remain usable. See [reference-audit.md](docs/reference-audit.md) and [implementation-checklist.md](docs/implementation-checklist.md).
 
@@ -44,8 +45,8 @@ All 48 audited public routes are retained, with additional account recovery, acc
 - Four-step volunteer/intern/job applications, server validation, duplicate protection, persistent references, private history, review decisions and staff-only notes.
 - Contact and CSR inquiry persistence, staff inbox, status management and notifications.
 - Content CRUD across programs, pages, articles, events, jobs, people, partners, metrics, reports, documents, gallery, videos and products. Drafts, previews, scheduled visibility, archives, revision history and restore-as-draft; ordered/hidden page sections and editable navigation.
-- Server-enforced configurable role permissions, account activation/verification controls, session revocation and append-only application audit access.
-- R2 media uploads, MIME/signature/size checks, alternative text, captions, public/private visibility, permissioned access and deletion usage checks.
+- Volunteer/Internship/Apprenticeship registration requests, admin approval and generated login credentials for permanent Student accounts; admin-controlled participation access on the same account, and separately provisioned employees with unique ID/password login. Server-enforced work permissions, activation/verification controls, session revocation and application audit access.
+- Supabase Storage uploads with short-lived signed URLs, MIME/signature/size checks, alternative text, captions, public/private visibility, permissioned access and deletion usage checks.
 - Real database-derived admin metrics, date/search/status/type filters, pagination and authorized CSV export with formula neutralization.
 - Server-created Razorpay **test** orders, client-signature and captured-payment verification, signed idempotent webhooks, failure handling, full-refund reconciliation and acknowledgements only for verified payments.
 - Persistent email outbox; Resend delivery and staff retry when configured.
@@ -54,9 +55,9 @@ All 48 audited public routes are retained, with additional account recovery, acc
 
 This build is **not ready for real fundraising** until the organization has reviewed its content/policies and configured services. See [deployment.md](docs/deployment.md).
 
-- Live payments are explicitly disabled; only `rzp_test_` keys are accepted. Merchant sandbox checkout and real email delivery were not exercised without credentials. Unit/integration tests use synthetic signed payment payloads, not real transactions.
+- Donation payments remain test-only. Store checkout supports test or live Razorpay merchant keys behind `STORE_PAYMENTS_ENABLED`; it remains disabled until configured. Provider interactions are covered with synthetic signed test payments; no real transaction was performed.
 - Recurring subscriptions, UPI manual transfers and tax-deductible receipt wording are not enabled; the reference UI did not establish valid provider configuration or tax treatment.
-- The discovered store supports catalog, cart, server-priced inquiry records and staff fulfillment status. It does **not** collect store payments, reserve inventory, compute shipping/tax or promise fulfillment.
+- The store supports server-priced orders, inventory reservation, Razorpay UPI/card/netbanking checkout, captured-payment verification, webhooks and order tracking. Delivery has no additional charge; tax and carrier-rate calculation are not implemented. Inventory holds expire after 30 minutes and are released when the catalog is read or a new checkout is created. Late captured payments with unavailable stock enter `paid_review` for fulfillment or refund handling.
 - Reference photos, partner logos, portraits and PDFs were not copied without reuse permission. Nine valid public PDFs link directly to the original host. Sixteen broken policy PDF links are omitted. Stock photos are not evidence of WBF activities.
 - Reports, partner records and impact metrics remain empty until approved content is provided. An inconsistent source event with an end before its start is excluded. Source jobs/events/products must be confirmed for current availability.
 - Email verification is required before applications. Without an email provider, notifications remain queued and a trusted administrator may verify an account after checking ownership.
@@ -68,12 +69,15 @@ This build is **not ready for real fundraising** until the organization has revi
 ```sh
 npm run typecheck
 npm run test:api
+npm run test:supabase
+npm run test:storage
+npm run build
 # With the local server, migrations and bootstrap account ready:
 npx playwright install chromium
 npm run test:e2e
 ```
 
-API tests use the real route handlers, crypto and an isolated relational SQLite database via a D1-compatible test adapter. Browser tests use the actual local D1/R2 application. Browser fixtures create clearly named local test records; none are seeded in hosted production. Results and screenshots are written to ignored `outputs/` and `test-results/`. See [test-report.md](docs/test-report.md).
+API regression tests use isolated SQLite fixtures; Supabase integration tests exercise real PostgreSQL semantics using PGlite, including permissions, stock transactions and signed upload completion. Browser tests should use a separate test Supabase project, never the production database. Browser fixtures create clearly named local test records; none are seeded in hosted production. Results and screenshots are written to ignored `outputs/` and `test-results/`. See [test-report.md](docs/test-report.md).
 
 ## Project map
 
@@ -82,7 +86,9 @@ API tests use the real route handlers, crypto and an isolated relational SQLite 
 - `components/forms/`: accounts, applications, contact and donations
 - `components/admin/`: staff workspace and content editor
 - `lib/server/`: validation, authorization, persistence, seed and payment processing
-- `db/schema.ts`, `drizzle/`: 24-table schema and migration history
+- `db/schema.ts`, `supabase/migrations/`: PostgreSQL schema, access guards, stock triggers and private upload tickets
+- `storage/`, `scripts/storage.mjs`: Supabase file operations, verified backup import and staging cleanup
+- `vercel.json`: Next.js deployment, Singapore region and daily cleanup
 - `tests/`: API/security and browser tests
 - `docs/`: audit, credits, admin and deployment guides, acceptance report
 

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;800;900&display=swap");
 :root {
   --forest: #173e2e;
   --forest-dark: #112e23;
@@ -10,7 +10,7 @@
   --ink: #252e28;
   --muted: #6e746e;
   --line: #e5e5dc;
-  --serif: "Libre Caslon Display", Georgia, serif;
+  --serif: var(--sans);
   --sans: "DM Sans", Arial, sans-serif;
   --radius: 5px;
   --shadow: 0 8px 35px #193e2c08;
@@ -6070,8 +6070,7 @@ td .inline-button {
   top: 42px;
   right: 0;
   font:
-    italic 29px/1.12 Georgia,
-    serif;
+    italic 29px/1.12 var(--sans);
   text-align: center;
   transform: rotate(-9deg);
   color: #fffdf0;
@@ -6779,7 +6778,7 @@ td .inline-button {
 
 /* A clear, contemporary type hierarchy for the home banner. */
 .editorial-hero .banner-copy h1 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(44px, 3.8vw, 72px);
   font-weight: 800;
   line-height: 1.12;
@@ -6797,19 +6796,19 @@ td .inline-button {
   letter-spacing: -0.01em;
 }
 .editorial-hero .banner-eyebrow {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-weight: 700;
   letter-spacing: 0.22em;
 }
 .banner-purpose .banner-fact strong {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 27px;
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1.2;
 }
 .banner-purpose .banner-purpose-quote {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 16px;
   font-style: normal;
   font-weight: 500;
@@ -6964,8 +6963,7 @@ td .inline-button {
 }
 .about-badge-community span {
   font:
-    italic 20px/1.12 Georgia,
-    serif;
+    italic 20px/1.12 var(--sans);
 }
 .about-learning {
   position: absolute;
@@ -7001,8 +6999,7 @@ td .inline-button {
   border-radius: 27px 23px 29px 22px;
   transform: rotate(-3deg);
   font:
-    italic 18px/1.12 Georgia,
-    serif;
+    italic 18px/1.12 var(--sans);
   text-align: left;
 }
 .about-handnote {
@@ -7010,8 +7007,7 @@ td .inline-button {
   left: -1%;
   bottom: 2px;
   font:
-    italic 23px/1.12 Georgia,
-    serif;
+    italic 23px/1.12 var(--sans);
   transform: rotate(-7deg);
   color: #244738;
   margin: 0;
@@ -7092,7 +7088,7 @@ td .inline-button {
   background: #b95432;
 }
 .about-showcase-copy h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-weight: 700;
   font-size: clamp(38px, 3.4vw, 58px);
   letter-spacing: -0.055em;
@@ -7481,7 +7477,7 @@ td .inline-button {
   background: #b95432;
 }
 .focus-showcase-intro h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-weight: 650;
   font-size: clamp(30px, 2.7vw, 46px);
   line-height: 1.22;
@@ -7511,8 +7507,7 @@ td .inline-button {
   margin: 0 28px 0 0;
   color: #28543e;
   font:
-    italic 19px/1.3 Georgia,
-    serif;
+    italic 19px/1.3 var(--sans);
   transform: rotate(-7deg);
 }
 .focus-handnote em {
@@ -7674,7 +7669,7 @@ td .inline-button {
   font-weight: 550;
 }
 .focus-photo-card h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 19px;
   font-weight: 650;
   letter-spacing: -0.04em;
@@ -7911,8 +7906,7 @@ td .inline-button {
   position: relative;
   flex-shrink: 0;
   font:
-    italic 16px/1.25 Georgia,
-    serif;
+    italic 16px/1.25 var(--sans);
   transform: rotate(-8deg);
   color: #305d45;
   margin: 0 15px 0 0;
@@ -7933,7 +7927,7 @@ td .inline-button {
   gap: 27px;
 }
 .change-copy h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(27px, 2.3vw, 45px);
   font-weight: 650;
   letter-spacing: -0.055em;
@@ -8010,7 +8004,7 @@ td .inline-button {
   background: #fadbc8;
 }
 .change-steps h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -8050,7 +8044,7 @@ td .inline-button {
 }
 .change-principles strong {
   display: block;
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 12px;
   line-height: 1.4;
   font-weight: 700;
@@ -8363,7 +8357,7 @@ td .inline-button {
   background: #c16e4a;
 }
 .news-showcase h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(32px, 3.1vw, 48px);
   font-weight: 650;
   line-height: 1.2;
@@ -8484,7 +8478,7 @@ td .inline-button {
   padding: 21px 22px 18px;
 }
 .news-card-copy h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 20px;
   font-weight: 650;
   letter-spacing: -0.04em;
@@ -8567,7 +8561,7 @@ td .inline-button {
   z-index: 1;
 }
 .gather-intro h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(28px, 2.6vw, 42px);
   font-weight: 650;
   line-height: 1.2;
@@ -8671,7 +8665,7 @@ td .inline-button {
   border-radius: 7px;
 }
 .gather-date strong {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 27px;
   font-weight: 550;
   line-height: 1.2;
@@ -8691,7 +8685,7 @@ td .inline-button {
   min-width: 0;
 }
 .gather-event-copy h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 12px;
   font-weight: 650;
   line-height: 1.5;
@@ -8746,7 +8740,7 @@ td .inline-button {
   color: #30583e;
 }
 .gather-empty h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 18px;
   line-height: 1.4;
   margin: 12px 0;
@@ -9036,7 +9030,7 @@ td .inline-button {
   background: #b5502f;
 }
 .participation-copy h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(31px, 2.65vw, 47px);
   line-height: 1.2;
   font-weight: 650;
@@ -9110,7 +9104,7 @@ td .inline-button {
   border-top: 1px solid #d9dfcf;
 }
 .participation-number {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 13px;
   font-weight: 500;
   color: #b65a39;
@@ -9138,7 +9132,7 @@ td .inline-button {
   border-left: 1px solid #d8dfcd;
 }
 .participation-option h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 21px;
   font-weight: 600;
   line-height: 1.3;
@@ -9238,7 +9232,7 @@ td .inline-button {
   margin-bottom: 14px;
 }
 .invitation-copy h2 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(27px, 2.65vw, 44px);
   line-height: 1.24;
   font-weight: 600;
@@ -9670,8 +9664,7 @@ td .inline-button {
   position: relative;
   display: inline-block;
   font:
-    italic 20px/1.28 Georgia,
-    serif;
+    italic 20px/1.28 var(--sans);
   color: #d1dbc6;
   text-align: center;
   margin: 26px 0 0 24px;
@@ -9695,7 +9688,7 @@ td .inline-button {
   min-height: 272px;
 }
 .forest-footer .footer-column h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: 20px;
   font-weight: 600;
   line-height: 1.3;
@@ -9997,7 +9990,7 @@ td .inline-button {
 .partners-heading h2 {
   margin: 0;
   color: #173e2e;
-  font-family: "Manrope", sans-serif;
+  font-family: var(--sans);
   font-size: clamp(25px, 2.8vw, 40px);
   font-weight: 650;
   line-height: 1.3;
@@ -10191,7 +10184,7 @@ td .inline-button {
 }
 .our-story-content h1 {
   color: #fffdf3;
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(45px, 5.1vw, 86px);
   font-weight: 400;
   letter-spacing: -0.035em;
@@ -10313,7 +10306,7 @@ td .inline-button {
   background: #b95735;
 }
 .about-purpose-grid h2 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(40px, 4.1vw, 72px);
   font-weight: 400;
   line-height: 1.04;
@@ -10416,7 +10409,7 @@ td .inline-button {
   background: #e4b78c;
 }
 .about-purpose-values h3 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(33px, 3vw, 49px);
   font-weight: 400;
   color: #fffdf4;
@@ -10514,7 +10507,7 @@ td .inline-button {
   background: #c58a6a;
 }
 .about-journey-heading h2 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(42px, 4.4vw, 74px);
   font-weight: 400;
   line-height: 1.03;
@@ -10579,7 +10572,7 @@ td .inline-button {
 }
 .about-journey-milestones .journey-date {
   color: #bd603e;
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: 37px;
   line-height: 1.1;
   margin: 4px 0 16px;
@@ -10595,7 +10588,7 @@ td .inline-button {
   margin-bottom: 12px;
 }
 .about-journey-milestones h3 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: 29px;
   font-weight: 400;
   line-height: 1.2;
@@ -10639,7 +10632,7 @@ td .inline-button {
   margin: 0 0 10px;
 }
 .journey-invitation-copy h2 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(30px, 3vw, 49px);
   font-weight: 400;
   line-height: 1.1;
@@ -10803,7 +10796,7 @@ html {
   text-decoration: underline;
 }
 .profile-banner h1 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-weight: 400;
   font-size: clamp(52px, 6vw, 86px);
   line-height: 0.98;
@@ -10829,7 +10822,7 @@ html {
   align-items: start;
 }
 .profile-overview h2 {
-  font-family: "Libre Caslon Display", Georgia, serif;
+  font-family: var(--sans);
   font-size: clamp(36px, 4.1vw, 61px);
   font-weight: 400;
   line-height: 1.1;
@@ -10880,9 +10873,7 @@ html {
 .profile-overview .contact-details strong {
   display: block;
   font:
-    22px/1.2 "Libre Caslon Display",
-    Georgia,
-    serif;
+    22px/1.2 var(--sans);
   color: #173d30;
   margin: 4px 0 9px;
 }
@@ -10912,9 +10903,7 @@ html {
 }
 .profile-publication h3 {
   font:
-    35px/1.15 "Libre Caslon Display",
-    Georgia,
-    serif;
+    35px/1.15 var(--sans);
   color: #173d30;
   margin-bottom: 10px;
 }
@@ -10950,9 +10939,7 @@ html {
 }
 .profile-purpose h2 {
   font:
-    400 clamp(35px, 4vw, 58px)/1.05 "Libre Caslon Display",
-    Georgia,
-    serif;
+    400 clamp(35px, 4vw, 58px)/1.05 var(--sans);
   letter-spacing: -0.02em;
   margin: 0 0 24px;
 }
@@ -11180,7 +11167,7 @@ html {
 }
 #main-content .focus-photo-card h3,
 #main-content .news-photo-card h3 {
-  font-family: "Manrope", var(--sans);
+  font-family: var(--sans);
   font-size: clamp(19px, 1.5vw, 23px);
   font-weight: 650;
 }
@@ -11289,8 +11276,7 @@ html {
 }
 .managed-products h3 {
   font:
-    650 20px/1.3 "Manrope",
-    sans-serif;
+    650 20px/1.3 var(--sans);
   margin: 12px 0 8px;
 }
 .managed-products p {

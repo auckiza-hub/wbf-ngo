@@ -3,15 +3,31 @@ import { authenticPhoto } from "@/lib/photography";
 import { useEffect } from "react";
 import { SiteProvider, type SiteData } from "./context";
 import { Header, Footer } from "./shell";
+import { MobileDock } from "./mobile-dock";
+import { SiteMotion } from "./motion";
 import { Home } from "./home";
+import { ProfileContent } from "./profile-content";
+import { GovernanceDetail } from "./governance-pages";
+import { governancePages } from "@/lib/governance-pages";
+import { ThematicDetail } from "./thematic-pages";
+import { thematicPages } from "@/lib/thematic-pages";
+import { InitiativeDetail } from "./initiative-pages";
+import { initiativePages } from "@/lib/initiative-pages";
+import { eventPages } from "@/lib/event-pages";
+import { InvolvementPoster, InvolvementGuide, Fellowship } from "./involvement-pages";
+import { MissionVision, FoundationPartners, FoundationCredentials, FoundationPolicies } from "./foundation-pages";
 import {
   About,
+  Governance,
   Work,
   Approach,
   Impact,
+  ImpactReports,
   Team,
   Involved,
+  Apprenticeship,
   Contact,
+  Membership,
   Listings,
   Detail,
   Resources,
@@ -25,7 +41,9 @@ import { DonateForm } from "../forms/donate";
 import { ApplicationForm } from "../forms/application";
 import { Account } from "../forms/account";
 import { Store } from "./store";
+import { Downloads } from "./downloads";
 import { Admin } from "../admin/dashboard";
+import { AppointmentPage } from "../forms/appointment";
 import { PageHero, Empty, CTABand, ButtonLink } from "./shared";
 export function Site({
   data,
@@ -110,6 +128,12 @@ export function Site({
     (x) => x.kind === detailKind && x.slug === (parts[1] || query.slug),
   );
   const custom = data.content.find((x) => x.kind === "page" && x.slug === page);
+  const governanceTopic = governancePages.find((topic) => topic.id === page);
+  const thematicTopic = thematicPages.find((topic) => topic.id === page);
+  const initiativeTopic = initiativePages.find((topic) => topic.id === page);
+  const eventTopic = eventPages.find((topic) => topic.id === page);
+  const partnerAuth = !custom && (page === "partner-login" ||
+    (["login", "forgot-password", "reset-password"].includes(page) && query.context === "partner"));
   if (item) screen = <Detail item={item} />;
   else if (custom)
     screen = (
@@ -150,11 +174,27 @@ export function Site({
     );
   else if (page === "home") screen = <Home />;
   else if (page === "about") screen = <About />;
-  else if (page === "our-work" || page === "focus-areas") screen = <Work />;
+  else if (page === "mission-vision") screen = <MissionVision />;
+  else if (page === "partners") screen = <FoundationPartners />;
+  else if (page === "credentials") screen = <FoundationCredentials />;
+  else if (page === "policies") screen = <FoundationPolicies />;
+  else if (page === "governance") screen = <Governance />;
+  else if (governanceTopic) screen = <GovernanceDetail topic={governanceTopic.id} />;
+  else if (thematicTopic) screen = <ThematicDetail topic={thematicTopic.id} />;
+  else if (initiativeTopic) screen = <InitiativeDetail topic={initiativeTopic.id} />;
+  else if (eventTopic) screen = <Listings key={eventTopic.id} kind="event" eventTopic={eventTopic.id} eventView={eventTopic.view} />;
+  else if (page === "our-work" || page === "focus-areas") screen = <Work showThematicNavigation={page === "our-work"} />;
   else if (page === "our-approach") screen = <Approach />;
   else if (page === "our-impact") screen = <Impact />;
+  else if (page === "impact-reports") screen = <ImpactReports />;
   else if (page === "our-team") screen = <Team />;
+  else if (page === "downloads") screen = <Downloads />;
+  else if (page === "membership") screen = <Membership />;
   else if (page === "get-involved") screen = <Involved />;
+  else if (page === "appointment") screen = <AppointmentPage />;
+  else if (page === "apprenticeship") screen = <Apprenticeship />;
+  else if (page === "rfps-and-announcements")
+    screen = <Listings kind="post" announcements />;
   else if (
     page === "volunteering-internships" ||
     (page === "internships" && !parts[1])
@@ -166,57 +206,66 @@ export function Site({
   )
     screen = (
       <>
-        <PageHero
-          eyebrow={
-            page === "internships"
-              ? "INTERNSHIP APPLICATION"
-              : "BECOME A VOLUNTEER"
-          }
-          title="A little of you can mean a lot."
-          description="Share your time, your skills, and your care. Let’s find where you can make a difference."
-          image="/images/volunteering.jpg"
-        />
-        <section className="section container">
+        <InvolvementPoster topic={page === "internships" ? "internships" : "become-a-volunteer"} />
+        <section className="section container" aria-label={page === "internships" ? "Internship application" : "Volunteer application"}>
+          <p className="eyebrow">{page === "internships" ? "INTERNSHIP APPLICATION" : "VOLUNTEER APPLICATION"}</p>
           <ApplicationForm
+            key={page}
             kind={page === "internships" ? "internship" : "volunteer"}
           />
         </section>
+        {page === "become-a-volunteer" && <ProfileContent page="become-a-volunteer" />}
+        <InvolvementGuide topic={page === "internships" ? "internships" : "become-a-volunteer"} />
       </>
     );
   else if (
     [
       "login",
+      "partner-login",
       "register",
       "forgot-password",
       "reset-password",
       "verify-email",
     ].includes(page)
   )
-    screen = <AuthForm mode={page} />;
-  else if (page === "user")
     screen = (
-      <>
-        <PageHero
-          eyebrow="YOUR WBF COMMUNITY"
-          title="Your place in the community."
-          description="Manage your applications, contributions and account details."
-          compact
-        />
-        <Account />
-      </>
+      <AuthForm
+        key={`${page}-${query.context || "default"}`}
+        mode={page === "partner-login" ? "login" : page}
+        initialRegistrationType={query.as}
+        partnerLogin={partnerAuth}
+      />
     );
+  else if (page === "fellowship") screen = <Fellowship />;
+  else if (page === "user") screen = <Account />;
   else if (page === "donate" || page === "donate-now") screen = <DonateForm />;
   else if (page === "contact" || page === "csr-partnerships")
     screen = <Contact partnership={page === "csr-partnerships"} />;
   else if (["blog", "careers", "events"].includes(page))
-    screen = <Listings kind={detailKind} />;
-  else if (["photos", "gallery", "videos"].includes(page))
-    screen = <Gallery video={page === "videos"} />;
+    screen = (
+      <Listings
+        key={`${page}:${query.view || ""}`}
+        kind={detailKind}
+        eventView={query.view}
+      />
+    );
+  else if (page === "news") screen = <Listings key="news" kind="post" news />;
+  else if (["photos", "gallery", "videos", "films"].includes(page))
+    screen = (
+      <Gallery
+        key={page}
+        video={page === "videos" || page === "films"}
+        films={page === "films"}
+      />
+    );
   else if (
     [
       "resources",
       "profile",
       "reports",
+      "annual-report",
+      "certificates",
+      "testimonials",
       "financials",
       "license",
       "policies",
@@ -224,7 +273,7 @@ export function Site({
       "content",
     ].includes(page)
   )
-    screen = <Resources page={page} />;
+    screen = <Resources key={`${page}-${query.sourcePage || ""}`} page={page} sourcePage={query.sourcePage} />;
   else if (page === "store" || page === "product")
     screen = <Store slug={query.slug} />;
   else if (page === "search")
@@ -259,16 +308,33 @@ export function Site({
       <div
         className={
           "glass-site" +
+          (page === "user" && !custom ? " is-member" : "") +
           (page === "home" && !custom
             ? " is-home"
             : page === "about" && !custom
               ? " is-about"
-              : " is-interior")
+              : " is-interior") +
+          (page === "our-approach" && !custom ? " is-approach" : "") +
+          (page === "our-team" && !custom ? " is-team" : "") +
+          (["store", "product"].includes(page) && !custom ? " is-store" : "") +
+          ([
+            "login",
+            "partner-login",
+            "register",
+            "forgot-password",
+            "reset-password",
+            "verify-email",
+          ].includes(page) && !custom && !partnerAuth
+            ? " is-auth"
+            : "")
         }
       >
-        <Header path={path} />
+        {!["store", "product", "user"].includes(page) && <Header path={path} />}
         <main id="main-content">{screen}</main>
-        <Footer />
+        <SiteMotion path={path} />
+        {!["store", "product", "user"].includes(page) &&
+          !partnerAuth && <Footer />}
+        <MobileDock path={path} />
       </div>
     </SiteProvider>
   );
