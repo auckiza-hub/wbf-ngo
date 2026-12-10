@@ -2,13 +2,13 @@
 
 /* Phone layouts use rounded photo cards and a reachable floating action bar. */
 @media (max-width: 700px) {
-  html { scroll-padding-bottom: 112px; }
+  html { scroll-padding-bottom: 84px; }
   .glass-site {
     background: var(--site-surface);
     color: #563c28;
     --ink: #563c28;
     --muted: #6c5849;
-    padding-bottom: calc(112px + env(safe-area-inset-bottom));
+    padding-bottom: calc(84px + env(safe-area-inset-bottom));
     --mobile-accent: #e0c29e;
   }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] {
@@ -171,16 +171,16 @@
 
   .mobile-dock {
     position: fixed;
-    inset-inline: 12px;
-    bottom: calc(12px + env(safe-area-inset-bottom));
+    inset-inline: 16px;
+    bottom: calc(8px + env(safe-area-inset-bottom));
     z-index: 45;
     display: grid;
     grid-template-columns: 1fr 1fr 1.16fr 1fr 1fr;
     align-items: center;
-    max-width: 430px;
-    height: 78px;
+    max-width: 360px;
+    height: 60px;
     margin-inline: auto;
-    padding: 8px 10px;
+    padding: 6px;
     border: 1px solid #e8e0d6;
     border-radius: 999px;
     background: var(--site-surface);
@@ -191,22 +191,23 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 5px;
+    gap: 3px;
     min-width: 0;
-    min-height: 52px;
-    border-radius: 24px;
+    min-height: 44px;
+    border-radius: 20px;
     color: #574232;
     text-decoration: none;
     -webkit-tap-highlight-color: transparent;
   }
-  .mobile-dock-icon { display: grid; place-items: center; height: 24px; }
+  .mobile-dock-icon { display: grid; place-items: center; height: 20px; }
+  .mobile-dock-icon > svg { width: 18px; height: 18px; }
   .mobile-dock-label { font-size: 10px; font-weight: 600; line-height: 1.1; }
   .mobile-dock a[aria-current="page"] { color: #503520; background: var(--site-surface); }
   .mobile-dock a[aria-current="page"] .mobile-dock-label { text-decoration: underline; text-underline-offset: 4px; }
   .mobile-dock a.mobile-dock-primary { gap: 3px; color: #714b33; }
   .mobile-dock-primary .mobile-dock-icon {
-    width: 44px;
-    height: 44px;
+    width: 26px;
+    height: 26px;
     border-radius: 50%;
     background: var(--site-surface);
     color: #312821;
