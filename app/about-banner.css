@@ -23,11 +23,11 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    #ecddcae8 0%,
-    #ecddcab0 28%,
-    #ecddca32 55%,
-    #ecddca45 70%,
-    #ecddcaed 100%
+    #ffffffe8 0%,
+    #ffffffb0 28%,
+    #ffffff32 55%,
+    #ffffff45 70%,
+    #ffffffed 100%
   );
 }
 .about-cinematic-hero::before {
@@ -36,7 +36,7 @@
   z-index: 1;
   width: 380px;
   height: 380px;
-  border: 55px solid #ece4db10;
+  border: 55px solid #dbece210;
   border-radius: 50%;
   right: -170px;
   top: -190px;
@@ -52,7 +52,7 @@
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.3em;
-  color: #e7ded4;
+  color: #d4e7dc;
   margin: 0 0 16px;
 }
 .glass-site #main-content .about-cinematic-hero h1 {
@@ -60,14 +60,14 @@
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.065em;
-  color: #c49e70;
+  color: #70c493;
 }
 .about-cinematic-built {
   display: block;
   font: 400 clamp(25px, 3vw, 48px)/1.2 var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.3em;
-  color: #f4f0ec;
+  color: #ecf4ef;
   margin: 0 0 12px;
   padding-left: 0.3em;
 }
@@ -78,8 +78,8 @@
   line-height: 0.9;
   letter-spacing: -0.055em;
   text-transform: uppercase;
-  color: #c49e70;
-  text-shadow: 0 4px 30px #19120c30;
+  color: #70c493;
+  text-shadow: 0 4px 30px #0c191130;
 }
 .about-cinematic-poster-footer {
   position: absolute;
@@ -95,13 +95,13 @@
   margin-inline: auto;
 }
 .glass-site #main-content .about-cinematic-poster-footer p {
-  color: #eee8e1;
+  color: #e1eee6;
   font-size: 13px;
   line-height: 1.7;
   margin: 0;
 }
 .glass-site #main-content .about-cinematic-poster-footer .about-cinematic-poster-kicker {
-  color: #dcb98f;
+  color: #91daaf;
   font-size: 10px;
   letter-spacing: 0.22em;
   margin-bottom: 10px;
@@ -112,9 +112,9 @@
   align-items: center;
   flex-shrink: 0;
   padding: 13px 22px;
-  border: 1px solid #d6bc9c66;
+  border: 1px solid #9cd6b466;
   border-radius: 30px;
-  color: #fbf8f4;
+  color: #f4fbf7;
   background: var(--site-surface);
   font-size: 13px;
 }
@@ -198,11 +198,11 @@
   gap: 12px;
   margin-bottom: 28px;
   font-size: 13px;
-  color: #ede7df;
+  color: #dfede5;
 }
 .about-photo-hero nav a { text-decoration: underline; text-underline-offset: 4px; }
 .glass-site #main-content .about-photo-hero .eyebrow {
-  color: #decbb3;
+  color: #b3dec5;
   font-size: 11px;
   letter-spacing: .12em;
   line-height: 1.7;
@@ -218,12 +218,12 @@
   margin: 0 0 24px;
 }
 .glass-site #main-content .about-photo-hero-copy > p:last-child {
-  color: #ede7e0;
+  color: #e0ede5;
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.7;
   margin: 0;
 }
-.about-photo-hero a:focus-visible { outline: 2px solid #ede7df; outline-offset: 5px; }
+.about-photo-hero a:focus-visible { outline: 2px solid #dfede5; outline-offset: 5px; }
 @media (max-width: 700px) {
   .glass-site .about-photo-hero {
     display: block;
@@ -268,7 +268,7 @@
 }
 .about-overview-grid > * { min-width: 0; }
 .glass-site .about-overview-copy h2 {
-  color: #453529;
+  color: #294535;
   font-size: clamp(30px, 3.2vw, 46px);
   font-weight: 600;
   letter-spacing: -.035em;
@@ -277,14 +277,14 @@
 }
 .glass-site .about-overview-copy > p,
 .glass-site .about-overview-purpose p {
-  color: #58483c;
+  color: #3c5848;
   font-size: 17px;
   line-height: 1.7;
   margin: 0 0 18px;
 }
 .glass-site .about-overview-copy > .field-help {
   font-size: 13px;
-  color: #7a6453;
+  color: #537a63;
   margin-block: 24px;
 }
 .glass-site .about-overview-copy > .button {
@@ -298,7 +298,7 @@
 }
 .glass-site .about-overview-purpose > article {
   padding: clamp(24px, 2.6vw, 40px);
-  border: 1px solid #e8e0d6;
+  border: 1px solid #d6e8de;
   border-radius: 20px;
 }
 .glass-site .about-overview-purpose .about-overview-vision {
@@ -306,10 +306,10 @@
 }
 .glass-site .about-overview-purpose .about-overview-mission {
   background: var(--site-surface);
-  border-color: #e6ddd2;
+  border-color: #d2e6da;
 }
 .glass-site .about-overview-purpose h3 {
-  color: #58402d;
+  color: #2d583f;
   font-size: 27px;
   font-weight: 600;
   line-height: 1.25;
@@ -321,18 +321,18 @@
   display: grid;
   grid-template-columns: 200px 1fr;
   gap: 32px;
-  border-top: 1px solid #eae2d9;
+  border-top: 1px solid #d9eae0;
   padding-block: 32px;
 }
 .glass-site .about-overview-commitment h3 {
   font-size: 22px;
-  color: #453529;
+  color: #294535;
   margin: 0;
 }
 .glass-site .about-overview-commitment p {
   font-size: 16px;
   line-height: 1.7;
-  color: #6d594a;
+  color: #4a6d59;
   margin: 0;
 }
 @media (max-width: 800px) {
@@ -352,7 +352,7 @@
   margin-top: 24px;
 }
 .about-quick-links a {
-  color: #513d2d;
+  color: #2d513c;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -360,7 +360,7 @@
 .about-section-lead {
   max-width: 800px;
   margin: 18px 0 32px;
-  color: #6d594a;
+  color: #4a6d59;
   line-height: 1.8;
 }
 .about-values-cards,
@@ -375,13 +375,13 @@
 .about-work-cards article,
 .about-explore-cards > a {
   padding: 30px;
-  border: 1px solid #e8e0d6;
+  border: 1px solid #d6e8de;
   border-radius: 22px;
   background: var(--site-surface);
-  box-shadow: 0 10px 32px #37291e10;
+  box-shadow: 0 10px 32px #1e372810;
 }
 .about-values-cards svg {
-  color: #695241;
+  color: #416952;
   margin-bottom: 18px;
 }
 .about-detail-section h3 {
@@ -392,7 +392,7 @@
 .about-detail-section article p,
 .about-explore-cards p,
 .about-locations > p {
-  color: #6d594a;
+  color: #4a6d59;
   font-size: 15px;
   line-height: 1.8;
   margin-bottom: 0;
@@ -400,7 +400,7 @@
 .about-work-number {
   display: block;
   margin-bottom: 22px;
-  color: #8b725f;
+  color: #5f8b71;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -411,11 +411,11 @@
 .about-explore-cards > a {
   display: flex;
   flex-direction: column;
-  color: #453529;
+  color: #294535;
 }
 .about-explore-cards > a:hover {
   background: var(--site-surface);
-  border-color: #c1ab90;
+  border-color: #90c1a4;
 }
 .about-explore-cards svg {
   margin-top: 24px;
@@ -424,25 +424,25 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   overflow: hidden;
-  border: 1px solid #e8e0d6;
+  border: 1px solid #d6e8de;
   border-radius: 22px;
   background: var(--site-surface);
 }
 .about-registration-grid > div {
   padding: 22px 28px;
-  border-bottom: 1px solid #ece6de;
+  border-bottom: 1px solid #deece4;
 }
 .about-registration-grid > div:nth-child(odd) {
-  border-right: 1px solid #ece6de;
+  border-right: 1px solid #deece4;
 }
 .about-registration-grid dt {
   font-size: 13px;
-  color: #826a58;
+  color: #58826a;
   margin-bottom: 8px;
 }
 .about-registration-grid dd {
   margin: 0;
-  color: #453529;
+  color: #294535;
   font-size: 17px;
   font-weight: 600;
   overflow-wrap: anywhere;
@@ -452,7 +452,7 @@
   padding: 32px;
   border-radius: 22px;
   background: var(--site-surface);
-  border: 1px solid #e2d8cb;
+  border: 1px solid #cbe2d5;
 }
 .about-locations ul {
   display: flex;
@@ -464,9 +464,9 @@
 }
 .about-locations li {
   padding: 8px 13px;
-  border: 1px solid #e3d9cd;
+  border: 1px solid #cde3d6;
   border-radius: 10px;
-  color: #524337;
+  color: #375242;
   background: var(--site-surface);
   font-size: 13px;
 }
@@ -534,7 +534,7 @@
   border: 1px solid #ffffff99;
   border-radius: 14px;
   box-shadow:
-    0 8px 24px #251a1126,
+    0 8px 24px #11251926,
     inset 0 1px 0 #fff8;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -578,7 +578,7 @@
     border-radius: 22px;
     background: var(--site-surface);
     box-shadow:
-      0 16px 46px #34261b26,
+      0 16px 46px #1b342526,
       inset 0 1px 0 #ffffff12;
     backdrop-filter: blur(16px) saturate(110%);
     -webkit-backdrop-filter: blur(16px) saturate(110%);
@@ -590,11 +590,11 @@
     margin: 0 0 18px;
   }
   .about-banner-copy h1 span {
-    color: #e0c8ab;
+    color: #abe0c1;
   }
   .glass-site.is-about #main-content .about-banner-description {
     margin: 0 0 24px;
-    color: #ebe4dc;
+    color: #dcebe2;
     font-size: 16px;
     line-height: 1.7;
   }

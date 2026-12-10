@@ -1,13 +1,13 @@
-/* One light-brown surface, sampled from the footer, with dark-green type. */
+/* White surfaces and green accents, shared by every page. */
 :root {
-  --site-surface-base: #ecddca;
-  --site-surface-end: #dcc0a0;
-  --site-surface: linear-gradient(120deg, var(--site-surface-base), var(--site-surface-end));
+  --site-surface-base: #fff;
+  --site-surface-end: #fff;
+  --site-surface: #fff;
   --site-ink: #173e2e;
   --warm-canvas: var(--site-surface-base);
   --warm-paper: var(--site-surface-base);
   --warm-sand: var(--site-surface-base);
-  --warm-line: #c9a887;
+  --warm-line: #87c9a3;
   --warm-ink: var(--site-ink);
   --warm-muted: var(--site-ink);
   --warm-accent: var(--site-ink);
@@ -15,9 +15,9 @@
   --warm-tan: var(--site-surface-base);
   --warm-tan-hover: var(--site-surface-end);
   --brand-brown: var(--site-surface-end);
-  --brand-action: var(--site-ink);
-  --brand-deep: var(--site-ink);
-  --brand-soft: var(--site-surface-base);
+  --brand-action: #26773c;
+  --brand-deep: #174a2b;
+  --brand-soft: #edf5ef;
   --ivory: var(--site-surface-base);
   --paper: var(--site-surface-base);
   --ink: var(--site-ink);
@@ -30,10 +30,10 @@ body,
   --ivory: var(--site-surface-base);
   --paper: var(--site-surface-base);
   --muted: var(--site-ink);
-  --line: #c9a887;
+  --line: #87c9a3;
   --glass-surface: var(--site-surface-base);
-  --glass-border: #c9a887;
-  --glass-shadow: 0 12px 36px #5b3d2b0c, inset 0 1px 0 #fff8ed80;
+  --glass-border: #87c9a3;
+  --glass-shadow: 0 12px 36px #2b5b3f0c, inset 0 1px 0 #f2fbf580;
   background: var(--site-surface);
   color: var(--site-ink);
 }
@@ -50,12 +50,12 @@ body :where(input, textarea)::placeholder {
   color: var(--site-ink) !important;
   opacity: 0.75;
 }
-::selection { background: #d2b28d; color: var(--site-ink); }
+::selection { background: #8dd2aa; color: var(--site-ink); }
 body :where(a, button, input, select, textarea, summary):focus-visible {
   outline-color: var(--site-ink);
 }
 
-/* The same footer background continues across every public page section. */
+/* White backgrounds continue across every public page section. */
 .glass-site #main-content > section,
 .glass-site .forest-footer,
 .glass-site .emerald-auth,
@@ -78,9 +78,9 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 .error-panel {
   background: var(--site-surface);
   padding: clamp(20px, 2.5vw, 32px);
-  border: 1px solid #c9a887;
+  border: 1px solid #87c9a3;
   border-radius: 20px;
-  box-shadow: 0 10px 30px #49322612;
+  box-shadow: 0 10px 30px #26493512;
 }
 .glass-site .stories-reel-caption {
   padding: 12px 14px;
@@ -102,24 +102,44 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
   background: var(--site-surface);
 }
 .glass-site .forest-footer {
-  border-top: 1px solid #c9a887;
+  border-top: 1px solid #87c9a3;
 }
 .glass-site .forest-footer :is(.footer-column, .footer-bottom, .footer-bottom nav a + a) {
-  border-color: #b9967366;
+  border-color: #73b99066;
 }
 .glass-site #main-content :is(.button, .banner-primary),
 .glass-site #main-content :is(.button, .banner-primary):hover {
   background: var(--site-surface);
-  border-color: #ad8963;
+  border-color: #63ad82;
 }
 
 /* No filters or recoloring are applied to the supplied logo artwork. */
 .official-brand > img,
 .shop-brand > img { filter: none; }
 
-/* Header, navigation and mobile menus share the same light-brown surface. */
+/* Header, navigation and mobile menus share the same white surface. */
 .glass-site .wbf-masthead.emerald-glass-header {
   --nav-glass: var(--site-surface-base);
   --glass-surface: var(--site-surface-base);
   background: var(--site-surface);
+}
+
+/* Green primary actions remain readable against white page surfaces. */
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary) {
+  background: #26773c;
+  border-color: #26773c;
+}
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary):hover {
+  background: #174a2b;
+  border-color: #174a2b;
+}
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary),
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary) * {
+  color: #fff !important;
+}
+.glass-site .mobile-dock a[aria-current="page"] {
+  background: #e5f1e8;
+}
+.glass-site .wbf-masthead .masthead-nav-item.is-active > .masthead-nav-label {
+  background: #edf5ef;
 }

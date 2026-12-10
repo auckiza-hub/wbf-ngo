@@ -1,5 +1,5 @@
 .contribute-page {
-  color: #211a14;
+  color: #142119;
   background:
     var(--site-surface);
   padding: 32px clamp(18px, 3vw, 48px) 40px;
@@ -42,7 +42,7 @@
   padding: 4px 13px;
   margin: 0 0 12px;
   background: var(--site-surface);
-  color: #4b321e;
+  color: #1e4b31;
   font-size: 10px;
   letter-spacing: 0.27em;
   line-height: 1.5;
@@ -53,13 +53,13 @@
   font-size: clamp(34px, 3.35vw, 54px);
   line-height: 1.06;
   letter-spacing: -0.045em;
-  color: #1b140e;
+  color: #0e1b13;
   font-weight: 800;
   text-wrap: initial;
 }
 .contribute-hero h1 span {
   display: block;
-  color: #4e3420;
+  color: #204e33;
 }
 .glass-site #main-content .contribute-intro {
   margin: 0;
@@ -67,7 +67,7 @@
   line-height: 1.45;
   font-weight: 400;
   max-width: 445px;
-  color: #5d4d40;
+  color: #405d4c;
 }
 .contribute-values {
   display: flex;
@@ -83,13 +83,13 @@
   margin: 0 auto 8px;
   background: var(--site-surface);
   border-radius: 50%;
-  color: #503521;
+  color: #215035;
 }
 .glass-site #main-content .contribute-values p {
   font-size: 12px;
   line-height: 1.3;
   margin: 0;
-  color: #292019;
+  color: #192920;
 }
 .glass-site .contribute-page :is(.lucide-leaf, .lucide-sprout) {
   display: block;
@@ -104,11 +104,11 @@
   border: 1px solid #fff;
   padding: 22px 20px 18px;
   background: var(--site-surface);
-  box-shadow: 0 14px 32px #50372310;
+  box-shadow: 0 14px 32px #23503610;
 }
 .glass-site #main-content .contribute-impact h2 {
   font-size: clamp(26px, 2.45vw, 39px);
-  color: #1c1510;
+  color: #101c15;
   letter-spacing: -0.04em;
   font-weight: 750;
   line-height: 1.1;
@@ -116,12 +116,12 @@
 }
 .contribute-impact h2 span,
 .contribute-form-heading h2 span {
-  color: #553923;
+  color: #235538;
 }
 .glass-site #main-content .contribute-impact > p {
   font-size: 13px;
   line-height: 1.45;
-  color: #947f65;
+  color: #659479;
   margin: 0 0 18px;
   font-weight: 400;
 }
@@ -134,9 +134,9 @@
   text-align: center;
   overflow: hidden;
   border-radius: 13px;
-  border: 1px solid #f2eee8;
+  border: 1px solid #e8f2ec;
   background: var(--site-surface);
-  box-shadow: 0 6px 15px #42332706;
+  box-shadow: 0 6px 15px #27423206;
 }
 .contribute-cards article > svg {
   display: block;
@@ -153,19 +153,19 @@
   border: 3px solid #fff;
   border-radius: 50%;
   background: var(--site-surface);
-  color: #533722;
-  box-shadow: 0 2px 8px #4e3c2e09;
+  color: #225336;
+  box-shadow: 0 2px 8px #2e4e3b09;
 }
 .glass-site #main-content .contribute-cards h3 {
   font-size: 14px;
   line-height: 1.3;
   margin: 0 4px 7px;
-  color: #27201a;
+  color: #1a271f;
   letter-spacing: -0.02em;
 }
 .glass-site #main-content .contribute-cards p {
   font-size: 12px;
-  color: #756050;
+  color: #50755f;
   line-height: 1.5;
   margin: 0;
   padding: 0 8px 15px;
@@ -180,7 +180,7 @@
   border: 1px solid #ffffff30;
   color: #fff;
   border-radius: 23px;
-  box-shadow: 0 12px 30px #4d362519;
+  box-shadow: 0 12px 30px #254d3619;
 }
 .contribute-principles > div {
   display: flex;
@@ -191,7 +191,7 @@
   padding: 0 6px;
 }
 .contribute-principles > div + div {
-  border-left: 1px solid #d9ccbc4d;
+  border-left: 1px solid #bcd9c84d;
 }
 .contribute-principles strong {
   font-size: 24px;
@@ -201,7 +201,7 @@
 .contribute-principles span {
   font-size: 11px;
   line-height: 1.4;
-  color: #f1ece5;
+  color: #e5f1ea;
 }
 .contribute-form-card {
   min-width: 0;
@@ -209,7 +209,7 @@
   border: 1px solid #fff;
   border-radius: 25px;
   background: var(--site-surface);
-  box-shadow: 0 15px 48px #4b352512;
+  box-shadow: 0 15px 48px #254b3512;
   scroll-margin-top: calc(var(--site-header-height, 220px) + 18px);
 }
 .glass-site #main-content .contribute-form-heading h2 {
@@ -218,14 +218,14 @@
   letter-spacing: -0.045em;
   margin: 0 0 7px;
   line-height: 1.12;
-  color: #201914;
+  color: #142019;
   text-wrap: initial;
 }
 .glass-site #main-content .contribute-form-heading p {
   font-size: 12px;
   line-height: 1.5;
   font-weight: 400;
-  color: #8b725e;
+  color: #5e8b71;
   margin: 0 0 18px;
 }
 .contribute-fields,
@@ -248,7 +248,7 @@
   border-radius: 8px;
   padding: 10px 12px;
   background: var(--site-surface);
-  color: #362c25;
+  color: #25362c;
   font-size: 11px;
   min-height: 38px;
   cursor: pointer;
@@ -265,7 +265,7 @@
   font-size: 13px;
   font-weight: 700;
   margin-bottom: 8px;
-  color: #2a221c;
+  color: #1c2a22;
 }
 .contribute-amounts {
   display: grid;
@@ -273,11 +273,11 @@
   gap: 8px;
 }
 .contribute-amounts button {
-  border: 1px solid #eae3da;
+  border: 1px solid #daeae1;
   border-radius: 8px;
   padding: 12px 5px;
   background: var(--site-surface);
-  color: #28211b;
+  color: #1b2820;
   cursor: pointer;
   min-height: 73px;
 }
@@ -288,23 +288,23 @@
 }
 .contribute-amounts span {
   display: block;
-  color: #947e64;
+  color: #649478;
   font-size: 10px;
   line-height: 1.35;
 }
 .contribute-amounts button[aria-pressed="true"] {
-  border-color: #765033;
+  border-color: #33764f;
   background: var(--site-surface);
-  box-shadow: inset 0 0 0 1px #76503312;
+  box-shadow: inset 0 0 0 1px #33764f12;
 }
 .contribute-amounts button[aria-pressed="true"] span {
-  color: #644833;
+  color: #336447;
 }
 .contribute-other-amount {
   display: flex;
   align-items: center;
   gap: 12px;
-  border: 1px solid #eae3da;
+  border: 1px solid #daeae1;
   border-radius: 8px;
   padding: 0 13px;
   margin-top: 10px;
@@ -327,11 +327,11 @@
   box-shadow: none;
 }
 .contribute-other-amount.is-selected {
-  border-color: #765033;
+  border-color: #33764f;
   background: var(--site-surface);
 }
 .contribute-other-amount:focus-within {
-  outline: 2px solid #6f4e34;
+  outline: 2px solid #346f4d;
   outline-offset: 2px;
 }
 .glass-site .contribute-page .contribute-other-amount input:focus-visible {
@@ -340,7 +340,7 @@
 .glass-site #main-content .contribute-amount-help {
   font-size: 11px;
   margin: 6px 0 0;
-  color: #75604f;
+  color: #4f755f;
 }
 .contribute-causes {
   display: grid;
@@ -355,7 +355,7 @@
   padding: 9px 7px;
   min-height: 67px;
   background: var(--site-surface);
-  border: 1px solid #ebe4db;
+  border: 1px solid #dbebe2;
   border-radius: 8px;
   cursor: pointer;
 }
@@ -376,7 +376,7 @@
   flex: 0 0 34px;
   border-radius: 50%;
   background: var(--site-surface);
-  color: #543822;
+  color: #225437;
 }
 .contribute-cause strong {
   display: block;
@@ -388,18 +388,18 @@
   display: block;
   font-size: 10px;
   line-height: 1.35;
-  color: #988267;
+  color: #67987b;
   margin-top: 4px;
 }
 .contribute-cause:has(input:checked) {
-  border-color: #714f35;
+  border-color: #35714e;
   background: var(--site-surface);
 }
 .contribute-cause:has(input:checked) .contribute-cause-icon {
   background: var(--site-surface);
 }
 .contribute-cause:has(input:focus-visible) {
-  outline: 2px solid #6f4e34;
+  outline: 2px solid #346f4d;
   outline-offset: 2px;
 }
 .contribute-personal {
@@ -417,7 +417,7 @@
 }
 .contribute-personal small {
   font-size: 10px;
-  color: #886f5c;
+  color: #5c886e;
 }
 .contribute-personal label > span {
   display: flex;
@@ -425,12 +425,12 @@
   gap: 10px;
   margin-top: 5px;
   background: var(--site-surface);
-  border: 1px solid #eae3da;
+  border: 1px solid #daeae1;
   border-radius: 8px;
   padding: 0 10px;
 }
 .contribute-personal label > span > svg {
-  color: #3a3028;
+  color: #283a2f;
   flex-shrink: 0;
 }
 .glass-site .contribute-page .contribute-personal input {
@@ -446,7 +446,7 @@
   border-radius: 0;
 }
 .contribute-personal label > span:focus-within {
-  outline: 2px solid #6f4e34;
+  outline: 2px solid #346f4d;
   outline-offset: 2px;
 }
 .glass-site .contribute-page .contribute-personal input:focus-visible {
@@ -456,7 +456,7 @@
   grid-column: 1 / -1;
 }
 .contribute-page input::placeholder {
-  color: #a6937c;
+  color: #7ca68d;
   opacity: 1;
 }
 .contribute-consent {
@@ -466,19 +466,19 @@
   font-size: 10px;
   line-height: 1.4;
   margin-top: 12px;
-  color: #6a5748;
+  color: #486a56;
 }
 .contribute-consent input {
   width: 15px;
   height: 15px;
   flex: 0 0 15px;
-  accent-color: #68452b;
+  accent-color: #2b6844;
   margin: 0;
 }
 .glass-site #main-content .contribute-payment h3 {
   font-size: 13px;
   margin: 0 0 8px;
-  color: #2a221c;
+  color: #1c2a22;
 }
 .contribute-methods {
   display: grid;
@@ -490,7 +490,7 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  border: 1px solid #ece5dd;
+  border: 1px solid #ddece3;
   border-radius: 7px;
   min-height: 38px;
   padding: 6px 4px;
@@ -499,12 +499,12 @@
   background: var(--site-surface);
 }
 .contribute-methods > span:first-child {
-  color: #583b24;
+  color: #24583a;
   font-weight: 750;
 }
 .glass-site #main-content .contribute-payment p {
   font-size: 10px;
-  color: #988268;
+  color: #68987c;
   line-height: 1.4;
   margin: 6px 0 13px;
   font-weight: 400;
@@ -513,12 +513,12 @@
 .contribute-preview-note {
   padding: 9px 11px;
   margin: 10px 0;
-  border: 1px solid #e9e1d8;
+  border: 1px solid #d8e9df;
   background: var(--site-surface);
   border-radius: 8px;
   font-size: 11px;
   line-height: 1.5;
-  color: #6c594a;
+  color: #4a6c58;
 }
 .contribute-submit {
   width: 100%;
@@ -534,7 +534,7 @@
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 5px 14px #61412912;
+  box-shadow: 0 5px 14px #29614012;
 }
 .contribute-submit:disabled {
   cursor: not-allowed;
@@ -546,7 +546,7 @@
   justify-content: center;
   gap: 5px;
   margin: 10px 0 0;
-  color: #635143;
+  color: #436350;
   font-size: 9px;
   font-weight: 400;
   line-height: 1.4;
@@ -556,16 +556,16 @@
   font-size: 9px;
   line-height: 1.5;
   font-weight: 400;
-  color: #9a846a;
+  color: #6a9a7e;
   margin: 8px 0 0;
 }
 .contribute-policy a {
   text-decoration: underline;
-  color: #675446;
+  color: #466754;
 }
 .contribute-page button:focus-visible,
 .contribute-page a:focus-visible {
-  outline: 2px solid #6f4e34;
+  outline: 2px solid #346f4d;
   outline-offset: 3px;
 }
 .contribute-page button:not(:disabled):hover {
@@ -577,7 +577,7 @@
   outline: none;
 }
 .contribute-success > svg {
-  color: #664329;
+  color: #296642;
   margin: 0 auto 20px;
 }
 .glass-site #main-content .contribute-success h3 {
@@ -670,7 +670,7 @@
     align-items: center;
     gap: 8px;
     margin-top: 18px;
-    color: #593b24;
+    color: #24593a;
     text-decoration: underline;
     font-size: 13px;
   }

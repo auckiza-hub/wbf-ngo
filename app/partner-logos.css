@@ -7,7 +7,7 @@
   margin-bottom: 48px;
 }
 .partner-directory-heading :is(h1, h2) {
-  color: #45362a;
+  color: #2a4535;
   margin: 16px 0 0;
   overflow-wrap: anywhere;
 }
@@ -20,7 +20,7 @@
   padding-bottom: 16px;
 }
 .partners-page-actions > a:not(.button) {
-  color: #45362a;
+  color: #2a4535;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -39,10 +39,10 @@
 .partner-directory-grid li {
   min-width: 0;
   padding: 24px;
-  border: 1px solid #e8e0d7;
+  border: 1px solid #d7e8de;
   border-radius: 20px;
   background: var(--site-surface);
-  box-shadow: 0 8px 24px #45362a08;
+  box-shadow: 0 8px 24px #2a453508;
 }
 .partner-directory-grid figure {
   margin: 0;
@@ -61,9 +61,9 @@
 .partner-directory-grid figcaption {
   margin-top: 24px;
   padding-top: 18px;
-  border-top: 1px solid #f2eee9;
+  border-top: 1px solid #e9f2ed;
   text-align: center;
-  color: #45362a;
+  color: #2a4535;
   font-size: 16px;
   font-weight: 600;
   overflow-wrap: anywhere;

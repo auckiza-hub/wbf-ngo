@@ -25,9 +25,9 @@
   height: 100%;
   background: linear-gradient(90deg,
       transparent 22%,
-      #ecddca20 46%,
-      #ecddcab8 77%,
-      #ecddcadb);
+      #ffffff20 46%,
+      #ffffffb8 77%,
+      #ffffffdb);
   pointer-events: none;
 }
 
@@ -69,31 +69,31 @@
   color: #fff;
   margin: 0 0 16px;
   text-wrap: balance;
-  text-shadow: 0 2px 12px #120c08a6;
+  text-shadow: 0 2px 12px #08120ca6;
 }
 
 .glass-site #main-content .page-hero:not(.image-first) .hero-description,
 .glass-site.is-home #main-content .portal-hero-description {
-  color: #f6f3ef;
+  color: #eff6f2;
   font-size: 15px;
   line-height: 1.65;
   margin: 0;
-  text-shadow: 0 1px 7px #120c08b3;
+  text-shadow: 0 1px 7px #08120cb3;
 }
 
 .glass-site #main-content .page-hero:not(.image-first) .eyebrow,
 .glass-site.is-home #main-content .portal-hero-copy .eyebrow {
   font-size: 10px;
-  color: #e9dccc;
+  color: #cce9d8;
   margin: 0 0 12px;
-  text-shadow: 0 1px 6px #120c08;
+  text-shadow: 0 1px 6px #08120c;
 }
 
 .glass-site .page-hero:not(.image-first) .breadcrumbs {
   font-size: 11px;
   margin-bottom: 20px;
-  color: #f5f0e9;
-  text-shadow: 0 1px 6px #120c08;
+  color: #e9f5ee;
+  text-shadow: 0 1px 6px #08120c;
 }
 
 .glass-site .page-hero:not(.image-first) .breadcrumbs a {
@@ -112,7 +112,7 @@
 .glass-site .page-hero:not(.image-first) .page-hero-topics span {
   background: var(--site-surface);
   border-color: #ffffff4d;
-  color: #f6f1eb;
+  color: #ebf6f0;
   font-size: 11px;
   padding: 5px 10px;
 }
@@ -120,7 +120,7 @@
 .glass-site .page-hero:not(.image-first) .button.light,
 .glass-site.is-home .portal-hero-actions .button.light {
   background: var(--site-surface);
-  color: #422f21;
+  color: #21422f;
   font-size: 13px;
   min-height: 46px;
   padding: 12px 19px;
@@ -135,7 +135,7 @@
 
 .glass-site.is-home .portal-hero-secondary {
   color: #fff;
-  text-shadow: 0 1px 7px #120c08;
+  text-shadow: 0 1px 7px #08120c;
 }
 
 .glass-site.is-home .portal-photo-note {
@@ -202,9 +202,9 @@
 
   .glass-site .page-hero:not(.image-first) .page-hero-shade {
     background: linear-gradient(0deg,
-        #ecddcaf2,
-        #ecddcac7 37%,
-        #ecddca40 67%,
+        #fffffff2,
+        #ffffffc7 37%,
+        #ffffff40 67%,
         transparent 88%);
   }
 

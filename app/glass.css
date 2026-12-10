@@ -10,12 +10,12 @@ body {
 .glass-site,
 .admin-app {
   background: var(--site-surface);
-  color: #3a3028;
+  color: #283a2f;
 }
 .glass-site {
-  --ivory: #f6f3ef;
+  --ivory: #eff6f2;
   --paper: #ffffffb8;
-  --muted: #745f4f;
+  --muted: #4f745e;
 }
 .glass-site
   :is(
@@ -161,12 +161,12 @@ body {
     .invitation-action > a
   ) {
   border-radius: 12px;
-  box-shadow: 0 4px 14px #48362818;
+  box-shadow: 0 4px 14px #28483518;
 }
 .glass-site :is(.button.secondary, .button.light, .banner-story) {
   background: var(--site-surface);
   border: 1px solid #ffffffed;
-  color: #44362c;
+  color: #2c4436;
 }
 .glass-site a:hover {
   transform: none;
@@ -234,7 +234,7 @@ body {
   font-size: 15px;
   line-height: 1.7;
   max-width: 100%;
-  color: #625042;
+  color: #42624f;
 }
 .glass-site .banner-buttons {
   display: flex;
@@ -366,7 +366,7 @@ body {
   :is(.focus-card-copy, .work-focus-copy)
   > :is(.program-number, .work-focus-number) {
   position: static;
-  color: #836b59;
+  color: #59836a;
   font-size: 12px;
   margin-bottom: 12px;
 }
@@ -378,7 +378,7 @@ body {
   margin: 0 0 10px;
 }
 .glass-site :is(.focus-photo-card, .work-focus-card) p {
-  color: #745f4f;
+  color: #4f745e;
   font-size: 14px;
   line-height: 1.55;
 }
@@ -386,8 +386,8 @@ body {
   margin-top: auto;
   border-radius: 10px;
   background: var(--site-surface);
-  color: #4f4035;
-  border: 1px solid #e0d5c7;
+  color: #354f40;
+  border: 1px solid #c7e0d1;
 }
 .glass-site .work-focus-heading {
   padding-inline: 0;
@@ -443,7 +443,7 @@ body {
 .glass-site .change-steps li::before {
   content: "0" counter(step);
   font-size: 12px;
-  color: #866e5c;
+  color: #5c866d;
   margin-top: 5px;
 }
 .glass-site .change-principles svg {
@@ -454,7 +454,7 @@ body {
 }
 .glass-site .news-category {
   background: var(--site-surface);
-  color: #45362a;
+  color: #2a4535;
   backdrop-filter: blur(10px);
   border-radius: 8px;
 }
@@ -644,12 +644,12 @@ body {
 }
 .glass-site :is(input, textarea, select) {
   background: var(--site-surface);
-  border-color: #d8cbbb;
+  border-color: #bbd8c7;
   border-radius: 10px;
-  color: #372d25;
+  color: #25372d;
 }
 .glass-site :is(input, textarea, select):focus-visible {
-  outline: 2px solid #796352;
+  outline: 2px solid #527962;
   outline-offset: 2px;
 }
 .glass-site
@@ -669,7 +669,7 @@ body {
 .glass-site :is(.cart-panel, .modal) {
   background: var(--site-surface);
   border: 1px solid white;
-  box-shadow: 0 25px 70px #20171030;
+  box-shadow: 0 25px 70px #10201730;
   backdrop-filter: blur(22px);
 }
 .admin-app {
@@ -690,7 +690,7 @@ body {
   (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
 ) {
   :root {
-    --glass-surface: #f9f6f3;
+    --glass-surface: #f3f9f5;
   }
   .glass-site .editorial-hero .banner-copy,
   .glass-site .masthead-dropdown {
@@ -889,7 +889,7 @@ body {
 }
 @media (prefers-reduced-transparency: reduce) {
   .glass-site {
-    --glass-surface: #f9f6f3;
+    --glass-surface: #f3f9f5;
   }
   .glass-site .banner-copy,
   .glass-site .masthead-dropdown {
@@ -898,10 +898,10 @@ body {
 }
 /* Contrast and shared account surfaces. */
 .glass-site .values-grid h3 {
-  color: #41342a;
+  color: #2a4134;
 }
 .glass-site .values-grid p {
-  color: #6d5a4b;
+  color: #4b6d59;
 }
 .glass-site .values-grid > div + div {
   padding: 28px;
@@ -958,7 +958,7 @@ body {
 }
 .admin-app .admin-sidebar {
   background: var(--site-surface);
-  color: #e5dcd0;
+  color: #d0e5d9;
 }
 @media (max-width: 760px) {
   .glass-site .banner-copy h1 > span {

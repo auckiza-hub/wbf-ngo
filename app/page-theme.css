@@ -34,8 +34,8 @@
   z-index: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, #ecddca08 25%, #ecddca20 75%),
-    linear-gradient(0deg, #ecddca38, transparent 45%);
+    linear-gradient(90deg, #ffffff08 25%, #ffffff20 75%),
+    linear-gradient(0deg, #ffffff38, transparent 45%);
 }
 .glass-site .page-hero-inner {
   position: relative;
@@ -60,13 +60,13 @@
   color: #fff;
   background: var(--site-surface);
   box-shadow:
-    0 16px 46px #34261b26,
+    0 16px 46px #1b342526,
     inset 0 1px 0 #ffffff12;
   backdrop-filter: blur(16px) saturate(110%);
   -webkit-backdrop-filter: blur(16px) saturate(110%);
 }
 .glass-site .page-hero .breadcrumbs {
-  color: #eae2d9;
+  color: #d9eae0;
   font-size: 12px;
   line-height: 1.6;
   margin: 0 0 22px;
@@ -74,7 +74,7 @@
   gap: 8px;
 }
 .glass-site .page-hero .breadcrumbs a {
-  color: #f4efe9;
+  color: #e9f4ee;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -82,7 +82,7 @@
   overflow-wrap: anywhere;
 }
 .glass-site #main-content .page-hero .eyebrow {
-  color: #decab2;
+  color: #b2dec4;
   margin: 0 0 15px;
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -102,7 +102,7 @@
   font-size: clamp(30px, 3vw, 44px);
 }
 .glass-site #main-content .page-hero .hero-description {
-  color: #eae3db;
+  color: #dbeae1;
   font-size: 16px;
   line-height: 1.75;
   margin: 0;
@@ -122,13 +122,13 @@
   border: 1px solid #ffffff30;
   border-radius: 999px;
   background: var(--site-surface);
-  color: #ebe4dc;
+  color: #dcebe2;
   font-size: 12px;
   font-weight: 650;
 }
 .glass-site .page-hero .button.light {
   background: var(--site-surface);
-  color: #5b3d2b;
+  color: #2b5b3f;
   border-color: #ffffffb3;
   border-radius: 14px;
 }
@@ -149,7 +149,7 @@
   border-radius: 22px;
   background: var(--site-surface);
   box-shadow:
-    0 12px 32px #45362a10,
+    0 12px 32px #2a453510,
     inset 0 1px 0 #ffffffd9;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -159,7 +159,7 @@
   border: 1px solid #fff;
   border-radius: 24px;
   background: var(--site-surface);
-  box-shadow: 0 12px 32px #45362a10;
+  box-shadow: 0 12px 32px #2a453510;
 }
 .glass-site.is-interior .auth-section {
   display: block;
@@ -189,12 +189,12 @@
   background: var(--site-surface);
   border: 1px solid #fff;
   border-radius: 22px;
-  box-shadow: 0 12px 32px #45362a10;
+  box-shadow: 0 12px 32px #2a453510;
 }
 .glass-site.is-interior
   #main-content
   :is(.button, input, select, textarea, summary):focus-visible {
-  outline: 3px solid #927259;
+  outline: 3px solid #599271;
   outline-offset: 3px;
 }
 /* Small utility and recovery pages keep the same visual language. */
@@ -221,10 +221,10 @@
   color: #fff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 20px 60px #34261b40;
+  box-shadow: 0 20px 60px #1b342540;
 }
 .error-page .error-panel :is(h1, p, a) {
-  color: #f4eee7;
+  color: #e7f4ec;
 }
 .error-page .error-panel h1 {
   font: 650 clamp(32px, 4vw, 48px)/1.16 var(--heading-font);
@@ -235,11 +235,11 @@
   display: inline-flex;
   margin-top: 24px;
   background: var(--site-surface);
-  color: #5b3d2b;
+  color: #2b5b3f;
   border-radius: 14px;
 }
 .error-page .error-panel .eyebrow {
-  color: #decab2;
+  color: #b2dec4;
 }
 .error-page .error-panel .brand {
   margin-bottom: 25px;
@@ -262,7 +262,7 @@
   }
   .glass-site.is-interior .page-hero-shade {
     height: 261px;
-    background: linear-gradient(0deg, #ecddca, transparent 28%);
+    background: linear-gradient(0deg, #ffffff, transparent 28%);
   }
   .glass-site .page-hero-inner {
     display: block;
@@ -322,19 +322,19 @@
 }
 .governance-card {
   padding: clamp(24px, 2.6vw, 36px);
-  border: 1px solid #e7ded4;
+  border: 1px solid #d4e7dc;
   border-radius: 22px;
   background: var(--site-surface);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 12px 32px #36281d10;
+    0 12px 32px #1d362710;
   scroll-margin-top: max(0px, calc(var(--site-header-height) + 20px - 145px));
 }
 .governance-card:target {
-  border-color: #7f6856;
+  border-color: #567f67;
   box-shadow:
-    0 0 0 3px #826a5820,
-    0 12px 32px #36281d10;
+    0 0 0 3px #58826a20,
+    0 12px 32px #1d362710;
 }
 .governance-number {
   display: inline-grid;
@@ -342,10 +342,10 @@
   width: 48px;
   height: 48px;
   margin-bottom: 22px;
-  border: 1px solid #e5dcd0;
+  border: 1px solid #d0e5d9;
   border-radius: 14px;
   background: var(--site-surface);
-  color: #533e2e;
+  color: #2e533d;
   font-size: 16px;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -354,11 +354,11 @@
   margin: 0 0 14px;
   font-size: clamp(21px, 1.8vw, 26px);
   line-height: 1.3;
-  color: #413226;
+  color: #264131;
 }
 .governance-card p {
   margin: 0;
-  color: #695647;
+  color: #476955;
   font-size: 15px;
   line-height: 1.8;
 }

@@ -33,7 +33,7 @@
 
 :is(.approach-intro, .team-intro) {
   padding-block: 28px 36px;
-  border-bottom: 1px solid #5b3d2b26;
+  border-bottom: 1px solid #2b5b3f26;
 }
 
 :is(.approach-intro, .team-intro) .breadcrumbs {
@@ -41,7 +41,7 @@
   flex-wrap: wrap;
   gap: 10px;
   margin: 0 0 20px;
-  color: #655345;
+  color: #456552;
   font-size: 13px;
 }
 
@@ -65,7 +65,7 @@
 .glass-site #main-content :is(.approach-intro-copy, .team-intro-copy) p {
   margin: 0;
   max-width: 360px;
-  color: #655345;
+  color: #456552;
   line-height: 1.6;
 }
 

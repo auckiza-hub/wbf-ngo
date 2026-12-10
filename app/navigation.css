@@ -1,13 +1,13 @@
 /* Two-row reference header: brand/search/actions above a full-width menu. */
 .glass-site .wbf-masthead {
-  --nav-ink: #f8f6f3;
+  --nav-ink: #f3f8f5;
   --nav-glass: rgba(91, 62, 40, 0.9);
-  --nav-edge: #ead7bf40;
+  --nav-edge: #bfead140;
   color: var(--nav-ink);
   background: transparent;
   border: 0;
   border-bottom: 1px solid var(--nav-edge);
-  box-shadow: 0 5px 18px #45362a10;
+  box-shadow: 0 5px 18px #2a453510;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
@@ -32,28 +32,28 @@
   border-color: #ffffff40;
 }
 .glass-site .brand-full .brand-tagline {
-  color: #e8e0d7;
+  color: #d7e8de;
 }
 .glass-site .brand-tagline i {
-  color: #dac2a5;
+  color: #a5dabb;
 }
 .glass-site .masthead-search,
 .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
   background: var(--site-surface);
   border: 1px solid #ffffff4d;
   border-radius: 10px;
-  box-shadow: inset 0 1px 2px #402e2105;
+  box-shadow: inset 0 1px 2px #21402e05;
 }
 .glass-site .masthead-search input[name="q"],
 .glass-site .masthead-search button {
   color: var(--nav-ink);
 }
 .glass-site .masthead-search input::placeholder {
-  color: #eae3da;
+  color: #daeae1;
 }
 .glass-site .masthead-search:focus-within {
   border-color: var(--brand-action);
-  box-shadow: 0 0 0 3px #7950361a;
+  box-shadow: 0 0 0 3px #3679521a;
 }
 .glass-site
   :is(
@@ -79,7 +79,7 @@
   white-space: nowrap;
   padding: 11px 22px;
   background: var(--site-surface);
-  color: #5b3d2b;
+  color: #2b5b3f;
   font-weight: 700;
   gap: 9px;
 }
@@ -105,7 +105,7 @@
   font-weight: 700;
   border-radius: 16px;
   cursor: pointer;
-  color: #f8f6f3;
+  color: #f3f8f5;
   background: var(--site-surface);
 }
 .header-account .header-account-name {
@@ -129,28 +129,28 @@
   display: grid;
   gap: 3px;
   padding: 10px;
-  border: 1px solid #e5dcd1;
+  border: 1px solid #d1e5d9;
   border-radius: 18px;
   background: var(--site-surface);
-  color: #433428;
-  box-shadow: 0 18px 55px #2d1f1533;
+  color: #284333;
+  box-shadow: 0 18px 55px #152d1f33;
 }
 .header-account-summary {
   padding: 11px 12px 14px;
   margin-bottom: 4px;
-  border-bottom: 1px solid #ede6de;
+  border-bottom: 1px solid #deede4;
   overflow-wrap: anywhere;
 }
 .header-account-summary strong {
   display: block;
   font-size: 14px;
-  color: #3e3229;
+  color: #293e32;
 }
 .header-account-summary small {
   display: block;
   font-size: 11px;
   font-weight: 400;
-  color: #907662;
+  color: #629075;
   margin-top: 4px;
 }
 .glass-site .header-account-menu > :is(a, button) {
@@ -164,7 +164,7 @@
   border: 0;
   border-radius: 10px;
   background: transparent;
-  color: #4e3e32;
+  color: #324e3e;
   font: inherit;
   font-size: 13px;
   font-weight: 500;
@@ -175,13 +175,13 @@
   background: var(--site-surface);
 }
 .glass-site .header-account-menu > :is(a, button):focus-visible {
-  outline: 2px solid #967e61;
+  outline: 2px solid #619677;
   outline-offset: -2px;
 }
 .glass-site .header-account-menu > button {
   color: #9a4e45;
   margin-top: 4px;
-  border-top: 1px solid #efeae3;
+  border-top: 1px solid #e3efe8;
   border-radius: 0 0 10px 10px;
 }
 .header-account-menu > button:disabled {
@@ -212,7 +212,7 @@
 }
 .glass-site .portal-register:hover {
   background: var(--site-surface);
-  color: #5b3d2b;
+  color: #2b5b3f;
 }
 .glass-site .masthead-nav {
   grid-column: 1 / -1;
@@ -263,7 +263,7 @@
   border-color: #ffffff50;
   box-shadow:
     inset 0 1px 0 #ffffff33,
-    0 5px 16px #291e1520;
+    0 5px 16px #15291d20;
   backdrop-filter: blur(12px) saturate(125%);
   -webkit-backdrop-filter: blur(12px) saturate(125%);
 }
@@ -277,7 +277,7 @@
   border-radius: 14px;
   background: var(--site-surface);
   box-shadow:
-    0 14px 36px #43312326,
+    0 14px 36px #23433026,
     inset 0 1px 0 #ffffff12;
   backdrop-filter: blur(22px) saturate(120%);
   -webkit-backdrop-filter: blur(22px) saturate(120%);
@@ -307,10 +307,10 @@
   color: #fff;
 }
 .glass-site .masthead-dropdown > a svg {
-  color: #e6dccf;
+  color: #cfe6d9;
 }
 .glass-site .account-dropdown p {
-  color: #e6dccf;
+  color: #cfe6d9;
   border-color: #ffffff26;
   margin-bottom: 8px;
 }
@@ -392,7 +392,7 @@
     border: 1px solid var(--nav-edge);
     border-radius: 16px;
     background: var(--site-surface);
-    box-shadow: 0 14px 36px #43312326;
+    box-shadow: 0 14px 36px #23433026;
     backdrop-filter: blur(22px) saturate(120%);
     -webkit-backdrop-filter: blur(22px) saturate(120%);
   }
@@ -441,11 +441,11 @@
   width: var(--submenu-width);
   max-width: calc(100vw - 48px);
   padding: 18px 22px 24px;
-  border: 1px solid #ece5dd;
+  border: 1px solid #ddece3;
   border-radius: 18px;
   background: var(--site-surface);
-  box-shadow: 0 18px 50px #31251b26;
-  color: #3f342b;
+  box-shadow: 0 18px 50px #1b312426;
+  color: #2b3f33;
 }
 .masthead-mega-heading {
   display: flex;
@@ -458,7 +458,7 @@
 .masthead-mega-heading > span {
   font-size: 14px;
   font-weight: 650;
-  color: #655244;
+  color: #446552;
 }
 .glass-site .masthead-mega-heading > button {
   display: grid;
@@ -467,7 +467,7 @@
   height: 30px;
   border: 0;
   border-radius: 50%;
-  color: #836b59;
+  color: #59836a;
   background: var(--site-surface);
   cursor: pointer;
 }
@@ -485,10 +485,10 @@
   min-width: 0;
   min-height: 60px;
   padding: 15px 17px;
-  border: 1px solid #f5f1ec;
+  border: 1px solid #ecf5f0;
   border-radius: 11px;
   background: var(--site-surface);
-  color: #4c3e34;
+  color: #344c3e;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
@@ -498,15 +498,15 @@
 }
 .masthead-mega-links > a > svg {
   flex-shrink: 0;
-  color: #8d7360;
+  color: #608d73;
 }
 .glass-site .masthead-mega-links > a:is(:hover, [aria-current="page"]) {
   background: var(--site-surface);
-  border-color: #e5dcd0;
-  color: #604530;
+  border-color: #d0e5d9;
+  color: #306044;
 }
 .glass-site .masthead-mega :is(button, a):focus-visible {
-  outline: 2px solid #866c58;
+  outline: 2px solid #58866b;
   outline-offset: 2px;
 }
 @media (min-width: 901px) {
@@ -563,7 +563,7 @@
   border-left: 1px solid #ffffff40;
   padding-left: 14px;
   max-width: 125px;
-  color: #f4efea;
+  color: #eaf4ee;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
@@ -809,7 +809,7 @@
   border-color: #ffffff80;
   box-shadow:
     inset 0 1px 0 #ffffff40,
-    0 5px 18px #291e1526;
+    0 5px 18px #15291d26;
   backdrop-filter: blur(12px) saturate(125%);
   -webkit-backdrop-filter: blur(12px) saturate(125%);
 }

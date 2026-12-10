@@ -13,7 +13,7 @@ body {
 .admin-app {
   font-family: var(--sans);
   font-weight: 500;
-  --muted: #725e4e;
+  --muted: #4e725d;
 }
 .glass-site #main-content :is(h1, h2, h3, h4),
 .admin-app #main-content :is(h1, h2, h3, h4),
@@ -252,7 +252,7 @@ body {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow:
-    0 20px 50px #45362a10,
+    0 20px 50px #2a453510,
     inset 0 1px 0 white;
 }
 .glass-site .community-callout-copy {
@@ -261,7 +261,7 @@ body {
   min-width: 0;
 }
 .glass-site #main-content .community-callout .eyebrow {
-  color: #98603b;
+  color: #3b9862;
   font-size: 10px;
   line-height: 1.8;
   letter-spacing: 0.16em;
@@ -270,17 +270,17 @@ body {
 .glass-site #main-content .community-callout h2 {
   font-size: clamp(30px, 3.2vw, 46px);
   line-height: 1.17;
-  color: #3a2e25;
+  color: #253a2e;
   max-width: 620px;
   margin: 0 0 18px;
   letter-spacing: -0.045em;
 }
 .glass-site .community-callout h2 span {
-  color: #735e4e;
+  color: #4e735d;
 }
 .glass-site #main-content .community-callout-description {
   max-width: 510px;
-  color: #6f5b4b;
+  color: #4b6f5a;
   font-size: 16px;
   line-height: 1.75;
   margin-bottom: 26px;
@@ -296,10 +296,10 @@ body {
   justify-content: space-between;
   gap: 18px;
   padding: 10px 13px;
-  border: 1px solid #e6ddd2;
+  border: 1px solid #d2e6da;
   border-radius: 10px;
   background: var(--site-surface);
-  color: #59493c;
+  color: #3c5948;
   font-size: 12px;
   font-weight: 650;
   min-height: 42px;
@@ -309,14 +309,14 @@ body {
 }
 .glass-site .community-callout-paths a:hover {
   background: var(--site-surface);
-  border-color: #ad9b86;
+  border-color: #86ad96;
 }
 .glass-site .community-callout-action {
   padding: 32px 28px;
   border-radius: 20px;
   background: var(--site-surface);
   border: 1px solid #ffffff5c;
-  color: #f7f3ee;
+  color: #eef7f2;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -326,11 +326,11 @@ body {
   font-size: 10px;
   font-weight: 650;
   letter-spacing: 0.15em;
-  color: #dacdbe;
+  color: #bedaca;
   margin: 0 0 16px;
 }
 .glass-site #main-content .community-callout-action h3 {
-  color: #fffdf3;
+  color: #f6fcf8;
   font-size: 27px;
   line-height: 1.25;
   margin: 0 0 12px;
@@ -339,7 +339,7 @@ body {
   #main-content
   .community-callout-action
   > p:not(.community-callout-kicker) {
-  color: #e5dcd2;
+  color: #d2e5da;
   font-size: 14px;
   line-height: 1.75;
   margin-bottom: 24px;
@@ -349,11 +349,11 @@ body {
   justify-content: space-between;
   padding: 14px 18px;
   min-height: 53px;
-  border: 1px solid #fff5d9;
+  border: 1px solid #e3f6ea;
   background: var(--site-surface);
-  color: #44362b;
+  color: #2b4435;
   font-size: 14px;
-  box-shadow: 0 6px 16px #241b1422;
+  box-shadow: 0 6px 16px #14241b22;
   border-radius: 11px;
 }
 .glass-site .community-callout-action > .button:hover {
@@ -365,13 +365,13 @@ body {
   justify-content: center;
   gap: 10px;
   font-size: 12px;
-  color: #e9e1d7;
+  color: #d7e9df;
   margin-top: 18px;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .glass-site .community-callout a:focus-visible {
-  outline: 3px solid #ad7849;
+  outline: 3px solid #49ad73;
   outline-offset: 4px;
 }
 @media (max-width: 1100px) {

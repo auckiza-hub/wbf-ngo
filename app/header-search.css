@@ -7,11 +7,11 @@
   min-width: 0;
   min-height: 48px;
   padding: 3px 6px 3px 18px;
-  border: 1px solid #e8e0d7;
+  border: 1px solid #d7e8de;
   border-radius: 999px;
   background: var(--site-surface);
-  box-shadow: 0 3px 14px #3e332a0c;
-  color: #816957;
+  box-shadow: 0 3px 14px #2a3e320c;
+  color: #578169;
   backdrop-filter: none;
 }
 .glass-site .wbf-masthead .masthead-search input[name="q"] {
@@ -25,10 +25,10 @@
   background: transparent;
   box-shadow: none;
   font-size: 13px;
-  color: #46392f;
+  color: #2f4639;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-search input::placeholder {
-  color: #958066;
+  color: #66957a;
   opacity: 1;
 }
 .glass-site .wbf-masthead .masthead-search .search-pill-divider {
@@ -49,19 +49,19 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: #8f7562;
+  color: #628f75;
   text-decoration: none;
 }
 .glass-site .wbf-masthead .masthead-search :is(a, button):hover {
-  color: #58412f;
+  color: #2f5840;
   background: var(--site-surface);
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search:focus-within {
-  border-color: #9f8b73;
-  box-shadow: 0 0 0 3px #9f8b7322;
+  border-color: #739f85;
+  box-shadow: 0 0 0 3px #739f8522;
 }
 .glass-site .wbf-masthead .masthead-search :is(a, button):focus-visible {
-  outline: 2px solid #705743;
+  outline: 2px solid #437056;
   outline-offset: -2px;
 }
 @container header-search (max-width: 280px) {

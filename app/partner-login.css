@@ -1,7 +1,7 @@
 .partner-portal {
   min-height: calc(100svh - var(--site-header-height, 220px));
   padding: 32px clamp(20px, 5vw, 80px) 0;
-  color: #3b3129;
+  color: #293b31;
   background:
     var(--site-surface);
 }
@@ -29,7 +29,7 @@
   background: #ddd1c2 url("/images/partner-botanical-background.png") center /
     cover;
   box-shadow:
-    0 25px 35px -10px #3b312955,
+    0 25px 35px -10px #293b3155,
     inset 0 1px 0 #ffffffd6;
   overflow: hidden;
 }
@@ -47,8 +47,8 @@
 }
 .glass-site #main-content .partner-portal-eyebrow {
   margin: 0 0 20px;
-  color: #f9f4ee;
-  text-shadow: 0 1px 5px #32251b;
+  color: #eef9f3;
+  text-shadow: 0 1px 5px #1b3225;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.24em;
@@ -60,8 +60,8 @@
   font-size: clamp(46px, 4.7vw, 70px);
   line-height: 1.03;
   letter-spacing: -0.055em;
-  color: #fcfaf7;
-  text-shadow: 0 2px 22px #43352a60;
+  color: #f7fcf9;
+  text-shadow: 0 2px 22px #2a433460;
 }
 .partner-portal-story h1 span {
   display: block;
@@ -72,8 +72,8 @@
 }
 .glass-site #main-content .partner-portal-intro {
   margin: 24px 0 0;
-  color: #f9f4ee;
-  text-shadow: 0 1px 5px #32251b;
+  color: #eef9f3;
+  text-shadow: 0 1px 5px #1b3225;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -90,7 +90,7 @@
   border-radius: 34px;
   background: var(--site-surface);
   box-shadow:
-    9px 16px 26px #3b302836,
+    9px 16px 26px #283b3036,
     inset 1px 1px 1px #ffffffbf;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -111,13 +111,13 @@
   line-height: 1.2;
   font-weight: 650;
   text-align: center;
-  color: #382e26;
+  color: #26382e;
   letter-spacing: -0.04em;
 }
 .glass-site #main-content .partner-portal .emerald-auth-subtitle {
   margin: 0 auto 28px;
   max-width: 310px;
-  color: #5f4e41;
+  color: #415f4e;
   font-size: 13px;
   text-align: center;
   line-height: 1.6;
@@ -134,7 +134,7 @@
   clip-path: none;
   white-space: normal;
   margin: 0 0 7px 15px;
-  color: #4f4035;
+  color: #354f40;
   font-size: 11px;
   font-weight: 600;
 }
@@ -143,18 +143,18 @@
   height: 52px;
   padding-left: 44px;
   border: 1px solid #ffffffdb;
-  border-bottom-color: #dccfc0;
+  border-bottom-color: #c0dccc;
   border-radius: 40px;
   background: var(--site-surface);
-  color: #3b3028;
+  color: #283b30;
   color-scheme: light;
   font-size: 13px;
   box-shadow:
-    0 3px 3px #3c312929,
+    0 3px 3px #293c3129,
     inset 0 1px 1px #fff;
 }
 .partner-portal .emerald-auth-field input::placeholder {
-  color: #917763;
+  color: #639176;
 }
 .partner-portal .emerald-auth-field > svg {
   left: 17px;
@@ -162,7 +162,7 @@
   bottom: 17px;
   width: 18px;
   height: 18px;
-  color: #998369;
+  color: #69997d;
 }
 .partner-portal .emerald-password-toggle {
   top: auto;
@@ -170,14 +170,14 @@
   height: 44px;
   right: 6px;
   border-radius: 50%;
-  color: #917662;
+  color: #629176;
 }
 .partner-portal .emerald-password-toggle:hover {
-  color: #42362d;
+  color: #2d4236;
   background: var(--site-surface);
 }
 .partner-portal .emerald-auth-panel a {
-  color: #4c3e34;
+  color: #344c3e;
 }
 .partner-portal .emerald-auth-forgot {
   font-size: 11px;
@@ -187,14 +187,14 @@
   min-height: 50px;
   margin-top: 3px;
   padding: 12px 38px;
-  border: 1px solid #4f4035;
+  border: 1px solid #354f40;
   border-radius: 40px;
   background: var(--site-surface);
   color: #fff;
   font-size: 15px;
   font-weight: 600;
   box-shadow:
-    0 4px 5px #3a2f2733,
+    0 4px 5px #273a2f33,
     inset 0 1px 1px #ffffff24;
 }
 .partner-portal .emerald-auth-submit:hover {
@@ -205,13 +205,13 @@
   opacity: 0.65;
 }
 .glass-site #main-content .partner-portal .emerald-auth-security {
-  color: #685546;
+  color: #466854;
   font-size: 10px;
   margin-top: 19px;
 }
 .glass-site #main-content .partner-portal .partner-join {
   margin: 22px 0 0;
-  color: #524338;
+  color: #385243;
   font-size: 12px;
   text-align: center;
   line-height: 1.7;
@@ -232,7 +232,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  color: #6b5849;
+  color: #496b57;
   font-size: 10px;
 }
 .partner-regular-login > span::before,
@@ -246,14 +246,14 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #493c32;
+  color: #32493c;
   font-size: 12px;
   font-weight: 600;
   margin-top: 14px;
 }
 .partner-portal-footer {
   padding: 28px 4px;
-  color: #695648;
+  color: #486956;
   font-size: 10px;
 }
 .partner-portal-footer nav {
@@ -261,7 +261,7 @@
   gap: 24px;
 }
 .partner-portal :is(a, button, input):focus-visible {
-  outline: 2px solid #5f4d40;
+  outline: 2px solid #405f4d;
   outline-offset: 4px;
 }
 .partner-portal .emerald-auth-panel .notice.error {
@@ -270,12 +270,12 @@
   border-color: #d6a299;
 }
 .partner-portal .emerald-auth-panel .notice:not(.error) {
-  color: #45372c;
+  color: #2c4536;
   background: var(--site-surface);
-  border-color: #b2a28e;
+  border-color: #8eb29d;
 }
 .glass-site #main-content .partner-portal .emerald-auth-switch {
-  color: #59493d;
+  color: #3d5949;
   font-size: 12px;
 }
 .partner-skip {
@@ -330,12 +330,12 @@
   .glass-site #main-content .partner-portal-eyebrow {
     font-size: 9px;
     margin-bottom: 12px;
-    color: #4d3f35;
+    color: #354d3f;
     text-shadow: none;
   }
   .glass-site #main-content .partner-portal-story h1 {
     font-size: 42px;
-    color: #46392f;
+    color: #2f4639;
     text-shadow: none;
   }
   .partner-portal-story h1 span {
@@ -346,7 +346,7 @@
   .glass-site #main-content .partner-portal-intro {
     font-size: 12px;
     margin-top: 12px;
-    color: #4d3f35;
+    color: #354d3f;
     text-shadow: none;
   }
   .partner-form-shell {

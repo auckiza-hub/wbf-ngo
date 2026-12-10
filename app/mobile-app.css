@@ -5,16 +5,16 @@
   html { scroll-padding-bottom: 84px; }
   .glass-site {
     background: var(--site-surface);
-    color: #563c28;
-    --ink: #563c28;
-    --muted: #6c5849;
+    color: #28563b;
+    --ink: #28563b;
+    --muted: #496c58;
     padding-bottom: calc(84px + env(safe-area-inset-bottom));
-    --mobile-accent: #e0c29e;
+    --mobile-accent: #9fdfba;
   }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] {
     background: var(--site-surface);
-    border-bottom: 1px solid #eee8e0;
-    box-shadow: 0 4px 18px #35291f05;
+    border-bottom: 1px solid #e0eee6;
+    box-shadow: 0 4px 18px #1f352805;
   }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .navigation-backdrop {
     background: var(--site-surface);
@@ -22,15 +22,15 @@
   .glass-site .wbf-masthead .masthead-topline {
     background: var(--site-surface);
     border: 0;
-    color: #574232;
+    color: #325741;
   }
-  .glass-site .wbf-masthead .masthead-topline > span { color: #574232; font-weight: 500; }
+  .glass-site .wbf-masthead .masthead-topline > span { color: #325741; font-weight: 500; }
   .glass-site .wbf-masthead .masthead-topline .masthead-location {
-    color: #44382f;
+    color: #2f4438;
     background: transparent;
     box-shadow: none;
   }
-  .glass-site .masthead-topline .masthead-location :is(strong, small) { color: #44382f; }
+  .glass-site .masthead-topline .masthead-location :is(strong, small) { color: #2f4438; }
   .glass-site .wbf-masthead .masthead-bar {
     grid-template-columns: 44px minmax(0, 1fr) 44px;
     padding: 4px 18px 14px;
@@ -39,7 +39,7 @@
   }
   .glass-site .wbf-masthead .brand-full { grid-column: 2; justify-self: center; gap: 8px; }
   .glass-site .wbf-masthead .brand-full > img { width: 36px; height: 36px; filter: none; }
-  .glass-site .wbf-masthead .brand-full :is(strong, small) { color: #37291f; }
+  .glass-site .wbf-masthead .brand-full :is(strong, small) { color: #1f3729; }
   .glass-site .wbf-masthead .brand-full strong { font-size: 23px; }
   .glass-site .wbf-masthead .brand-full small { font-size: 8px; }
   .glass-site .wbf-masthead .brand-wordmark { padding-left: 0; border: 0; }
@@ -47,63 +47,63 @@
   .glass-site .wbf-masthead .mobile-contribute { grid-column: 3; }
   .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle) {
     border-radius: 50%;
-    border: 1px solid #ede7e0;
+    border: 1px solid #e0ede5;
     background: var(--site-surface);
-    color: #714b33;
+    color: #33714d;
     box-shadow: none;
     backdrop-filter: none;
   }
   .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle):focus-visible {
-    outline-color: #574232;
+    outline-color: #325741;
   }
   .glass-site .masthead-panel { border-radius: 26px 26px 0 0; }
   .glass-site .masthead-panel :is(.header-action, .masthead-search, .masthead-nav-label, .masthead-mega) { border-radius: 18px; }
   .glass-site .wbf-masthead .masthead-panel {
-    --nav-ink: #714b33;
+    --nav-ink: #33714d;
     background: var(--site-surface);
-    border-color: #eae3db;
-    color: #714b33;
+    border-color: #dbeae1;
+    color: #33714d;
   }
   .glass-site .wbf-masthead .masthead-panel :is(.masthead-search, .header-action, .header-account-menu, .masthead-mega) {
     background: var(--site-surface);
-    color: #714b33;
-    border-color: #eae3db;
+    color: #33714d;
+    border-color: #dbeae1;
     box-shadow: none;
   }
-  .glass-site .wbf-masthead .masthead-panel :is(.masthead-search input, .masthead-search button, .masthead-nav-label, .masthead-mega-heading > span, .header-account-summary strong) { color: #714b33; }
+  .glass-site .wbf-masthead .masthead-panel :is(.masthead-search input, .masthead-search button, .masthead-nav-label, .masthead-mega-heading > span, .header-account-summary strong) { color: #33714d; }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-panel .masthead-nav {
     background: var(--site-surface);
-    border-color: #eae3db;
+    border-color: #dbeae1;
     box-shadow: none;
   }
   .glass-site .wbf-masthead .masthead-panel .masthead-nav-label {
     background: var(--site-surface);
-    border-color: #eae3db;
+    border-color: #dbeae1;
     box-shadow: none;
   }
   .glass-site .wbf-masthead .masthead-panel .masthead-nav-item.is-active > .masthead-nav-label,
   .glass-site .wbf-masthead .masthead-panel .masthead-nav-label:has(button[aria-expanded="true"]) {
     background: var(--site-surface);
-    border-color: #ded3c5;
+    border-color: #c5decf;
   }
   .glass-site .wbf-masthead .masthead-panel .masthead-search input::placeholder,
-  .glass-site .wbf-masthead .masthead-panel .header-account-summary small { color: #6c5849; }
+  .glass-site .wbf-masthead .masthead-panel .header-account-summary small { color: #496c58; }
   .glass-site .wbf-masthead .masthead-panel :is(.masthead-mega-links > a, .header-account-menu > a, .header-account-menu > button, .masthead-mega-heading > button) {
     background: var(--site-surface);
-    border-color: #eae3db;
-    color: #714b33;
+    border-color: #dbeae1;
+    color: #33714d;
   }
-  .glass-site .wbf-masthead .masthead-panel .masthead-mega-links > a > svg { color: #714b33; }
-  .glass-site .wbf-masthead .masthead-panel :is(a, button):focus-visible { outline-color: #714b33; }
+  .glass-site .wbf-masthead .masthead-panel .masthead-mega-links > a > svg { color: #33714d; }
+  .glass-site .wbf-masthead .masthead-panel :is(a, button):focus-visible { outline-color: #33714d; }
   .glass-site .wbf-masthead .masthead-panel :is(.header-action:hover, .masthead-nav-label:hover, .masthead-mega-links > a:hover, .masthead-mega-links > a[aria-current="page"], .header-account-menu > a:hover) {
     background: var(--site-surface);
-    color: #503520;
+    color: #205034;
   }
   .glass-site #main-content :is(.foundation-band, .portal-principles, .partner-application-page, .contribute-page, .foundation-purpose-grid > article, .form-card, .pa-form-card, .profile-story) {
     background: var(--site-surface);
   }
   .glass-site .core-team-directory::before { background: var(--site-surface); }
-  .glass-site #main-content :is(.section-title, .section-heading, .portal-section-heading, .focus-card-copy, .work-focus-copy, .news-card-copy, .foundation-content-grid, .foundation-purpose-grid, .partner-directory-heading, .form-card) :is(h2, h3, p, label) { color: #563c28; }
+  .glass-site #main-content :is(.section-title, .section-heading, .portal-section-heading, .focus-card-copy, .work-focus-copy, .news-card-copy, .foundation-content-grid, .foundation-purpose-grid, .partner-directory-heading, .form-card) :is(h2, h3, p, label) { color: #28563b; }
 
   .glass-site.is-home .portal-hero-stage,
   .glass-site.is-interior .page-hero,
@@ -137,13 +137,13 @@
     padding-block: 14px;
   }
   .glass-site .foundation-topic-nav a { border-radius: 999px; background: var(--site-surface); min-height: 44px; }
-  .glass-site .foundation-topic-nav a[aria-current="page"] { background: var(--site-surface); color: #392e25; }
+  .glass-site .foundation-topic-nav a[aria-current="page"] { background: var(--site-surface); color: #25392d; }
 
   .glass-site #main-content :is(.program-card, .story-card, .event-card, .portal-event-card, .portal-discovery-card, .portal-feature-card, .work-focus-card, .resource-card, .document-card) {
-    border: 1px solid #eee8e0;
+    border: 1px solid #e0eee6;
     border-radius: 28px;
     background: var(--site-surface);
-    box-shadow: 0 8px 28px #33282005;
+    box-shadow: 0 8px 28px #20332805;
     overflow: hidden;
   }
   .glass-site #main-content :is(.focus-card-photo, .work-focus-photo, .news-photo) {
@@ -181,10 +181,10 @@
     height: 60px;
     margin-inline: auto;
     padding: 6px;
-    border: 1px solid #e8e0d6;
+    border: 1px solid #d6e8de;
     border-radius: 999px;
     background: var(--site-surface);
-    box-shadow: 0 12px 36px #1e181330;
+    box-shadow: 0 12px 36px #131e1830;
   }
   .mobile-dock a {
     display: flex;
@@ -195,24 +195,24 @@
     min-width: 0;
     min-height: 44px;
     border-radius: 20px;
-    color: #574232;
+    color: #325741;
     text-decoration: none;
     -webkit-tap-highlight-color: transparent;
   }
   .mobile-dock-icon { display: grid; place-items: center; height: 20px; }
   .mobile-dock-icon > svg { width: 18px; height: 18px; }
   .mobile-dock-label { font-size: 10px; font-weight: 600; line-height: 1.1; }
-  .mobile-dock a[aria-current="page"] { color: #503520; background: var(--site-surface); }
+  .mobile-dock a[aria-current="page"] { color: #205034; background: var(--site-surface); }
   .mobile-dock a[aria-current="page"] .mobile-dock-label { text-decoration: underline; text-underline-offset: 4px; }
-  .mobile-dock a.mobile-dock-primary { gap: 3px; color: #714b33; }
+  .mobile-dock a.mobile-dock-primary { gap: 3px; color: #33714d; }
   .mobile-dock-primary .mobile-dock-icon {
     width: 26px;
     height: 26px;
     border-radius: 50%;
     background: var(--site-surface);
-    color: #312821;
+    color: #213128;
   }
-  .mobile-dock a:focus-visible { outline: 2px solid #714b33; outline-offset: 2px; }
+  .mobile-dock a:focus-visible { outline: 2px solid #33714d; outline-offset: 2px; }
   .glass-site:has(.wbf-masthead[data-menu-open="true"], dialog[open], .modal-backdrop, .member-sidebar.is-open) .mobile-dock,
   .glass-site:has(input:focus, textarea:focus, select:focus) .mobile-dock {
     visibility: hidden;

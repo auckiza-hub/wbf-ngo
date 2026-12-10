@@ -1,5 +1,5 @@
 .core-team-page {
-  color: #35271c;
+  color: #1c3526;
   background: var(--site-surface);
 }
 .core-team-width {
@@ -28,11 +28,11 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    #ecddcae8 0%,
-    #ecddcab0 28%,
-    #ecddca32 55%,
-    #ecddca45 70%,
-    #ecddcaed 100%
+    #ffffffe8 0%,
+    #ffffffb0 28%,
+    #ffffff32 55%,
+    #ffffff45 70%,
+    #ffffffed 100%
   );
 }
 .core-team-hero::before {
@@ -41,7 +41,7 @@
   z-index: 1;
   width: 380px;
   height: 380px;
-  border: 55px solid #ece4db10;
+  border: 55px solid #dbece210;
   border-radius: 50%;
   left: -170px;
   top: -190px;
@@ -57,7 +57,7 @@
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.3em;
-  color: #e7ded4;
+  color: #d4e7dc;
   margin: 0 0 16px;
 }
 .glass-site #main-content .core-team-hero h1 {
@@ -65,7 +65,7 @@
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.065em;
-  color: #c49e70;
+  color: #70c493;
 }
 .core-team-built {
   display: block;
@@ -73,7 +73,7 @@
     400 clamp(25px, 3vw, 48px)/1.2 var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.3em;
-  color: #f4f0ec;
+  color: #ecf4ef;
   margin: 0 0 12px;
   padding-left: 0.3em;
 }
@@ -84,8 +84,8 @@
   line-height: 0.9;
   letter-spacing: -0.055em;
   text-transform: uppercase;
-  color: #c49e70;
-  text-shadow: 0 4px 30px #19120c30;
+  color: #70c493;
+  text-shadow: 0 4px 30px #0c191130;
 }
 .core-team-poster-footer {
   position: absolute;
@@ -99,13 +99,13 @@
   gap: 24px;
 }
 .glass-site #main-content .core-team-poster-footer p {
-  color: #eee8e1;
+  color: #e1eee6;
   font-size: 13px;
   line-height: 1.7;
   margin: 0;
 }
 .glass-site #main-content .core-team-poster-footer .core-team-poster-kicker {
-  color: #dcb98f;
+  color: #91daaf;
   font-size: 10px;
   letter-spacing: 0.22em;
   margin-bottom: 10px;
@@ -116,9 +116,9 @@
   align-items: center;
   flex-shrink: 0;
   padding: 13px 22px;
-  border: 1px solid #d6bc9c66;
+  border: 1px solid #9cd6b466;
   border-radius: 30px;
-  color: #fbf8f4;
+  color: #f4fbf7;
   background: var(--site-surface);
   font-size: 13px;
 }
@@ -127,7 +127,7 @@
 }
 .core-team-navigation {
   background: transparent;
-  border-bottom: 1px solid #eee8e0;
+  border-bottom: 1px solid #e0eee6;
 }
 .core-team-navigation > div {
   justify-content: flex-start;
@@ -153,19 +153,19 @@
   gap: 9px;
   padding: 12px 19px;
   background: var(--site-surface);
-  border: 1px solid #efe9e2;
+  border: 1px solid #e2efe7;
   border-radius: 30px;
-  color: #4a3c32;
+  color: #324a3c;
   font-size: 12px;
   font-weight: 600;
-  box-shadow: 0 5px 16px #3d302608;
+  box-shadow: 0 5px 16px #263d3008;
   cursor: pointer;
 }
 .core-team-filters button[aria-pressed="true"] {
   background: var(--site-surface);
   color: #fff;
-  border-color: #5b3f29;
-  box-shadow: 0 6px 17px #4c352320;
+  border-color: #295b3e;
+  box-shadow: 0 6px 17px #234c3420;
 }
 .core-team-search {
   display: flex;
@@ -174,13 +174,13 @@
   width: 290px;
   max-width: 100%;
   padding: 11px 17px;
-  border: 1px solid #ebe4dc;
+  border: 1px solid #dcebe2;
   border-radius: 28px;
   background: var(--site-surface);
 }
 .core-team-search svg {
   flex-shrink: 0;
-  color: #4c3a2d;
+  color: #2d4c3a;
 }
 .glass-site #main-content .core-team-search input {
   min-width: 0;
@@ -191,10 +191,10 @@
   border-radius: 0;
   box-shadow: none;
   font-size: 12px;
-  color: #3d2f25;
+  color: #253d2f;
 }
 .core-team-search:focus-within {
-  outline: 2px solid #7b614d;
+  outline: 2px solid #4d7b60;
   outline-offset: 2px;
 }
 .core-team-search input:focus-visible {
@@ -206,11 +206,11 @@
   justify-content: space-between;
   align-items: baseline;
   margin: 18px 0 25px;
-  color: #7f6857;
+  color: #577f68;
 }
 .glass-site #main-content .core-team-directory-meta p {
   font-size: 12px;
-  color: #7f6857;
+  color: #577f68;
   margin: 0;
   line-height: 1.6;
 }
@@ -221,7 +221,7 @@
 .core-team-empty {
   padding: 60px 24px;
   text-align: center;
-  border: 1px solid #e8e0d7;
+  border: 1px solid #d7e8de;
   background: var(--site-surface);
   border-radius: 20px;
 }
@@ -240,7 +240,7 @@
 .core-team-page a:focus-visible,
 .core-team-filters button:focus-visible,
 .core-team-empty button:focus-visible {
-  outline: 3px solid #7b614d;
+  outline: 3px solid #4d7b60;
   outline-offset: 4px;
 }
 @media (max-width: 1350px) {
@@ -326,7 +326,7 @@
   font:
     700 clamp(44px, 5vw, 74px)/1.05 var(--sans);
   letter-spacing: -0.055em;
-  color: #27201a;
+  color: #1a271f;
 }
 .core-team-showcase-heading h2::after {
   content: "";
@@ -339,10 +339,10 @@
   left: 52%;
 }
 .core-team-showcase-heading h2 > span {
-  color: #896950;
+  color: #508968;
 }
 .glass-site #main-content .core-team-showcase-heading p {
-  color: #7e6756;
+  color: #567e67;
   font-size: 15px;
   margin: 28px 0 0;
 }
@@ -379,7 +379,7 @@
   border-radius: 62px;
   overflow: hidden;
   background: var(--site-surface);
-  box-shadow: 0 22px 45px -35px #2f241c45;
+  box-shadow: 0 22px 45px -35px #1c2f2445;
   transform: scale(0.82);
   opacity: 0.65;
   transition:
@@ -416,7 +416,7 @@
 .core-team-avatar > span {
   font:
     700 90px var(--sans);
-  color: #7f6857;
+  color: #577f68;
 }
 .core-team-person {
   position: relative;
@@ -426,7 +426,7 @@
 }
 .glass-site #main-content .core-team-person h3 {
   margin: 0 0 8px;
-  color: #332a23;
+  color: #23332a;
   font:
     700 clamp(26px, 2.8vw, 39px)/1.08 var(--sans);
   letter-spacing: -0.045em;
@@ -436,7 +436,7 @@
   margin: 0;
   font-size: clamp(14px, 1.3vw, 18px);
   line-height: 1.4;
-  color: #695648;
+  color: #486956;
 }
 .core-team-carousel-controls {
   display: flex;
@@ -450,10 +450,10 @@
   height: 44px;
   display: grid;
   place-items: center;
-  border: 1px solid #d1c1ae;
+  border: 1px solid #aed1bd;
   border-radius: 50%;
   background: var(--site-surface);
-  color: #44362c;
+  color: #2c4436;
   cursor: pointer;
 }
 .core-team-arrow:hover:not(:disabled) {
@@ -499,10 +499,10 @@
   text-align: center;
   margin: 15px 0 0;
   font-size: 12px;
-  color: #7b6453;
+  color: #537b64;
 }
 .core-team-carousel :is(button, .core-team-cards):focus-visible {
-  outline: 3px solid #6e5746;
+  outline: 3px solid #466e57;
   outline-offset: -3px;
 }
 @media (min-width: 701px) and (max-width: 1350px) {
