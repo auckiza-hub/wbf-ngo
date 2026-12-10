@@ -88,7 +88,7 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 }
 
 .glass-site.is-home .portal-hero-copy {
-  background: transparent;
+  background: var(--site-surface);
   border: 0;
   border-radius: 0;
   box-shadow: none;
@@ -117,12 +117,9 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 .official-brand > img,
 .shop-brand > img { filter: none; }
 
-/* White header surfaces on every page, including navigation and mobile menus. */
+/* Header, navigation and mobile menus share the same light-brown surface. */
 .glass-site .wbf-masthead.emerald-glass-header {
-  --site-surface: #fff;
-  --site-surface-base: #fff;
-  --site-surface-end: #fff;
-  --nav-glass: #fff;
-  --glass-surface: #fff;
-  background: #fff;
+  --nav-glass: var(--site-surface-base);
+  --glass-surface: var(--site-surface-base);
+  background: var(--site-surface);
 }
