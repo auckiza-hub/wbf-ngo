@@ -1,4 +1,5 @@
 "use client";
+import { editorialImages, editorialImageProps, editorialAlt } from "@/lib/editorial-images";
 import { useEffect, useState } from "react";
 import {
   User,
@@ -593,8 +594,9 @@ export function Account() {
                   </div>
                   <div className="member-event">
                     <img
-                      src={nextEvent?.image || "/images/volunteering.jpg"}
-                      alt="Community participation — illustrative photograph"
+                      src={nextEvent?.image || editorialImages["cookies-planner"].src}
+                      {...editorialImageProps(nextEvent?.image || editorialImages["cookies-planner"].src)}
+                      alt={nextEvent ? editorialAlt(nextEvent.image) || nextEvent.title : editorialImages["cookies-planner"].alt}
                     />
                     <div>
                       <p className="member-event-kicker">

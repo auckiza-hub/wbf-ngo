@@ -1,4 +1,5 @@
 "use client";
+import { contentPhoto } from "@/lib/editorial-images";
 import { authenticPhoto } from "@/lib/photography";
 import { useEffect } from "react";
 import { SiteProvider, type SiteData } from "./context";
@@ -98,7 +99,7 @@ export function Site({
     ...data,
     content: data.content.map((entry) => ({
       ...entry,
-      image: entry.image ? authenticPhoto(entry.image) : entry.image,
+      image: entry.image ? authenticPhoto(contentPhoto(entry)) : entry.image,
       data: {
         ...entry.data,
         ...(Array.isArray(entry.data.sections)

@@ -1,4 +1,5 @@
 "use client";
+import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 
 import { useRef, useState, type ReactNode } from "react";
 import { RealisticIcon, type RealisticIconName } from "../site/realistic-icons";
@@ -198,13 +199,15 @@ export function PartnerApplication({ embedded = false }: { embedded?: boolean })
             <Globe className="pa-globe" aria-hidden="true" />
             <img
               className="pa-hands"
-              src="/images/volunteering.jpg"
-              alt="Hands joined together in collaboration, illustrative photograph"
+              src={editorialImages["partner-teamwork"].src}
+              {...editorialImageProps(editorialImages["partner-teamwork"].src)}
+              alt={editorialImages["partner-teamwork"].alt}
             />
             <img
               className="pa-children"
-              src="/images/hero.jpg"
-              alt="Children together outdoors, illustrative photograph"
+              src={editorialImages["partner-support"].src}
+              {...editorialImageProps(editorialImages["partner-support"].src)}
+              alt={editorialImages["partner-support"].alt}
             />
             <blockquote>
               <span aria-hidden="true">“</span>Real change happens

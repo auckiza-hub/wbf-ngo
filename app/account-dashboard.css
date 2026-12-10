@@ -264,7 +264,7 @@
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url("/images/community.jpg") 65% 55% / cover;
+  background: url("/images/editorial/privacy-notebooks.webp") 65% 55% / cover;
 }
 .member-welcome::after {
   content: "";

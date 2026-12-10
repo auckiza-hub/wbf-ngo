@@ -5197,7 +5197,7 @@ td .inline-button {
   z-index: -2;
   background:
     linear-gradient(90deg, #2a1c11f5 12%, #2a1c11c9 65%, #453121a3),
-    url("/images/community.jpg") center 45% / cover;
+    var(--site-surface);
   opacity: 0.95;
 }
 .wbf-masthead::after {

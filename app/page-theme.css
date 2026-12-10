@@ -209,7 +209,7 @@
   padding: clamp(24px, 7vw, 100px);
   background:
     linear-gradient(90deg, #31231822, #31231866),
-    url("/images/community.jpg") center / cover;
+    url("/images/editorial/recovery-path.webp") center / cover;
   text-align: left;
 }
 .error-panel {

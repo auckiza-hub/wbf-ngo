@@ -85,7 +85,7 @@ export function ThematicDetail({ topic }: { topic: string }) {
           <p className="muted">
             Choose an area to read its objectives and activities.
           </p>
-          <ProgramGrid items={programmes} split />
+          <ProgramGrid items={programmes} split useEntryImages />
         </section>
       )}
       <ProfileContent page={topic} />

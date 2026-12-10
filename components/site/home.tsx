@@ -1,4 +1,5 @@
 "use client";
+import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
 import { niceDate } from "@/lib/content";
@@ -116,8 +117,9 @@ export function Home() {
         <div className="container">
           <article className="portal-intro-card">
             <img
-              src="/images/focus/youth-education.jpeg"
-              alt="Participants learning practical skills at a WBF training centre"
+              src={editorialImages["community-support"].src}
+              {...editorialImageProps(editorialImages["community-support"].src)}
+              alt={editorialImages["community-support"].alt}
               loading="lazy"
             />
             <div>
@@ -131,8 +133,9 @@ export function Home() {
           </article>
           <article className="portal-intro-card portal-intro-reverse">
             <img
-              src="/images/focus/from-local-to.jpeg"
-              alt="Community outreach with women and families"
+              src={editorialImages["shared-purpose"].src}
+              {...editorialImageProps(editorialImages["shared-purpose"].src)}
+              alt={editorialImages["shared-purpose"].alt}
               loading="lazy"
             />
             <div>
@@ -267,8 +270,9 @@ export function Home() {
               <p className="eyebrow">I WANT TO EXPLORE</p>
               <h3>Our work</h3>
               <img
-                src="/images/focus/youth-education.jpeg"
-                alt="A WBF learning session"
+                src={editorialImages["discover-learning"].src}
+                {...editorialImageProps(editorialImages["discover-learning"].src)}
+                alt={editorialImages["discover-learning"].alt}
                 loading="lazy"
               />
               <p>
@@ -281,8 +285,9 @@ export function Home() {
               <p className="eyebrow">I WANT TO CONTRIBUTE</p>
               <h3>My time &amp; skills</h3>
               <img
-                src="/images/women-skill-training.jpeg"
-                alt="Women learning sewing skills together"
+                src={editorialImages["share-skills"].src}
+                {...editorialImageProps(editorialImages["share-skills"].src)}
+                alt={editorialImages["share-skills"].alt}
                 loading="lazy"
               />
               <p>

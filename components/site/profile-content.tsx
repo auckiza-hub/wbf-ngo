@@ -51,6 +51,17 @@ export function ProfileContent({
   const sections = profileSections.filter((section) =>
     section.routes.includes(page),
   );
+  const seenPages = new Set<number>();
+  const sourcePagesBySection = new Map(
+    sections.map((section) => [
+      section.id,
+      section.pages.filter((number) => {
+        if (seenPages.has(number)) return false;
+        seenPages.add(number);
+        return true;
+      }),
+    ]),
+  );
   if (!sections.length) return null;
   return (
     <section
@@ -114,7 +125,9 @@ export function ProfileContent({
             {section.note && (
               <p className="profile-context-note">{section.note}</p>
             )}
-            {showSourcePages && <ProfileSourcePages pages={section.pages} />}
+            {showSourcePages && (
+              <ProfileSourcePages pages={sourcePagesBySection.get(section.id) || []} />
+            )}
           </article>
         ))}
       </div>

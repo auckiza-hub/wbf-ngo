@@ -5,8 +5,8 @@ export const programPhotos: Record<
   { src: string; alt: string; crop?: string; width?: number; height?: number }
 > = {
   "education-skill": {
-    src: "/images/focus/youth-education.jpeg",
-    alt: "Participants learning practical skills at a WBF training centre",
+    src: "/images/profile-2025/school-programme.webp",
+    alt: "Participants at a WBF school programme",
   },
   "skills-upskilling": {
     src: "/images/focus/youth-education.jpeg",
@@ -17,30 +17,24 @@ export const programPhotos: Record<
     alt: "Women practising sewing during a WBF skills session",
   },
   "disaster-response-humanitarian-relief": {
-    src: "/images/focus/from-local-to.jpeg",
-    alt: "Community outreach with women and families",
+    src: "/images/profile-2025/covid-response.webp",
+    alt: "Documentary photographs of WBF humanitarian support during COVID-19",
   },
   entrepreneurship: {
-    src: "/images/women-skill-training.jpeg",
-    alt: "Women developing practical skills during a WBF training session",
+    src: "/images/profile-2025/women-enterprise.webp",
+    alt: "Women taking part in a WBF enterprise activity",
   },
   "health-hygiene": {
     src: "/images/focus/community-healthcare.jpeg",
     alt: "Healthcare professionals assisting a visitor at a community health camp",
   },
   "legal-aid-human-rights": {
-    src: "/images/focus/Screenshot-2026-04-27-at-3.08.50-PM.png",
+    src: "/images/profile-2025/legal-awareness.webp",
     alt: "Participants at a community legal-awareness meeting",
-    crop: "80 197 640 470",
-    width: 796,
-    height: 1058,
   },
   environment: {
-    src: "/images/focus/Screenshot-2026-04-27-at-3.16.07-PM.png",
+    src: "/images/profile-2025/tree-plantation.webp",
     alt: "Community members planting a sapling",
-    crop: "48 146 635 313",
-    width: 812,
-    height: 1048,
   },
   sports: {
     src: "/images/focus/IMG_5870-3-1024x768.jpeg",

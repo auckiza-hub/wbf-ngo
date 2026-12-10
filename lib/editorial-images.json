@@ -1,0 +1,450 @@
+{
+  "volunteer-orientation": {
+    "src": "/images/editorial/volunteer-orientation.webp",
+    "alt": "A team stacking hands over a work table — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8553866/",
+    "photographer": "Edmond Dantès",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8553866
+  },
+  "menstrual-care": {
+    "src": "/images/editorial/menstrual-care.webp",
+    "alt": "A sanitary pad and small white flowers — illustrative photograph",
+    "source": "https://www.pexels.com/photo/3958548/",
+    "photographer": "Polina Zimmerman",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 3958548
+  },
+  "livelihood-workshop": {
+    "src": "/images/editorial/livelihood-workshop.webp",
+    "alt": "Hands sewing fabric with a needle — illustrative photograph",
+    "source": "https://www.pexels.com/photo/6876052/",
+    "photographer": "Sara Puig Sanz",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 6876052
+  },
+  "hand-hygiene": {
+    "src": "/images/editorial/hand-hygiene.webp",
+    "alt": "Hands being washed with soap — illustrative photograph",
+    "source": "https://www.pexels.com/photo/4308196/",
+    "photographer": "Ketut Subiyanto",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 4308196
+  },
+  "enterprise-session": {
+    "src": "/images/editorial/enterprise-session.webp",
+    "alt": "Hands taking notes alongside planning documents — illustrative photograph",
+    "source": "https://www.pexels.com/photo/6829535/",
+    "photographer": "Kampus Production",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 6829535
+  },
+  "intern-orientation": {
+    "src": "/images/editorial/intern-orientation.webp",
+    "alt": "A notebook, planner and tablet on a work desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5668487/",
+    "photographer": "Sora Shimazaki",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5668487
+  },
+  "orientation-meeting": {
+    "src": "/images/editorial/orientation-meeting.webp",
+    "alt": "Colleagues collaborating around a table — illustrative photograph",
+    "source": "https://www.pexels.com/photo/3184291/",
+    "photographer": "fauxels",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 3184291
+  },
+  "crochet-colours": {
+    "src": "/images/editorial/crochet-colours.webp",
+    "alt": "Red yarn and crochet hooks on a wooden table — illustrative photograph",
+    "source": "https://www.pexels.com/photo/39706744/",
+    "photographer": "Jahra Tasfia Reza",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 39706744
+  },
+  "crochet-circle": {
+    "src": "/images/editorial/crochet-circle.webp",
+    "alt": "A crochet circle beside a ball of yarn — illustrative photograph",
+    "source": "https://www.pexels.com/photo/7297165/",
+    "photographer": "Mary Michaelyne",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7297165
+  },
+  "health-awareness": {
+    "src": "/images/editorial/health-awareness.webp",
+    "alt": "A stethoscope on a wooden table — illustrative photograph",
+    "source": "https://www.pexels.com/photo/12344248/",
+    "photographer": "Fernando Lacerda Branco",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 12344248
+  },
+  "tree-planting": {
+    "src": "/images/editorial/tree-planting.webp",
+    "alt": "A hand planting a sapling in soil — illustrative photograph",
+    "source": "https://www.pexels.com/photo/35744764/",
+    "photographer": "Frostee Lens Ug",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 35744764
+  },
+  "foundation-day": {
+    "src": "/images/editorial/foundation-day.webp",
+    "alt": "Colleagues joining hands during a group activity — illustrative photograph",
+    "source": "https://www.pexels.com/photo/7213612/",
+    "photographer": "Ivan S",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7213612
+  },
+  "school-materials": {
+    "src": "/images/editorial/school-materials.webp",
+    "alt": "School supplies arranged on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/7718789/",
+    "photographer": "MART PRODUCTION",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7718789
+  },
+  "fellowship-learning": {
+    "src": "/images/editorial/fellowship-learning.webp",
+    "alt": "A notepad and pen resting on books — illustrative photograph",
+    "source": "https://www.pexels.com/photo/17556501/",
+    "photographer": "Fiona Murray",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 17556501
+  },
+  "sustainability-forum": {
+    "src": "/images/editorial/sustainability-forum.webp",
+    "alt": "Hands holding a seedling in a biodegradable pot — illustrative photograph",
+    "source": "https://www.pexels.com/photo/36040363/",
+    "photographer": "Irvin David",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 36040363
+  },
+  "menstrual-awareness": {
+    "src": "/images/editorial/menstrual-awareness.webp",
+    "alt": "Hands holding a clean sanitary pad — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5938427/",
+    "photographer": "Sora Shimazaki",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5938427
+  },
+  "well-being": {
+    "src": "/images/editorial/well-being.webp",
+    "alt": "A sunlit path through a green forest — illustrative photograph",
+    "source": "https://www.pexels.com/photo/37554193/",
+    "photographer": "Mikhail Peace",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 37554193
+  },
+  "literacy-story": {
+    "src": "/images/editorial/literacy-story.webp",
+    "alt": "Books stacked in a library — illustrative photograph",
+    "source": "https://www.pexels.com/photo/3747513/",
+    "photographer": "Polina Zimmerman",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 3747513
+  },
+  "graduation-story": {
+    "src": "/images/editorial/graduation-story.webp",
+    "alt": "A graduate holding books outdoors — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5003314/",
+    "photographer": "ERISVAN SOUZA",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5003314
+  },
+  "clean-community": {
+    "src": "/images/editorial/clean-community.webp",
+    "alt": "Volunteers collecting litter in a park — illustrative photograph",
+    "source": "https://www.pexels.com/photo/39038090/",
+    "photographer": "Galib Rahman Nadim",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 39038090
+  },
+  "education-career": {
+    "src": "/images/editorial/education-career.webp",
+    "alt": "Pencils, ruler and school stationery — illustrative photograph",
+    "source": "https://www.pexels.com/photo/33890774/",
+    "photographer": "Christina & Peter",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 33890774
+  },
+  "partnership-career": {
+    "src": "/images/editorial/partnership-career.webp",
+    "alt": "Colleagues joining hands over planning documents — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8439685/",
+    "photographer": "Kampus Production",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8439685
+  },
+  "communications-career": {
+    "src": "/images/editorial/communications-career.webp",
+    "alt": "A laptop, camera and notebook on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/34803982/",
+    "photographer": "Daniil Komov",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 34803982
+  },
+  "community-support": {
+    "src": "/images/editorial/community-support.webp",
+    "alt": "Hands passing a box of fresh food supplies — illustrative photograph",
+    "source": "https://www.pexels.com/photo/6590933/",
+    "photographer": "cottonbro studio",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 6590933
+  },
+  "shared-purpose": {
+    "src": "/images/editorial/shared-purpose.webp",
+    "alt": "A group joining hands in support of one another — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5256816/",
+    "photographer": "Thirdman",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5256816
+  },
+  "discover-learning": {
+    "src": "/images/editorial/discover-learning.webp",
+    "alt": "Books on wooden shelves with a library ladder — illustrative photograph",
+    "source": "https://www.pexels.com/photo/1926988/",
+    "photographer": "Ricky Esquivel",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 1926988
+  },
+  "share-skills": {
+    "src": "/images/editorial/share-skills.webp",
+    "alt": "Hands guiding fabric through a sewing machine — illustrative photograph",
+    "source": "https://www.pexels.com/photo/6358808/",
+    "photographer": "Anna Tarazevich",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 6358808
+  },
+  "working-together": {
+    "src": "/images/editorial/working-together.webp",
+    "alt": "Two colleagues discussing a notebook and tablet — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5862272/",
+    "photographer": "Antoni Shkraba",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5862272
+  },
+  "application-planning": {
+    "src": "/images/editorial/application-planning.webp",
+    "alt": "Documents and colourful stationery on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8085258/",
+    "photographer": "Ron Lach",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8085258
+  },
+  "partner-teamwork": {
+    "src": "/images/editorial/partner-teamwork.webp",
+    "alt": "Coworkers joining hands around a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5961134/",
+    "photographer": "Thirdman",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5961134
+  },
+  "partner-support": {
+    "src": "/images/editorial/partner-support.webp",
+    "alt": "A volunteer carrying a box of donated supplies — illustrative photograph",
+    "source": "https://www.pexels.com/photo/7156173/",
+    "photographer": "Gustavo Fring",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7156173
+  },
+  "profile-teamwork": {
+    "src": "/images/editorial/profile-teamwork.webp",
+    "alt": "Colleagues smiling and joining hands — illustrative photograph",
+    "source": "https://www.pexels.com/photo/3931605/",
+    "photographer": "Andrea Piacquadio",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 3931605
+  },
+  "resources-library": {
+    "src": "/images/editorial/resources-library.webp",
+    "alt": "Shelves of books in a warmly lit library — illustrative photograph",
+    "source": "https://www.pexels.com/photo/13278839/",
+    "photographer": "Ayşe İpek",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 13278839
+  },
+  "reports-library": {
+    "src": "/images/editorial/reports-library.webp",
+    "alt": "Books arranged on wooden library shelves — illustrative photograph",
+    "source": "https://www.pexels.com/photo/9572619/",
+    "photographer": "Tima Miroshnichenko",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 9572619
+  },
+  "financial-planning": {
+    "src": "/images/editorial/financial-planning.webp",
+    "alt": "A planner and financial paperwork on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8962478/",
+    "photographer": "",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8962478
+  },
+  "tax-documents": {
+    "src": "/images/editorial/tax-documents.webp",
+    "alt": "An open weekly planner and pen — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5124877/",
+    "photographer": "",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5124877
+  },
+  "publication-library": {
+    "src": "/images/editorial/publication-library.webp",
+    "alt": "Books arranged inside a modern library — illustrative photograph",
+    "source": "https://www.pexels.com/photo/37838638/",
+    "photographer": "Luriko Yamaguchi",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 37838638
+  },
+  "document-library": {
+    "src": "/images/editorial/document-library.webp",
+    "alt": "A stack of books beside library shelves — illustrative photograph",
+    "source": "https://www.pexels.com/photo/17732202/",
+    "photographer": "Tiago Fagundes Soares",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 17732202
+  },
+  "search-library": {
+    "src": "/images/editorial/search-library.webp",
+    "alt": "Books on shelves in a library corner — illustrative photograph",
+    "source": "https://www.pexels.com/photo/14819812/",
+    "photographer": "Musa Tuğrul Karataş",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 14819812
+  },
+  "privacy-notebooks": {
+    "src": "/images/editorial/privacy-notebooks.webp",
+    "alt": "Notebooks and a planner on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5717474/",
+    "photographer": "",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5717474
+  },
+  "terms-notebooks": {
+    "src": "/images/editorial/terms-notebooks.webp",
+    "alt": "Notebooks and stationery arranged together — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8702215/",
+    "photographer": "",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8702215
+  },
+  "refund-planner": {
+    "src": "/images/editorial/refund-planner.webp",
+    "alt": "A paper notebook and stationery on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/15422290/",
+    "photographer": "",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 15422290
+  },
+  "cookies-planner": {
+    "src": "/images/editorial/cookies-planner.webp",
+    "alt": "An agenda and pen on a desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/29509451/",
+    "photographer": "Matheus Bertelli",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 29509451
+  },
+  "accessibility-path": {
+    "src": "/images/editorial/accessibility-path.webp",
+    "alt": "A path through trees in dappled sunlight — illustrative photograph",
+    "source": "https://www.pexels.com/photo/33686832/",
+    "photographer": "Vadim Malitskii",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 33686832
+  },
+  "membership-support": {
+    "src": "/images/editorial/membership-support.webp",
+    "alt": "A box filled with clothes for donation — illustrative photograph",
+    "source": "https://www.pexels.com/photo/11200117/",
+    "photographer": "Towfiqu barbhuiya",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 11200117
+  },
+  "contact-workspace": {
+    "src": "/images/editorial/contact-workspace.webp",
+    "alt": "A camera and laptop on a work desk — illustrative photograph",
+    "source": "https://www.pexels.com/photo/12193430/",
+    "photographer": "Sami Abdullah",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 12193430
+  },
+  "recovery-path": {
+    "src": "/images/editorial/recovery-path.webp",
+    "alt": "A peaceful forest pathway in sunlight — illustrative photograph",
+    "source": "https://www.pexels.com/photo/36664378/",
+    "photographer": "Elina Volkova",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 36664378
+  },
+  "get-involved": {
+    "src": "/images/editorial/get-involved.webp",
+    "alt": "A volunteer holding a box of donated items — illustrative photograph",
+    "source": "https://www.pexels.com/photo/7345482/",
+    "photographer": "Antoni Shkraba",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7345482
+  },
+  "programme-skills": {
+    "src": "/images/editorial/programme-skills.webp",
+    "alt": "Hands practising needlework — illustrative photograph",
+    "source": "https://www.pexels.com/photo/11482132/",
+    "photographer": "Gabriel Frank",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 11482132
+  },
+  "programme-enterprise": {
+    "src": "/images/editorial/programme-enterprise.webp",
+    "alt": "Hands operating a sewing machine — illustrative photograph",
+    "source": "https://www.pexels.com/photo/30743419/",
+    "photographer": "Furkan Işık",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 30743419
+  },
+  "programme-art": {
+    "src": "/images/editorial/programme-art.webp",
+    "alt": "Paintbrushes and art materials in a studio — illustrative photograph",
+    "source": "https://www.pexels.com/photo/8540282/",
+    "photographer": "Ron Lach",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 8540282
+  },
+  "programme-legal": {
+    "src": "/images/editorial/programme-legal.webp",
+    "alt": "Scales of justice and legal books — illustrative photograph",
+    "source": "https://www.pexels.com/photo/5668882/",
+    "photographer": "Sora Shimazaki",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 5668882
+  },
+  "programme-sports": {
+    "src": "/images/editorial/programme-sports.webp",
+    "alt": "A football and player on a grass pitch — illustrative photograph",
+    "source": "https://www.pexels.com/photo/28355082/",
+    "photographer": "Omar Ramadan",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 28355082
+  },
+  "programme-relief": {
+    "src": "/images/editorial/programme-relief.webp",
+    "alt": "Food supplies packed for charitable distribution — illustrative photograph",
+    "source": "https://www.pexels.com/photo/6646847/",
+    "photographer": "RDNE Stock project",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 6646847
+  },
+  "programme-sustainability": {
+    "src": "/images/editorial/programme-sustainability.webp",
+    "alt": "Hands planting a small seedling in soil — illustrative photograph",
+    "source": "https://www.pexels.com/photo/23825135/",
+    "photographer": "Lejla",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 23825135
+  },
+  "community-craft-cover": {
+    "src": "/images/editorial/community-craft-cover.webp",
+    "alt": "Pottery tools and ceramic cups — illustrative cover for the original WBF reel",
+    "source": "https://www.pexels.com/photo/cups-and-paint-brushes-with-assorted-paints-on-a-white-table-7375048/",
+    "photographer": "Esra Koçyiğit",
+    "license": "https://www.pexels.com/license/",
+    "pexelsId": 7375048
+  }
+}

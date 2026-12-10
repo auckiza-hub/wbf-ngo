@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Play, X } from "lucide-react";
 import { lockPageScroll } from "@/lib/scroll-lock";
+import { editorialAlt, editorialImageProps } from "@/lib/editorial-images";
 import stories from "@/lib/instagram-reels.json";
 
 function Instagram({ size = 20 }: { size?: number }) {
@@ -89,7 +90,7 @@ export function StoriesMotion() {
                 style={{ "--story-offset": offset, zIndex: index === active ? 3 : 1 } as CSSProperties}
                 aria-label={index === active ? `Play ${story.title}` : `Show ${story.title}`}
                 onClick={() => index === active ? setPlaying(index) : setActive(index)}>
-                <img src={story.image} alt={story.title} width={360} height={640} loading="lazy" draggable={false} />
+                <img src={story.image} {...editorialImageProps(story.image, "(max-width: 700px) 60vw, 360px")} alt={editorialAlt(story.image) || story.title} width={360} height={640} loading="lazy" draggable={false} />
                 <span className="stories-reel-shade" aria-hidden="true" />
                 <span className="stories-reel-badge"><Instagram size={16} aria-hidden="true" /> WBF REELS</span>
                 <span className="stories-reel-play" aria-hidden="true"><Play size={26} fill="currentColor" /></span>

@@ -1,4 +1,5 @@
 "use client";
+import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 import { useState, useEffect } from "react";
 import { ArrowRight, ArrowLeft, Check, CheckCircle2 } from "lucide-react";
 import { api } from "@/lib/client";
@@ -176,8 +177,9 @@ export function ApplicationForm({
         </h2>
         <p>Every skill, perspective, and helping hand can make a difference.</p>
         <img
-          src="/images/volunteering.jpg"
-          alt="Hands joined together — illustrative photograph"
+          src={editorialImages["application-planning"].src}
+              {...editorialImageProps(editorialImages["application-planning"].src)}
+          alt={editorialImages["application-planning"].alt}
         />
         <p className="field-help">
           Your draft is saved in this browser tab as you go. Only submit

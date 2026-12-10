@@ -1,4 +1,5 @@
 "use client";
+import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 import { useState } from "react";
 import { CoreTeam } from "./core-team";
 import { ProfileContent, ProfileArchive, ProfilePublicationLink, ProfilePhotoCollection } from "./profile-content";
@@ -178,8 +179,6 @@ export function Work({ showThematicNavigation = true }: { showThematicNavigation
         eyebrow="THEMATIC AREAS"
         title="Many ways to make a difference."
         description="Connected thematic areas. Practical action. People at the centre."
-        image="/images/education.jpg"
-        imageAlt="Students learning in a classroom — illustrative photograph"
       >
         <div className="page-hero-topics">
           <span>Education</span>
@@ -260,8 +259,9 @@ export function Approach() {
             connects participation, collaboration and sustainable development.
           </p>
           <img
-            src="/images/volunteering.jpg"
-            alt="Hands joined in collaboration — illustrative photograph"
+            src={editorialImages["working-together"].src}
+            {...editorialImageProps(editorialImages["working-together"].src)}
+            alt={editorialImages["working-together"].alt}
           />
         </div>
         <div className="approach-steps">
@@ -424,7 +424,6 @@ export function Involved({ internships = false }: { internships?: boolean }) {
             : "There’s a place for you here."
         }
         description="Bring your time, your skills, and your belief in a better tomorrow."
-        image="/images/volunteering.jpg"
       />
       <section className="section container">
         <div className="opportunity-grid">
@@ -690,7 +689,6 @@ export function Listings({
               ? "Published requests for proposals, notices and announcements from the foundation."
               : "Ideas, activities and updates that bring our shared purpose to life."
         }
-        image={kind === "event" ? "/images/community.jpg" : undefined}
         compact={kind !== "event"}
       />}
       <section className="section container" aria-label={eventPage ? `${eventPage.title} listings` : mediaPage ? `${mediaPage.title} listings` : involvementPage ? `${involvementPage.title} listings` : undefined}>
@@ -958,6 +956,7 @@ export function Detail({ item }: { item: Entry }) {
             title="Explore another focus area."
           />
           <ProgramGrid
+            useEntryImages
             items={content
               .filter((x) => x.kind === "program" && x.id !== item.id)
               .slice(0, 4)}
@@ -1049,7 +1048,6 @@ export function Resources({ page, sourcePage }: { page: string; sourcePage?: str
           eyebrow="RESOURCES & TRANSPARENCY"
           title="Organization Profile"
           description="A clearer view of the foundation, its work, and its publicly available information."
-          image="/images/volunteering.jpg"
           compact
         />
         <section
@@ -1066,8 +1064,9 @@ export function Resources({ page, sourcePage }: { page: string; sourcePage?: str
             </div>
             <img
               className="profile-community-portrait"
-              src="/images/women-skill-training.jpeg"
-              alt="Women working at sewing machines in a WBF training session"
+              src={editorialImages["profile-teamwork"].src}
+              {...editorialImageProps(editorialImages["profile-teamwork"].src)}
+              alt={editorialImages["profile-teamwork"].alt}
               loading="lazy"
             />
           </div>

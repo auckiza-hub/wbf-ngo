@@ -1,4 +1,5 @@
 "use client";
+import { editorialAlt, editorialImageProps, isGenericPhoto } from "@/lib/editorial-images";
 import { pageBanner } from "@/lib/page-banners";
 import { useId, cloneElement, isValidElement } from "react";
 import {
@@ -158,15 +159,19 @@ export function PageHero({
       <img
         className="page-hero-photo"
         src={photo}
+        {...editorialImageProps(photo, "100vw")}
         alt={
-          imageAlt || (image ? "Community programme photograph" : fallback.alt)
+          imageAlt || editorialAlt(photo) || (image ? "Community programme photograph" : fallback.alt)
         }
         fetchPriority="high"
         width={layout === "image-first" ? 2048 : undefined}
         height={layout === "image-first" ? 768 : undefined}
         onError={(event) => {
-          if (event.currentTarget.getAttribute("src") !== fallback.image)
+          if (event.currentTarget.getAttribute("src") !== fallback.image) {
+            event.currentTarget.removeAttribute("srcset");
+            event.currentTarget.removeAttribute("sizes");
             event.currentTarget.src = fallback.image;
+          }
         }}
       />
       <div className="page-hero-shade" aria-hidden="true" />
@@ -188,7 +193,8 @@ export function PageHero({
 }
 function ProgramPhoto({ slug, fallback }: { slug: string; fallback?: string }) {
   const photo = programPhotos[slug];
-  return photo?.crop ? (
+  const suppliedPhoto = fallback && !isGenericPhoto(fallback) && !editorialAlt(fallback) && fallback !== photo?.src;
+  return photo?.crop && !suppliedPhoto ? (
     <svg
       viewBox={photo.crop}
       preserveAspectRatio="xMidYMid slice"
@@ -200,8 +206,8 @@ function ProgramPhoto({ slug, fallback }: { slug: string; fallback?: string }) {
     </svg>
   ) : (
     <img
-      src={photo?.src || authenticPhoto(fallback)}
-      alt={photo?.alt || "Community programme photograph"}
+      src={suppliedPhoto ? fallback : photo?.src || authenticPhoto(fallback)}
+      alt={suppliedPhoto ? "Community programme photograph" : photo?.alt || "Community programme photograph"}
       loading="lazy"
     />
   );
@@ -210,11 +216,13 @@ export function ProgramGrid({
   items,
   limit,
   split = false,
+  useEntryImages = false,
 }: {
   items: Entry[];
   limit?: number;
   photographic?: boolean;
   split?: boolean;
+  useEntryImages?: boolean;
 }) {
   return (
     <div
@@ -233,7 +241,16 @@ export function ProgramGrid({
           aria-label={"Explore " + p.title}
         >
           <div className={split ? "work-focus-photo" : "focus-card-photo"}>
-            <ProgramPhoto slug={p.slug} fallback={p.image} />
+            {useEntryImages ? (
+              <img
+                src={p.image}
+                {...editorialImageProps(p.image)}
+                alt={editorialAlt(p.image) || "Community programme photograph"}
+                loading="lazy"
+              />
+            ) : (
+              <ProgramPhoto slug={p.slug} fallback={p.image} />
+            )}
           </div>
           <div className={split ? "work-focus-copy" : "focus-card-copy"}>
             <span className={split ? "work-focus-number" : "program-number"}>
@@ -287,16 +304,9 @@ export function StoryCards({
                 aria-label={"Read " + p.title}
               >
                 <img
-                  src={
-                    p.slug === "announcing-2026-womens-skill-graduation"
-                      ? "/images/women-skill-training.jpeg"
-                      : p.image || "/images/community.jpg"
-                  }
-                  alt={
-                    p.slug === "announcing-2026-womens-skill-graduation"
-                      ? "Women practising sewing at a WBF skills session"
-                      : ""
-                  }
+                  src={p.image || "/images/community.jpg"}
+                  {...editorialImageProps(p.image)}
+                  alt={editorialAlt(p.image) || ""}
                   loading="lazy"
                 />
                 <span className="news-category">
@@ -340,10 +350,11 @@ export function StoryCards({
           <a href={contentPath(p)} className="story-image">
             <img
               src={authenticPhoto(p.image)}
+              {...editorialImageProps(authenticPhoto(p.image))}
               alt={
-                p.kind === "post"
+                editorialAlt(p.image) || (p.kind === "post"
                   ? "Illustrative photograph for " + p.category
-                  : p.title
+                  : p.title)
               }
               loading="lazy"
             />
