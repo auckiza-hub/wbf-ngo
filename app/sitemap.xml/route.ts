@@ -1,6 +1,8 @@
 import { publicData } from "@/lib/server/public";
 import { routeTitles, contentPath } from "@/lib/content";
 import { escapeHtml } from "@/lib/server/security";
+// The sitemap reads live CMS records; never query the database during a build.
+export const dynamic = "force-dynamic";
 export async function GET(req: Request) {
   const data = await publicData();
   const base = new URL(req.url).origin;
