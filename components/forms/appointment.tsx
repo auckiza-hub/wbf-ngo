@@ -11,7 +11,7 @@ import {
   Phone,
   ShieldCheck,
   Video,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import {
   appointmentFormats,

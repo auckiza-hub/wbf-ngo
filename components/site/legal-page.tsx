@@ -10,7 +10,7 @@ import {
   Mail,
   RotateCcw,
   ShieldCheck,
-} from "lucide-react";
+} from "@/components/icons";
 import { PrivacyPolicy, privacyTopics } from "./privacy-policy";
 import { TermsOfUse, termsTopics } from "./terms-of-use";
 import { RefundPolicy, refundTopics } from "./refund-policy";

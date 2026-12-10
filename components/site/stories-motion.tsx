@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { ArrowUpRight, Play, X } from "lucide-react";
+import { ArrowUpRight, Play, X } from "@/components/icons";
 import { lockPageScroll } from "@/lib/scroll-lock";
 import { editorialAlt, editorialImageProps } from "@/lib/editorial-images";
 import { SocialLogo } from "./brand-logos";

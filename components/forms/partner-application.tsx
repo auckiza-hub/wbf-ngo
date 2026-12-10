@@ -31,7 +31,7 @@ import {
   FileText,
   CheckCircle2,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import {
   partnerTypes,

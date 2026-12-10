@@ -12,7 +12,7 @@ import {
   RefreshCw,
   Copy,
   Check,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import { useSite } from "../site/context";
 import { Field, Notice, Loading, Empty, Status } from "../site/shared";

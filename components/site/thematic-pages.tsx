@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUpRight, BookOpen } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "@/components/icons";
 import { thematicPages } from "@/lib/thematic-pages";
 import { useSite } from "./context";
 import { ProfileContent, ProfileProgrammeDirectory } from "./profile-content";

@@ -7,7 +7,7 @@ import {
   MapPin,
   Search,
   X,
-} from "lucide-react";
+} from "@/components/icons";
 import {
   cities,
   matchesCity,

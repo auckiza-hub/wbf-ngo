@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Eye, ImagePlus, Pencil, Save, Trash2 } from "lucide-react";
+import { Eye, ImagePlus, Pencil, Save, Trash2 } from "@/components/icons";
 import { api } from "@/lib/client";
 import type { Entry } from "@/lib/content";
 import { useSite } from "../site/context";

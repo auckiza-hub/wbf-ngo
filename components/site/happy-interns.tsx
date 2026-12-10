@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from "@/components/icons";
 
 const posters = Array.from({ length: 24 }, (_, index) =>
   `/images/happy-interns/certificate-${String(index + 1).padStart(2, "0")}.webp`,

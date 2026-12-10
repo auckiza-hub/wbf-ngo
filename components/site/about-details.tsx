@@ -6,7 +6,7 @@ import {
   Users,
   BookOpen,
   Sprout,
-} from "lucide-react";
+} from "@/components/icons";
 import {
   foundationValues,
   foundationWork,

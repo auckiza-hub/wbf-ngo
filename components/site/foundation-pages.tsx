@@ -6,7 +6,7 @@ import {
   Compass,
   ShieldCheck,
   Eye,
-} from "lucide-react";
+} from "@/components/icons";
 import { foundationPages, type FoundationTopic } from "@/lib/foundation-pages";
 import {
   foundationMission,

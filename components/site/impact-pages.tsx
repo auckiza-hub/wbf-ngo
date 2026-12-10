@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUpRight, BookOpen } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "@/components/icons";
 import { impactPages, type ImpactTopic } from "@/lib/impact-pages";
 import { SectionTitle } from "./shared";
 

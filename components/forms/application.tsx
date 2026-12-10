@@ -1,7 +1,7 @@
 "use client";
 import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 import { useState, useEffect } from "react";
-import { ArrowRight, ArrowLeft, Check, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowLeft, Check, CheckCircle2 } from "@/components/icons";
 import { api } from "@/lib/client";
 import { focusAreas, type Entry } from "@/lib/content";
 import { useSite } from "../site/context";

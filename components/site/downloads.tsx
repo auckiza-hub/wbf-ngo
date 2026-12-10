@@ -7,7 +7,7 @@ import {
   Search,
   ArrowUpRight,
   FolderOpen,
-} from "lucide-react";
+} from "@/components/icons";
 import type { Entry } from "@/lib/content";
 import { useSite } from "./context";
 

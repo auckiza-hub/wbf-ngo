@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUp, ArrowDown, Plus, X } from "lucide-react";
+import { ArrowUp, ArrowDown, Plus, X } from "@/components/icons";
 import { Field } from "../site/shared";
 export function NavigationEditor({
   items,

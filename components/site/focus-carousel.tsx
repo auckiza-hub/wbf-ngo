@@ -1,5 +1,5 @@
 "use client";
-import { ArrowLeft, ArrowRight, MoveHorizontal } from "lucide-react";
+import { ArrowLeft, ArrowRight, MoveHorizontal } from "@/components/icons";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 
 export function FocusCarousel({ children }: { children: ReactNode }) {

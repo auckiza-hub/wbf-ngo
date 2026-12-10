@@ -29,7 +29,7 @@ import {
   ShieldCheck,
   Package,
   CalendarDays,
-} from "lucide-react";
+} from "@/components/icons";
 import { useSite } from "../site/context";
 import {
   Brand,

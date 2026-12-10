@@ -11,7 +11,7 @@ import {
   MapPin,
   ShieldCheck,
   Smartphone,
-} from "lucide-react";
+} from "@/components/icons";
 import { useSite } from "./context";
 import { Field, Notice, Loading } from "./shared";
 import { api } from "@/lib/client";

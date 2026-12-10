@@ -9,7 +9,7 @@ import {
   Mail,
   LockKeyhole,
   Phone,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import { Field, Notice } from "../site/shared";
 import { useSite } from "../site/context";

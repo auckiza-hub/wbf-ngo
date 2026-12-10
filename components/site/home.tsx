@@ -1,7 +1,7 @@
 "use client";
 import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 import { useEffect, useState } from "react";
-import { ArrowRight, ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarDays, MapPin } from "@/components/icons";
 import { niceDate } from "@/lib/content";
 import { useSite } from "./context";
 import { FocusCarousel } from "./focus-carousel";

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
-import { CalendarDays, Plus, RefreshCw, Search } from "lucide-react";
+import { CalendarDays, Plus, RefreshCw, Search } from "@/components/icons";
 import { api } from "@/lib/client";
 import {
   appointmentLocalTime,

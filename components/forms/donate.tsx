@@ -20,7 +20,7 @@ import {
   Phone,
   Globe,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons";
 import { RealisticIcon, type RealisticIconName } from "../site/realistic-icons";
 import { useSite } from "../site/context";
 import { Notice, ButtonLink } from "../site/shared";

@@ -1,5 +1,5 @@
 "use client";
-import { Plus, ArrowUp, ArrowDown, Trash2 } from "lucide-react";
+import { Plus, ArrowUp, ArrowDown, Trash2 } from "@/components/icons";
 import { Field } from "../site/shared";
 export type PageSection = {
   id: string;

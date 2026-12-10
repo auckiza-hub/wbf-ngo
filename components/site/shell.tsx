@@ -16,7 +16,7 @@ import {
   Settings,
   ClipboardList,
   Download,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import { lockPageScroll } from "@/lib/scroll-lock";
 import { Brand } from "./shared";

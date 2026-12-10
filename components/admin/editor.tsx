@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
-import { X, Save, Eye, History } from "lucide-react";
+import { X, Save, Eye, History } from "@/components/icons";
 import { Field, Notice } from "../site/shared";
 import { api } from "@/lib/client";
 import { SectionsEditor } from "./sections";

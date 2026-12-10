@@ -8,7 +8,7 @@ import {
   RefreshCw,
   Eye,
   EyeOff,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import { registrationTypes, niceDate } from "@/lib/content";
 import { useSite } from "../site/context";

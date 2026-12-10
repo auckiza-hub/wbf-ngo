@@ -18,7 +18,7 @@ import {
   Gem,
   Flower2,
   Shirt,
-} from "lucide-react";
+} from "@/components/icons";
 import { useSite } from "./context";
 import { Empty } from "./shared";
 import { WbfLogo } from "./brand-logos";

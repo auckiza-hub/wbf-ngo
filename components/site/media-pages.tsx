@@ -1,5 +1,5 @@
 "use client";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle } from "@/components/icons";
 import { mediaPages, type MediaTopic } from "@/lib/media-pages";
 import { SectionTitle } from "./shared";
 

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "@/components/icons";
 import { api } from "@/lib/client";
 import { Field, Notice } from "../site/shared";
 export function ContactForm({

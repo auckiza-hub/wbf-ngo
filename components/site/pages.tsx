@@ -23,7 +23,7 @@ import {
   CheckCircle2,
   FileText,
   X,
-} from "lucide-react";
+} from "@/components/icons";
 import { RealisticIcon, type RealisticIconName } from "./realistic-icons";
 import { useSite } from "./context";
 import { ThematicNavigation } from "./thematic-pages";

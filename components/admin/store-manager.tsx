@@ -8,7 +8,7 @@ import {
   X,
   Users,
   ExternalLink,
-} from "lucide-react";
+} from "@/components/icons";
 import { api } from "@/lib/client";
 import { money } from "@/lib/content";
 import { productImages, productImageLimit } from "@/lib/product-images";

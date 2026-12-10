@@ -1,5 +1,5 @@
 "use client";
-import { BookOpen } from "lucide-react";
+import { BookOpen } from "@/components/icons";
 import { resourcePages, type ResourceTopic } from "@/lib/resource-pages";
 import { SectionTitle } from "./shared";
 

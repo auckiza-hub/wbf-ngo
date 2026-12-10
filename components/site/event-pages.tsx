@@ -1,5 +1,5 @@
 "use client";
-import { CalendarDays } from "lucide-react";
+import { CalendarDays } from "@/components/icons";
 import { eventPages, type EventTopic } from "@/lib/event-pages";
 import { SectionTitle } from "./shared";
 

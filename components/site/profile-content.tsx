@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, BookOpen } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "@/components/icons";
 import { profileSections, profileSourcePages } from "@/lib/profile-2025";
 import { profilePagePreview } from "@/lib/profile-page-preview";
 import {

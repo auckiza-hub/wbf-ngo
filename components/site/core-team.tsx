@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, Search, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, Search, Users } from "@/components/icons";
 import { profileTeam } from "@/lib/profile-2025";
 import { foundationLinks } from "@/lib/foundation-pages";
 import { useSite } from "./context";

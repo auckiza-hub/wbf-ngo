@@ -24,7 +24,7 @@ import {
   HandHeart,
   Menu,
   X,
-} from "lucide-react";
+} from "@/components/icons";
 import { useSite } from "../site/context";
 import { api } from "@/lib/client";
 import { useMobileDrawer } from "@/hooks/use-mobile-drawer";

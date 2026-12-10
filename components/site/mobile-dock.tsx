@@ -1,6 +1,6 @@
 "use client";
 
-import { Home, Search, Heart, CalendarDays, UserRound } from "lucide-react";
+import { Home, Search, Heart, CalendarDays, UserRound } from "@/components/icons";
 import { useSite } from "./context";
 
 export function MobileDock({ path }: { path: string }) {

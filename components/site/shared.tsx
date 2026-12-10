@@ -24,7 +24,7 @@ import {
   Phone,
   ShieldCheck,
   ChevronRight,
-} from "lucide-react";
+} from "@/components/icons";
 import { authenticPhoto, programPhotos } from "@/lib/photography";
 import { useSite } from "./context";
 import { contentPath, niceDate, type Entry } from "@/lib/content";

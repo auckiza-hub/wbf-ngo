@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUpRight, BookOpen } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "@/components/icons";
 import { governancePages, type GovernanceTopic } from "@/lib/governance-pages";
 import { ButtonLink, SectionTitle } from "./shared";
 import { ProfileContent } from "./profile-content";
