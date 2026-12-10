@@ -278,3 +278,7 @@ Original cover images were retrieved from each public Instagram embed and saved 
 
 The 24 certificate celebration posters in `public/images/happy-interns/` were supplied by the user for the homepage slider. Originals are the numbered `1.PNG` through `24 2.PNG` files in Downloads (some filenames include ` 2`). WebP copies preserve the full 1080 × 1350 portrait artwork.
 
+
+### Homepage Our work discovery photo
+
+- `public/images/solar-training.jpeg`: User-supplied solar technician training photograph, added on 10 December 2026. Original JPEG preserved without retouching; replaces the library stock photo only in the homepage “I WANT TO EXPLORE / Our work” card.

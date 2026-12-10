@@ -270,10 +270,12 @@ export function Home() {
               <p className="eyebrow">I WANT TO EXPLORE</p>
               <h3>Our work</h3>
               <img
-                src={editorialImages["discover-learning"].src}
-                {...editorialImageProps(editorialImages["discover-learning"].src)}
-                alt={editorialImages["discover-learning"].alt}
+                src="/images/solar-training.jpeg"
+                alt="Participants learning solar panel installation during a Well Being Foundation skills training session"
+                width={1448}
+                height={1086}
                 loading="lazy"
+                decoding="async"
               />
               <p>
                 Education, skills, health and five more connected areas of
