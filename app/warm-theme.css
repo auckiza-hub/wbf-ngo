@@ -107,3 +107,13 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 /* No filters or recoloring are applied to the supplied logo artwork. */
 .official-brand > img,
 .shop-brand > img { filter: none; }
+
+/* White header surfaces on every page, including navigation and mobile menus. */
+.glass-site .wbf-masthead.emerald-glass-header {
+  --site-surface: #fff;
+  --site-surface-base: #fff;
+  --site-surface-end: #fff;
+  --nav-glass: #fff;
+  --glass-surface: #fff;
+  background: #fff;
+}
