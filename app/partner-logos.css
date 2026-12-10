@@ -58,6 +58,17 @@
   height: 100%;
   object-fit: contain;
 }
+
+/* Keep original brand colors visible without cropping or decorative effects. */
+.glass-site .footer-social {
+  background: transparent;
+  box-shadow: none;
+  filter: none;
+}
+.official-social-logo,
+.partner-directory-image img {
+  filter: none;
+}
 .partner-directory-grid figcaption {
   margin-top: 24px;
   padding-top: 18px;

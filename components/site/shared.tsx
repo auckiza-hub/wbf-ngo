@@ -1,4 +1,5 @@
 "use client";
+import { WbfLogo } from "./brand-logos";
 import { editorialAlt, editorialImageProps, isGenericPhoto } from "@/lib/editorial-images";
 import { pageBanner } from "@/lib/page-banners";
 import { useId, cloneElement, isValidElement } from "react";
@@ -57,7 +58,7 @@ export function Brand({
       }
       aria-label="Well Being Foundation home"
     >
-      <img src="/brand/wbf-logo.png" width="88" height="88" alt="" />
+      <WbfLogo />
       <span className="brand-wordmark">
         <strong>WBF</strong>
         <small>Well Being Foundation</small>

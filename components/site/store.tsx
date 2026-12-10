@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { useSite } from "./context";
 import { Empty } from "./shared";
+import { WbfLogo } from "./brand-logos";
 import { money, type Entry } from "@/lib/content";
 import { productImages } from "@/lib/product-images";
 import { lockPageScroll } from "@/lib/scroll-lock";
@@ -187,7 +188,7 @@ export function Store({ slug }: { slug?: string }) {
       <div className="shop-header-wrap">
       <header className="shop-header shop-width">
         <a className="shop-brand" href="/store/" aria-label="WBF E-Store home">
-          <img src="/brand/wbf-logo.png" alt="" width={42} height={42} />
+          <WbfLogo size={42} />
           <span>
             WBF Store<span>WELL BEING FOUNDATION</span>
           </span>

@@ -1,31 +1,12 @@
 "use client";
 
-import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Play, X } from "lucide-react";
 import { lockPageScroll } from "@/lib/scroll-lock";
 import { editorialAlt, editorialImageProps } from "@/lib/editorial-images";
+import { SocialLogo } from "./brand-logos";
 import stories from "@/lib/instagram-reels.json";
 
-function Instagram({ size = 20 }: { size?: number }) {
-  const id = useId().replace(/:/g, "");
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-      <defs>
-        <radialGradient id={`${id}-ig`} cx="30%" cy="107%" r="150%">
-          <stop offset="0%" stopColor="#fdf497" />
-          <stop offset="5%" stopColor="#fdf497" />
-          <stop offset="45%" stopColor="#fd5949" />
-          <stop offset="60%" stopColor="#d6249f" />
-          <stop offset="90%" stopColor="#285AEB" />
-        </radialGradient>
-      </defs>
-      <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill={`url(#${id}-ig)`} />
-      <rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" strokeWidth="1.7" />
-      <circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" strokeWidth="1.7" />
-      <circle cx="16.2" cy="7.8" r="1" fill="#fff" />
-    </svg>
-  );
-}
 
 export function StoriesMotion() {
   const [active, setActive] = useState(0);
@@ -58,7 +39,7 @@ export function StoriesMotion() {
             <p>People, purpose and everyday moments from Well Being Foundation.</p>
           </div>
           <a className="stories-instagram-link" href="https://www.instagram.com/wbfngo/reels/" target="_blank" rel="noreferrer">
-            <Instagram size={20} aria-hidden="true" /> @wbfngo <ArrowUpRight size={18} aria-hidden="true" />
+            <SocialLogo name="instagram" size={20} aria-hidden="true" /> @wbfngo <ArrowUpRight size={18} aria-hidden="true" />
           </a>
         </header>
         <div className="stories-deck" role="region" aria-roledescription="carousel" aria-label="WBF Instagram stories"
@@ -92,7 +73,7 @@ export function StoriesMotion() {
                 onClick={() => index === active ? setPlaying(index) : setActive(index)}>
                 <img src={story.image} {...editorialImageProps(story.image, "(max-width: 700px) 60vw, 360px")} alt={editorialAlt(story.image) || story.title} width={360} height={640} loading="lazy" draggable={false} />
                 <span className="stories-reel-shade" aria-hidden="true" />
-                <span className="stories-reel-badge"><Instagram size={16} aria-hidden="true" /> WBF REELS</span>
+                <span className="stories-reel-badge"><SocialLogo name="instagram" size={16} aria-hidden="true" /> WBF REELS</span>
                 <span className="stories-reel-play" aria-hidden="true"><Play size={26} fill="currentColor" /></span>
                 <span className="stories-reel-caption"><small>{story.label}</small><strong>{story.title}</strong></span>
               </button>

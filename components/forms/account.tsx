@@ -1,4 +1,5 @@
 "use client";
+import { WbfLogo } from "../site/brand-logos";
 import { editorialImages, editorialImageProps, editorialAlt } from "@/lib/editorial-images";
 import { useEffect, useState } from "react";
 import {
@@ -182,7 +183,7 @@ export function Account() {
       >
         <button type="button" className="workspace-menu-close member-drawer-close" aria-label="Close account navigation" onClick={() => setSidebarOpen(false)}><X size={22} /></button>
         <a href="/" className="member-brand">
-          <img src="/brand/wbf-logo.png" alt="" width={45} height={45} />
+          <WbfLogo size={45} />
           <span>
             <strong>WBF</strong>
             <small>People · Community · Change</small>

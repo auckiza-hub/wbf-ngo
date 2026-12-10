@@ -78,6 +78,21 @@ For an official public launch, the organization can replace these illustrations 
 
 ## Foundation logo
 
+### Logo refresh — 10 December 2026
+
+The original supplied WBF identity is now served through shared responsive 128/256/512px lossless WebP assets in the masthead, footer, store and account screens. Its artwork, proportions and colors are unchanged; the original PNG remains available for favicon and legacy references.
+
+All 42 partner cards use genuine supplied artwork or the previously sourced official assets listed below. Skill India, NSDC, inDrive and Medanta now use the existing vector originals instead of raster copies. The remaining supplied marks are resized without enlargement and encoded as lossless WebP in `public/partners/optimized/`. No partner names, affiliations or historical identities have been changed. Some supplied originals are inherently low resolution; they have not been redrawn or invented.
+
+The hand-drawn social approximations have been replaced with locally served assets downloaded from official brand packs on 10 December 2026, proportionally resized to 128px lossless WebP:
+
+- Facebook: [official logo resources](https://www.meta.com/brand/resources/facebook/logo/), `Facebook Brand Asset Pack/Logo/Primary Logo/Facebook_Logo_Primary.png`.
+- Instagram: [official brand resources](https://www.meta.com/brand/resources/instagram/instagram-brand/), `01 Static Glyph/01 Gradient Glyph/Instagram_Glyph_Gradient.png`.
+- LinkedIn: [official downloads](https://brand.linkedin.com/downloads), [in-logo pack](https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/logos/in-logo.zip), `in-logo/LI-In-Bug.png`.
+- YouTube: [official icon resources](https://brand.youtube/youtube-icon), [icon pack](https://www.gstatic.com/marketing-cms/78/29/3e68a1414bb28d0b7e47b44c3c91/youtube-icon.zip), `YouTube_Icon/Digital/01 Red/yt_icon_red_digital.png`.
+
+Social marks identify links to the foundation's social profiles; the same official Instagram glyph is used in the reel section. Decorative background recoloring and hover color filters were removed from the social-logo buttons.
+
 `/brand/wbf-logo.png` is an 850 × 850 transparent PNG rendered directly from the first page of the user-supplied `WBF Logo.pdf`. The supplied artwork and its colors are preserved. It replaces the placeholder tree mark in the shared brand component, including the header, footer and account screens.
 
 ## User-supplied home banner

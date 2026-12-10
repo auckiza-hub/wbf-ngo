@@ -1,4 +1,5 @@
 "use client";
+import { SocialLogo } from "./brand-logos";
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import {
   Menu,
@@ -551,56 +552,6 @@ const footerGroups = [
     ["Contact us", "/contact/"],
   ],
 ] as const;
-function FooterSocialIcon({
-  kind,
-}: {
-  kind: "instagram" | "facebook" | "linkedin" | "youtube";
-}) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      width="21"
-      height="21"
-      aria-hidden="true"
-    >
-      {kind === "instagram" && (
-        <>
-          <defs>
-            <radialGradient id="wbf-footer-ig" cx="30%" cy="107%" r="150%">
-              <stop offset="0%" stopColor="#fdf497" />
-              <stop offset="5%" stopColor="#fdf497" />
-              <stop offset="45%" stopColor="#fd5949" />
-              <stop offset="60%" stopColor="#d6249f" />
-              <stop offset="90%" stopColor="#285AEB" />
-            </radialGradient>
-          </defs>
-          <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#wbf-footer-ig)" />
-          <rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" strokeWidth="1.7" />
-          <circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" strokeWidth="1.7" />
-          <circle cx="16.2" cy="7.8" r="1" fill="#fff" />
-        </>
-      )}
-      {kind === "facebook" && (
-        <>
-          <circle cx="12" cy="12" r="11" fill="#1877F2" />
-          <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z" fill="#fff" />
-        </>
-      )}
-      {kind === "linkedin" && (
-        <>
-          <rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="#0A66C2" />
-          <path d="M5.5 9.8h2.8v8.8H5.5V9.8Zm1.4-4.5a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2Zm3.7 4.5h2.7V11h.1c.4-.7 1.3-1.5 2.7-1.5 2.9 0 3.4 1.9 3.4 4.4v4.7h-2.8v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3h-3.1V9.8Z" fill="#fff" />
-        </>
-      )}
-      {kind === "youtube" && (
-        <>
-          <rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0000" />
-          <path d="m10 8 6 4-6 4z" fill="#fff" />
-        </>
-      )}
-    </svg>
-  );
-}
 
 export function Footer() {
   const { organization: o } = useSite();
@@ -635,7 +586,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   aria-label={s.label + " (opens in a new tab)"}
                 >
-                  <FooterSocialIcon kind={s.kind} />
+                  <SocialLogo name={s.kind} size={24} />
                 </a>
               ))}
             </div>
