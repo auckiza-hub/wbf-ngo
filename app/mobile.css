@@ -20,10 +20,10 @@
     width: 44px;
     height: 44px;
     min-height: 44px;
-    border: 1px solid #cbe6d66b;
+    border: 1px solid #c8e9d56b;
     border-radius: 12px;
-    color: #f5fcf7;
-    background: var(--site-surface);
+    color: #f1fff6;
+    background: #ffffff12;
     grid-row: 1;
   }
   .glass-site .wbf-masthead .mobile-contribute { grid-column: 2; }
@@ -46,9 +46,9 @@
     overscroll-behavior: contain;
     -webkit-overflow-scrolling: touch;
     padding: 18px 16px max(28px, env(safe-area-inset-bottom));
-    background: var(--site-surface);
-    border-top: 1px solid #e3f6ea30;
-    box-shadow: 0 16px 40px #0c1c1340;
+    background: #174b3b;
+    border-top: 1px solid #d9ffeb30;
+    box-shadow: 0 16px 40px #001b2840;
     z-index: 80;
   }
   .glass-site .masthead-panel.is-open { display: block; }
@@ -117,7 +117,7 @@
     max-width: none;
     margin: 4px 0 12px;
     padding: 12px;
-    background: var(--site-surface);
+    background: #103d30;
     box-shadow: none;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -142,18 +142,18 @@
 @media (max-width: 760px) {
   .admin-app .admin-backdrop {
     display: block; position: fixed; inset: 0; z-index: 79;
-    border: 0; border-radius: 0; background: var(--site-surface);
+    border: 0; border-radius: 0; background: #071d25a6;
   }
   .admin-app .admin-sidebar { visibility: hidden; }
   .admin-app .admin-sidebar.open {
     visibility: visible; inset: 0 auto 0 0; z-index: 80;
     width: min(300px, calc(100vw - 52px)); height: 100dvh;
     border-radius: 0 20px 20px 0; overflow-y: auto; overscroll-behavior: contain;
-    background: var(--site-surface); padding-top: 64px;
+    background: #f0f8f3; padding-top: 64px;
   }
   .admin-app .admin-drawer-close {
     display: grid; place-items: center; position: absolute; top: 12px; right: 12px;
-    width: 44px; height: 44px; border: 0; border-radius: 10px; background: var(--site-surface); color: #20422e;
+    width: 44px; height: 44px; border: 0; border-radius: 10px; background: #dcece1; color: #174b37;
   }
   .admin-app .admin-topbar > .mobile-toggle { width: 44px; height: 44px; }
   .admin-app :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) { font-size: 16px; }
@@ -166,7 +166,7 @@
 @media (max-width: 650px) {
   .member-backdrop {
     display: block; position: fixed; inset: 0; z-index: 59;
-    border: 0; border-radius: 0; background: var(--site-surface);
+    border: 0; border-radius: 0; background: #071d25a6;
   }
   .member-sidebar.is-open {
     inset: 0 auto 0 0; z-index: 60;
@@ -175,7 +175,7 @@
   }
   .member-drawer-close {
     display: grid; place-items: center; position: absolute; top: 12px; right: 12px;
-    width: 44px; height: 44px; border: 1px solid #ffffff40; border-radius: 10px; background: var(--site-surface); color: white;
+    width: 44px; height: 44px; border: 1px solid #ffffff40; border-radius: 10px; background: #ffffff12; color: white;
   }
   .member-menu { width: 44px; height: 44px; }
   .member-sidebar nav :is(button, a) { min-height: 48px; font-size: 15px; }

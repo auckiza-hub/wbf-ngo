@@ -3,64 +3,70 @@
   --brand-brown: #387b54;
   --brand-ochre: #50a573;
   --brand-sand: #7dc69b;
-  --brand-action: #367952;
-  --brand-deep: #2b5c3f;
-  --brand-soft: #daf2e4;
-  --forest: #2b5b3f;
-  --forest-dark: #244a34;
+  --brand-action: #26773c;
+  --brand-deep: #1b6837;
+  --brand-soft: #edf5e4;
+  --forest: #235c36;
+  --forest-dark: #174a2b;
   --terra: var(--brand-action);
-  --terra-dark: #285c3e;
+  --terra-dark: #1c5e2f;
 }
 .glass-site,
 .admin-app {
-  --forest: #2b5b3f;
-  --forest-dark: #244a34;
+  --forest: #235c36;
+  --forest-dark: #174a2b;
   --terra: var(--brand-action);
-  --terra-dark: #285c3e;
+  --terra-dark: #1c5e2f;
   --portal-green: var(--brand-brown);
   --sage: var(--brand-soft);
-  --line: #d2e5da;
-  --glass-shadow: 0 14px 38px #36795212, inset 0 1px 0 #fff;
-  background: var(--site-surface);
+  --line: #d6e5d2;
+  --glass-shadow: 0 14px 38px #26773c12, inset 0 1px 0 #fff;
+  background: linear-gradient(
+    125deg,
+    #e2efe3,
+    #f6f9ef 36%,
+    #eaf3dd 70%,
+    #edf5e9
+  );
 }
 .glass-site .wbf-masthead {
-  --nav-glass: rgba(91, 62, 40, 0.9);
-  --nav-edge: #bfead140;
+  --nav-glass: rgba(27, 104, 55, 0.9);
+  --nav-edge: #d9efba40;
 }
 .glass-site .portal-utility {
-  background: var(--site-surface);
+  background: #174a2b66;
 }
 .glass-site .masthead-donate {
-  background-color: var(--site-surface-base);
-  border-color: #aedfc280;
+  background-color: #74a62226;
+  border-color: #cde5a880;
 }
 .glass-site .masthead-search:focus-within {
-  border-color: #bae6cc;
-  box-shadow: 0 0 0 3px #7dc69b29;
+  border-color: #d6ebb5;
+  box-shadow: 0 0 0 3px #8dc23e29;
 }
 .glass-site .masthead-nav-label > button[aria-expanded="true"],
 .glass-site
   .masthead-dropdown
   > a:is(:hover, :focus-visible, [aria-current="page"]) {
-  background-color: var(--site-surface-base);
+  background-color: #a9cf701c;
 }
 .glass-site :is(.button, .banner-primary):not(.light):not(.secondary) {
-  background: var(--site-surface);
+  background: var(--brand-action);
   border-color: var(--brand-action);
   color: #fff;
 }
 .glass-site :is(.button, .banner-primary):not(.light):not(.secondary):hover {
-  background: var(--site-surface);
-  border-color: #285c3e;
+  background: #1c5e2f;
+  border-color: #1c5e2f;
 }
 .glass-site :is(.button.light, .button.secondary) {
-  color: #2b5b3f;
+  color: #235c36;
 }
 .glass-site :is(.text-link, .portal-all-link) {
   color: var(--brand-action);
 }
 .glass-site :is(.text-link, .portal-all-link):hover {
-  color: #285c3e;
+  color: #1c5e2f;
 }
 .glass-site #main-content :is(.eyebrow, .community-callout-eyebrow),
 .glass-site .work-focus-heading h2 em,
@@ -69,62 +75,62 @@
 }
 .glass-site :is(.program-card, .work-focus-card) {
   --card-accent: var(--brand-action);
-  --card-tint: #dcefe4;
-  --card-outline: #b6d9c5;
+  --card-tint: #e7f1da;
+  --card-outline: #c8ddb2;
 }
 .glass-site .portal-hero-copy {
-  background: var(--site-surface);
-  border-color: #bee3cd52;
+  background: #1b68378c;
+  border-color: #d4e8b952;
 }
 .glass-site .portal-hero-shade {
   background: linear-gradient(
     90deg,
-    #ffffffe0,
-    #ffffff7d 42%,
-    #ffffff12 70%,
+    #174a2be0,
+    #235c367d 42%,
+    #2f8b5f12 70%,
     transparent
   );
 }
 .glass-site .portal-hero-stage {
-  background: var(--site-surface);
+  background: var(--brand-deep);
 }
 .glass-site .portal-photo-note {
-  background: var(--site-surface);
+  background: #1b6837bd;
 }
 .glass-site :is(.portal-pathfinder, .community-callout-action) {
-  background: var(--site-surface);
-  border-color: #8ac0a066;
+  background: linear-gradient(130deg, #26773cef, #1b6837f2);
+  border-color: #a5cf7b66;
 }
 .glass-site .portal-account-band {
-  background: var(--site-surface);
-  border-color: #8ac0a066;
+  background: linear-gradient(115deg, #26773c, #226d36 65%, #347a39);
+  border-color: #a5cf7b66;
 }
 .glass-site .portal-discovery {
-  background: var(--site-surface);
+  background: #deedce6b;
 }
 .glass-site .community-callout {
-  background: var(--site-surface);
+  background: linear-gradient(115deg, #e3efda, #f4f8ed 52%, #e1efe1);
 }
 .glass-site .community-callout-action > .button {
-  background: var(--site-surface);
-  border-color: #c0e4cf;
-  color: #2b5b3f;
+  background: #e9f3d8;
+  border-color: #d6e8bc;
+  color: #235c36;
 }
 .glass-site .community-callout-action > .button:hover {
-  background: var(--site-surface);
+  background: #f3fae9;
 }
 .glass-site
   #main-content
   :is(.portal-hero-copy, .portal-pathfinder, .portal-account-band)
   .eyebrow,
 .glass-site #main-content .community-callout-kicker {
-  color: #bae6cc;
+  color: #d6ebb5;
 }
 .glass-site .work-hero-shade {
-  background: linear-gradient(90deg, #ffffffe6, #ffffff80 48%, #ffffff08);
+  background: linear-gradient(90deg, #174a2be6, #1b683780 48%, #26773c08);
 }
 .glass-site .our-story-panel {
-  background: var(--site-surface);
+  background: linear-gradient(90deg, #174a2bd9, #26773c0d);
 }
 .glass-site
   :is(
@@ -133,41 +139,41 @@
     .our-story-content h1 em,
     .our-story-eyebrow
   ) {
-  color: #bae6cc;
+  color: #d6ebb5;
 }
 .glass-site .page-hero:not(.with-image),
 .glass-site .profile-banner {
-  background: var(--site-surface);
+  background: #e4efdcc9;
 }
 .glass-site .page-hero.with-image {
-  background: var(--site-surface);
+  background: #1b6837;
 }
 .glass-site .forest-footer {
-  background: var(--site-surface);
+  background: linear-gradient(120deg, #235c36f5, #26773cf5);
 }
 .glass-site .footer-newsletter {
-  background-color: var(--site-surface-base);
+  background-color: #ffffff0d;
 }
 .glass-site :is(a, button, select, input, textarea):focus-visible {
-  outline-color: var(--brand-ochre);
+  outline-color: var(--brand-leaf);
 }
 .glass-site .wbf-masthead :is(a, button):focus-visible {
-  outline-color: #bae6cc;
+  outline-color: #d6ebb5;
 }
 .glass-site .community-callout-action a:focus-visible {
-  outline-color: #bae6cc;
+  outline-color: #d6ebb5;
 }
 .admin-app .admin-sidebar {
-  background: var(--site-surface);
+  background: linear-gradient(155deg, #235c36f5, #26773cf5);
 }
 @media (max-width: 600px) {
   .glass-site .portal-hero-copy {
-    background: var(--site-surface);
+    background: #1b6837e0;
   }
   .glass-site .work-hero-shade {
     background:
-      linear-gradient(90deg, #ffffffec, #ffffff99),
-      linear-gradient(0deg, #ffffffde, transparent 85%);
+      linear-gradient(90deg, #174a2bec, #1b683799),
+      linear-gradient(0deg, #174a2bde, transparent 85%);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -175,10 +181,10 @@
   .glass-site .masthead-nav,
   .glass-site .masthead-dropdown,
   .glass-site .masthead-nav-item > .masthead-dropdown {
-    background: var(--site-surface);
+    background: var(--brand-deep);
   }
   .glass-site .portal-hero-copy {
-    background: var(--site-surface);
+    background: var(--brand-deep);
   }
 }
 @supports not (
@@ -188,7 +194,7 @@
   .glass-site .masthead-nav,
   .glass-site .masthead-dropdown,
   .glass-site .masthead-nav-item > .masthead-dropdown {
-    background: var(--site-surface);
+    background: var(--brand-deep);
   }
 }
 .glass-site #main-content .community-callout .eyebrow,
@@ -199,5 +205,5 @@
   #main-content
   :is(.page-hero.with-image, .auth-story, .cta-inner, .approach-copy)
   .eyebrow {
-  color: #bae6cc;
+  color: #d6ebb5;
 }

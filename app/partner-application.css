@@ -1,8 +1,9 @@
 .partner-application-page {
   background:
-    var(--site-surface);
+    radial-gradient(ellipse at 3% 40%, #fafffb 10%, transparent 60%),
+    linear-gradient(125deg, #f0f9f2, #e1f0e4);
   padding: 28px 28px 40px;
-  color: #15271c;
+  color: #102c25;
 }
 .partner-application-page.pa-embedded {
   padding: 48px 24px 72px;
@@ -33,7 +34,7 @@
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.3em;
-  color: #286140;
+  color: #14752a;
   margin: 0 0 15px;
 }
 .glass-site #main-content .pa-story h1 {
@@ -41,15 +42,15 @@
   line-height: 1.08;
   font-weight: 780;
   letter-spacing: -0.045em;
-  color: #0a140e;
+  color: #071417;
   margin: 0 0 17px;
 }
 .pa-story h1 span {
   display: block;
-  color: #286341;
+  color: #16752c;
 }
 .glass-site #main-content .pa-intro {
-  color: #41604e;
+  color: #46535b;
   font-size: 16px;
   line-height: 1.55;
   margin: 0;
@@ -65,8 +66,8 @@
 .pa-values > div > span {
   display: grid;
   place-items: center;
-  background: var(--site-surface);
-  color: #265e3d;
+  background: #e0f2df;
+  color: #11732a;
   width: 46px;
   height: 46px;
   border-radius: 50%;
@@ -76,7 +77,7 @@
   font-size: 12px;
   line-height: 1.4;
   margin: 0;
-  color: #15271c;
+  color: #102c25;
 }
 .pa-collage {
   height: 410px;
@@ -90,7 +91,7 @@
   height: 240px;
   right: 0;
   top: 0;
-  color: #c9e5d5;
+  color: #c6e8c7;
   stroke-width: 0.5;
   z-index: -1;
   opacity: 0.7;
@@ -104,7 +105,7 @@
   object-fit: cover;
   border-radius: 12% 65% 30% 34% / 10% 32% 34% 55%;
   transform: rotate(3deg);
-  border: 4px solid #f2f9f5;
+  border: 4px solid #f2faf1;
 }
 .pa-children {
   position: absolute;
@@ -114,7 +115,7 @@
   height: 265px;
   object-fit: cover;
   border-radius: 50% 50% 12% 30%;
-  border: 5px solid #f2f9f5;
+  border: 5px solid #f4faf1;
 }
 .glass-site #main-content .pa-collage blockquote {
   position: absolute;
@@ -123,17 +124,17 @@
   width: 66%;
   border: 1px solid #fff;
   border-radius: 28px 55px 55px 25px;
-  background: var(--site-surface);
-  color: #1a2820;
+  background: linear-gradient(120deg, #ffffffed, #dff0dbf5);
+  color: #162c25;
   padding: 24px 20px 20px;
   font:
     italic 20px/1.25 var(--sans);
-  box-shadow: 0 12px 28px #38694c09;
+  box-shadow: 0 12px 28px #2b764309;
   margin: 0;
 }
 .pa-collage blockquote > span {
   display: block;
-  color: #3d7f59;
+  color: #2b9138;
   font:
     700 38px/0.5 var(--sans);
   margin-bottom: 9px;
@@ -144,7 +145,7 @@
   height: 32px;
   right: 20px;
   top: 28px;
-  color: #478c64;
+  color: #4b9e35;
 }
 .pa-principles {
   display: grid;
@@ -157,28 +158,28 @@
   display: flex;
   align-items: center;
   flex-direction: column;
-  background: var(--site-surface);
+  background: #ffffffd4;
   border: 1px solid #fff;
   border-radius: 22px;
   padding: 15px 6px;
 }
 .pa-principles svg {
-  color: #2e724a;
+  color: #1a862c;
 }
 .pa-principles strong {
   font-size: 21px;
-  color: #1b412b;
+  color: #0b513d;
   line-height: 1.5;
 }
 .pa-principles span {
   font-size: 11px;
-  color: #486b57;
+  color: #53605e;
 }
 .pa-form-card {
   min-width: 0;
-  background: var(--site-surface);
+  background: #ffffffb8;
   border: 1px solid #fff;
-  box-shadow: 0 15px 50px #35674a09;
+  box-shadow: 0 15px 50px #28743c09;
   border-radius: 22px;
   padding: 14px;
   scroll-margin-top: calc(var(--site-header-height, 220px) + 15px) !important;
@@ -189,7 +190,7 @@
   align-items: center;
   gap: 22px;
   padding: 24px;
-  background: var(--site-surface);
+  background: linear-gradient(110deg, #004e29, #0d6426);
   color: #fff;
   border-radius: 12px;
   overflow: hidden;
@@ -215,7 +216,7 @@
   width: 76px;
   height: 76px;
   flex: 0 0 76px;
-  background: var(--site-surface);
+  background: #ffffff14;
   border: 1px solid #ffffff29;
 }
 .glass-site #main-content .pa-banner p {
@@ -247,8 +248,8 @@
   opacity: 0.7;
 }
 .pa-section {
-  background: var(--site-surface);
-  border: 1px solid #e7f1eb;
+  background: #ffffff73;
+  border: 1px solid #e9efeb;
   border-radius: 14px;
   padding: 13px;
   margin-top: 12px;
@@ -268,19 +269,19 @@
   border-radius: 50%;
   color: #fff;
   font-size: 14px;
-  background: var(--site-surface);
+  background: linear-gradient(130deg, #48a643, #087424);
 }
 .glass-site #main-content .pa-section h2 {
   font-size: 17px;
   line-height: 1.3;
   margin: 0 0 2px;
   letter-spacing: -0.025em;
-  color: #1a412a;
+  color: #0a513d;
   font-weight: 750;
 }
 .glass-site #main-content .pa-section-heading p {
   font-size: 12px;
-  color: #5f8c72;
+  color: #6c767f;
   line-height: 1.4;
   margin: 0;
 }
@@ -297,7 +298,7 @@
   font-size: 12px;
   font-weight: 600;
   line-height: 1.5;
-  color: #1c2c23;
+  color: #182a30;
 }
 .pa-choices legend {
   margin-bottom: 7px;
@@ -324,13 +325,13 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  border: 1px solid #dbebe2;
+  border: 1px solid #e0e6e3;
   border-radius: 7px;
   padding: 9px 10px;
   min-height: 36px;
   cursor: pointer;
-  background: var(--site-surface);
-  color: #486b57;
+  background: linear-gradient(120deg, #fff, #fafcfb);
+  color: #53605e;
   transition:
     background 0.15s,
     border-color 0.15s;
@@ -345,7 +346,7 @@
   margin: 0;
 }
 .pa-option > svg {
-  color: #1e4a30;
+  color: #086040;
   flex-shrink: 0;
   width: 15px;
   height: 15px;
@@ -363,17 +364,17 @@
   font-size: 10px;
 }
 .pa-option:has(input:checked) {
-  border-color: #8cba9f;
-  background: var(--site-surface);
-  color: #183a26;
+  border-color: #80c68a;
+  background: #eafaeb;
+  color: #064c2b;
 }
 .pa-option:has(input:focus-visible) {
-  outline: 2px solid #2f6746;
+  outline: 2px solid #207635;
   outline-offset: 3px;
 }
 .pa-option:hover {
-  border-color: #8fc0a3;
-  background: var(--site-surface);
+  border-color: #90bf9b;
+  background: #f3faf3;
 }
 .pa-field-grid {
   display: grid;
@@ -385,10 +386,10 @@
 .glass-site .pa-message textarea {
   display: block;
   margin-top: 5px;
-  border: 1px solid #d9e9e0;
+  border: 1px solid #dde5e0;
   border-radius: 7px;
-  background: var(--site-surface);
-  color: #1e3628;
+  background: #ffffffa6;
+  color: #173d2d;
   width: 100%;
   min-width: 0;
   padding: 9px 12px;
@@ -403,11 +404,11 @@
 }
 .pa-field-grid input::placeholder,
 .pa-message textarea::placeholder {
-  color: #79a38b;
+  color: #89938f;
   opacity: 1;
 }
 .pa-section :is(input, textarea, button, a):focus-visible {
-  outline: 2px solid #2f6746;
+  outline: 2px solid #207635;
   outline-offset: 3px;
 }
 .pa-details-grid {
@@ -433,7 +434,7 @@
   right: 8px;
   bottom: 7px;
   font-size: 9px;
-  color: #68987c;
+  color: #7a8680;
   font-weight: 400;
 }
 .pa-upload {
@@ -447,9 +448,9 @@
   margin-top: 5px;
   padding: 9px;
   border-radius: 8px;
-  border: 1px dashed #9cc8ae;
-  background: var(--site-surface);
-  color: #204d33;
+  border: 1px dashed #9acaa3;
+  background: #edf7ef;
+  color: #0b6240;
   cursor: pointer;
 }
 .pa-upload input {
@@ -461,26 +462,26 @@
   cursor: pointer;
 }
 .pa-upload > span {
-  color: #517660;
+  color: #5c6b66;
   font-size: 10px;
   text-align: center;
 }
 .pa-upload strong {
-  color: #255a3b;
+  color: #146b32;
   font-weight: 500;
 }
 .pa-upload small {
   font-size: 9px;
-  color: #578169;
+  color: #62766c;
   text-align: center;
 }
 .pa-upload:focus-within {
-  outline: 2px solid #2f6746;
+  outline: 2px solid #207635;
   outline-offset: 3px;
 }
 .pa-upload.is-dragging {
-  background: var(--site-surface);
-  border-color: #2b6945;
+  background: #d5efda;
+  border-color: #197b36;
 }
 .pa-file-list {
   list-style: none;
@@ -502,7 +503,7 @@
   display: grid;
   place-items: center;
   background: transparent;
-  color: #2f533e;
+  color: #265c3f;
   border: 0;
   cursor: pointer;
   padding: 5px;
@@ -512,7 +513,7 @@
   align-items: start;
   gap: 8px;
   font-size: 10px;
-  color: #4b6d59;
+  color: #56625d;
   margin: 14px 0 12px;
   line-height: 1.5;
 }
@@ -524,7 +525,7 @@
   accent-color: #31734d;
 }
 .pa-consent a {
-  color: #235739;
+  color: #0d6d2a;
   text-decoration: underline;
 }
 .pa-form-actions {
@@ -539,7 +540,7 @@
   justify-content: center;
   gap: 9px;
   border-radius: 8px;
-  border: 1px solid #c0dbcb;
+  border: 1px solid #c7d4cb;
   background: transparent;
   padding: 12px 18px;
   font-size: 10px;
@@ -549,8 +550,8 @@
 }
 .pa-form-actions button[type="submit"] {
   width: 45%;
-  background: var(--site-surface);
-  border-color: #336d4b;
+  background: linear-gradient(115deg, #318f37, #13752a);
+  border-color: #247c30;
   color: #fff;
   font-size: 12px;
 }
@@ -564,14 +565,14 @@
   margin: 10px 0;
   padding: 10px;
   border-radius: 6px;
-  background: var(--site-surface);
+  background: #fff0ed;
   color: #982929;
   font-size: 12px;
 }
 .pa-success {
   text-align: center;
   padding: 64px 25px;
-  color: #204d33;
+  color: #145932;
   outline: none;
 }
 .pa-success svg {

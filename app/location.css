@@ -9,7 +9,7 @@
   max-width: 210px;
   border: 1px solid #ffffff50;
   border-radius: 16px;
-  background: var(--site-surface);
+  background: #ffffff0b;
   color: var(--nav-ink);
   text-align: left;
   cursor: pointer;
@@ -27,7 +27,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #dcebe2;
+  color: #deebdc;
 }
 .glass-site .masthead-location strong {
   display: block;
@@ -44,10 +44,10 @@
 }
 .glass-site
   .masthead-location:is(:hover, :focus-visible, [aria-expanded="true"]) {
-  background: var(--site-surface);
+  background: #ffffff24;
   box-shadow:
     inset 0 1px 0 #ffffff40,
-    0 5px 18px #15291d26;
+    0 5px 18px #102e2326;
 }
 @media (min-width: 901px) {
   .glass-site .masthead-bar {
@@ -212,10 +212,10 @@
   padding: 32px 40px 24px;
   border: 1px solid #ffffffc9;
   border-radius: 28px;
-  background: var(--site-surface);
-  color: #2a4334;
+  background: linear-gradient(140deg, #fffffffa, #f1f7edf5);
+  color: #234a36;
   box-shadow:
-    0 30px 100px #0f201640,
+    0 30px 100px #0a251c40,
     inset 0 1px 0 #fff;
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -226,7 +226,7 @@
   text-align: left;
 }
 .location-dialog::backdrop {
-  background: #10211799;
+  background: #0b261b99;
   backdrop-filter: blur(7px);
   -webkit-backdrop-filter: blur(7px);
 }
@@ -244,7 +244,7 @@
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.12em;
-  color: #4d715c;
+  color: #53744a;
 }
 .location-close {
   display: grid;
@@ -252,14 +252,14 @@
   flex-shrink: 0;
   width: 44px;
   height: 44px;
-  border: 1px solid #cee3d7;
+  border: 1px solid #d5dfd2;
   border-radius: 50%;
-  background: var(--site-surface);
-  color: #2f4b3b;
+  background: #fff8;
+  color: #27533d;
   cursor: pointer;
 }
 .location-close:hover {
-  background: var(--site-surface);
+  background: #e2eddd;
 }
 .location-dialog h2 {
   font-family: var(--heading-font);
@@ -273,7 +273,7 @@
   margin: 0;
 }
 #city-picker-description {
-  color: #577f68;
+  color: #647264;
   font-size: 15px;
   margin-bottom: 28px;
 }
@@ -283,14 +283,14 @@
   gap: 12px;
   padding: 8px 8px 8px 18px;
   margin-bottom: 28px;
-  border: 1px solid #b3d5c1;
+  border: 1px solid #bfceba;
   border-radius: 16px;
-  background: var(--site-surface);
-  box-shadow: 0 5px 20px #2f473910;
+  background: #ffffffc9;
+  box-shadow: 0 5px 20px #294d3710;
 }
 .location-search:focus-within {
-  border-color: #416b52;
-  box-shadow: 0 0 0 3px #416b5218;
+  border-color: #36764d;
+  box-shadow: 0 0 0 3px #36764d18;
 }
 .glass-site .location-dialog .location-search input {
   min-width: 0;
@@ -304,10 +304,10 @@
   background: transparent;
   font: inherit;
   font-size: 17px;
-  color: #273d30;
+  color: #214331;
 }
 .location-dialog input::placeholder {
-  color: #639277;
+  color: #778273;
   opacity: 1;
 }
 .location-search > svg {
@@ -321,9 +321,9 @@
   gap: 8px;
   min-height: 46px;
   padding: 11px 26px;
-  border: 1px solid #325a43;
+  border: 1px solid #27653c;
   border-radius: 11px;
-  background: var(--site-surface);
+  background: #2c7045;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -331,13 +331,13 @@
 }
 .location-search-submit:hover,
 .location-save:hover {
-  background: var(--site-surface);
+  background: #205a35;
 }
 .location-clear {
   display: grid;
   place-items: center;
   background: transparent;
-  color: #578068;
+  color: #627661;
   border: 0;
   padding: 8px;
   cursor: pointer;
@@ -357,7 +357,7 @@
   margin: 0;
 }
 .location-list-heading > span {
-  color: #618f74;
+  color: #75816f;
   font-size: 12px;
 }
 .location-cities {
@@ -372,10 +372,10 @@
   align-items: center;
   padding: 15px 8px 13px;
   min-width: 0;
-  border: 1px solid #cde3d6;
+  border: 1px solid #d5e0d0;
   border-radius: 16px;
-  background: var(--site-surface);
-  color: #3d5a49;
+  background: #ffffffb3;
+  color: #376043;
   font: inherit;
   cursor: pointer;
   text-align: center;
@@ -385,14 +385,14 @@
     box-shadow 160ms ease;
 }
 .location-city:hover {
-  background: var(--site-surface);
-  border-color: #83ab94;
-  box-shadow: 0 5px 16px #2c463710;
+  background: #eaf3e5;
+  border-color: #90ae80;
+  box-shadow: 0 5px 16px #254d3610;
 }
 .location-city[aria-pressed="true"] {
-  background: var(--site-surface);
-  border-color: #4c6f5b;
-  box-shadow: inset 0 0 0 1px #4c6f5b;
+  background: #e5f0dd;
+  border-color: #497843;
+  box-shadow: inset 0 0 0 1px #497843;
 }
 .location-landmark {
   display: grid;
@@ -400,7 +400,7 @@
   width: 100%;
   height: 80px;
   margin-bottom: 12px;
-  color: #577f68;
+  color: #6d8650;
 }
 .location-landmark svg {
   width: 90px;
@@ -413,14 +413,14 @@
   overflow-wrap: anywhere;
 }
 .location-city small {
-  color: #608d73;
+  color: #74806d;
   font-size: 10px;
 }
 .location-selected-check {
   position: absolute;
   top: 9px;
   right: 9px;
-  color: #38644a;
+  color: #2c7045;
 }
 .location-cities.is-list {
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -444,14 +444,14 @@
   border: 0;
   border-radius: 12px;
   background: transparent;
-  color: #395d48;
+  color: #2f6742;
   font: inherit;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
 .location-view-all:hover {
-  background: var(--site-surface);
+  background: #e5efde;
 }
 .location-view-all .is-expanded {
   transform: rotate(180deg);
@@ -459,7 +459,7 @@
 .location-empty {
   padding: 28px 20px;
   text-align: center;
-  background: var(--site-surface);
+  background: #edf3e8;
   border-radius: 16px;
 }
 .location-empty > svg {
@@ -469,16 +469,16 @@
   margin-bottom: 8px;
 }
 .location-dialog a {
-  color: #335a43;
+  color: #28643d;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .location-detail {
   margin-top: 20px;
   padding: 20px;
-  border: 1px solid #bedaca;
+  border: 1px solid #ccdcbc;
   border-radius: 18px;
-  background: var(--site-surface);
+  background: #eaf2e3;
 }
 .location-detail-heading {
   display: flex;
@@ -491,7 +491,7 @@
   font-size: 9px;
   font-weight: 750;
   letter-spacing: 0.1em;
-  color: #547c65;
+  color: #647c54;
 }
 .location-detail-heading h3 {
   font-size: 23px;
@@ -537,33 +537,33 @@
   justify-content: space-between;
   gap: 12px;
   padding: 10px 12px;
-  border: 1px solid #d2e5da;
+  border: 1px solid #dae5d2;
   border-radius: 10px;
-  background: var(--site-surface);
+  background: #ffffffa3;
   text-decoration: none;
   font-size: 13px;
   font-weight: 650;
 }
 .location-activities > a:hover {
-  background: var(--site-surface);
+  background: #fff;
 }
 .location-activities small {
   display: block;
   font-weight: 500;
   font-size: 11px;
-  color: #5f8c72;
+  color: #708368;
 }
 .location-activities svg {
   flex-shrink: 0;
 }
 .location-dialog .location-note {
   font-size: 11px;
-  color: #649277;
+  color: #788472;
   text-align: center;
   margin-top: 24px;
 }
 .location-dialog :is(a, button):focus-visible {
-  outline: 3px solid #558b6c;
+  outline: 3px solid #6b9947;
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -660,12 +660,12 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .location-dialog {
-    background: var(--site-surface);
+    background: #f7faf3;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
   .location-dialog::backdrop {
-    background: #16241ce6;
+    background: #13271fe6;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -680,14 +680,14 @@
   min-height: 42px;
   padding: 5px 24px;
   border-bottom: 1px solid #ffffff1f;
-  background: var(--site-surface);
-  color: #f0f7f3;
+  background: #101311;
+  color: #f3f5f2;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.04em;
 }
 .glass-site .masthead-topline > span {
-  color: #f0f7f3;
+  color: #f3f5f2;
   font-size: clamp(12px, 1.2vw, 16px);
   font-weight: 750;
   line-height: 1.4;
@@ -703,8 +703,8 @@
   gap: 8px;
   border-radius: 10px;
   border-color: #ffffff40;
-  background: var(--site-surface);
-  color: #f0f7f3;
+  background: #252b27;
+  color: #f3f5f2;
   box-shadow: inset 0 1px 0 #ffffff0a;
 }
 .glass-site .masthead-topline .masthead-location > span {
@@ -715,7 +715,7 @@
 .glass-site .masthead-topline .masthead-location small {
   font-size: 13px;
   font-weight: 650;
-  color: #cce2d5;
+  color: #d2dcd4;
   letter-spacing: 0;
   text-transform: none;
 }
@@ -732,22 +732,22 @@
 .glass-site
   .masthead-topline
   .masthead-location:is(:hover, :focus-visible, [aria-expanded="true"]) {
-  background: var(--site-surface);
+  background: #343e37;
   border-color: #ffffff73;
   box-shadow: inset 0 1px 0 #ffffff14;
 }
 .glass-site .masthead-topline .masthead-location:focus-visible {
-  outline: 2px solid #c0e4cf;
+  outline: 2px solid #cce8bc;
   outline-offset: 3px;
 }
 .glass-site .masthead-actions > .header-register {
-  color: #1f422e;
-  background: var(--site-surface);
-  border-color: #daefe3;
+  color: #164b31;
+  background: #e3f2d7;
+  border-color: #e3f2d7;
 }
 .glass-site .masthead-actions > .header-register:is(:hover, :focus-visible) {
-  color: #183323;
-  background: var(--site-surface);
+  color: #103b27;
+  background: #f0f9e9;
 }
 @media (max-width: 900px) {
   .glass-site .masthead-topline {

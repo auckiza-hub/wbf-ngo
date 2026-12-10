@@ -1,13 +1,13 @@
 .glass-site:is(.is-approach, .is-team)
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: var(--site-surface);
+  background: linear-gradient(120deg, #174a2b, #286646);
 }
 
 :is(.approach-banner, .team-banner) {
   position: relative;
   overflow: hidden;
-  background: var(--site-surface);
+  background: #0b3824;
 }
 
 :is(.approach-banner, .team-banner) > img {
@@ -33,7 +33,7 @@
 
 :is(.approach-intro, .team-intro) {
   padding-block: 28px 36px;
-  border-bottom: 1px solid #2b5b3f26;
+  border-bottom: 1px solid #235c3626;
 }
 
 :is(.approach-intro, .team-intro) .breadcrumbs {
@@ -41,7 +41,7 @@
   flex-wrap: wrap;
   gap: 10px;
   margin: 0 0 20px;
-  color: #456552;
+  color: #466451;
   font-size: 13px;
 }
 
@@ -65,7 +65,7 @@
 .glass-site #main-content :is(.approach-intro-copy, .team-intro-copy) p {
   margin: 0;
   max-width: 360px;
-  color: #456552;
+  color: #466451;
   line-height: 1.6;
 }
 

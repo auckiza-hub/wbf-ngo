@@ -13,7 +13,7 @@ body {
 .admin-app {
   font-family: var(--sans);
   font-weight: 500;
-  --muted: #4e725d;
+  --muted: #58685e;
 }
 .glass-site #main-content :is(h1, h2, h3, h4),
 .admin-app #main-content :is(h1, h2, h3, h4),
@@ -237,7 +237,7 @@ body {
 /* A brighter invitation, shared across the homepage and information pages. */
 .glass-site .community-callout {
   padding: 60px 0;
-  background: var(--site-surface);
+  background: linear-gradient(115deg, #e6eee5, #f6f4eb 52%, #e6efea);
   border-block: 1px solid #fff9;
 }
 .glass-site .community-callout-card {
@@ -248,11 +248,11 @@ body {
   padding: 14px;
   border: 1px solid #ffffffef;
   border-radius: 28px;
-  background: var(--site-surface);
+  background: #ffffffa6;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow:
-    0 20px 50px #2a453510,
+    0 20px 50px #234c3310,
     inset 0 1px 0 white;
 }
 .glass-site .community-callout-copy {
@@ -261,7 +261,7 @@ body {
   min-width: 0;
 }
 .glass-site #main-content .community-callout .eyebrow {
-  color: #3b9862;
+  color: #98603b;
   font-size: 10px;
   line-height: 1.8;
   letter-spacing: 0.16em;
@@ -270,17 +270,17 @@ body {
 .glass-site #main-content .community-callout h2 {
   font-size: clamp(30px, 3.2vw, 46px);
   line-height: 1.17;
-  color: #253a2e;
+  color: #203f31;
   max-width: 620px;
   margin: 0 0 18px;
   letter-spacing: -0.045em;
 }
 .glass-site .community-callout h2 span {
-  color: #4e735d;
+  color: #4b765c;
 }
 .glass-site #main-content .community-callout-description {
   max-width: 510px;
-  color: #4b6f5a;
+  color: #52685b;
   font-size: 16px;
   line-height: 1.75;
   margin-bottom: 26px;
@@ -296,10 +296,10 @@ body {
   justify-content: space-between;
   gap: 18px;
   padding: 10px 13px;
-  border: 1px solid #d2e6da;
+  border: 1px solid #d6e2d7;
   border-radius: 10px;
-  background: var(--site-surface);
-  color: #3c5948;
+  background: #ffffff8a;
+  color: #3a5b47;
   font-size: 12px;
   font-weight: 650;
   min-height: 42px;
@@ -308,15 +308,15 @@ body {
     border-color 0.18s;
 }
 .glass-site .community-callout-paths a:hover {
-  background: var(--site-surface);
-  border-color: #86ad96;
+  background: #f0f6eb;
+  border-color: #8ca78e;
 }
 .glass-site .community-callout-action {
   padding: 32px 28px;
   border-radius: 20px;
-  background: var(--site-surface);
+  background: linear-gradient(140deg, #244f3c, #173c2e);
   border: 1px solid #ffffff5c;
-  color: #eef7f2;
+  color: #f5f8ed;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -326,11 +326,11 @@ body {
   font-size: 10px;
   font-weight: 650;
   letter-spacing: 0.15em;
-  color: #bedaca;
+  color: #cfddbb;
   margin: 0 0 16px;
 }
 .glass-site #main-content .community-callout-action h3 {
-  color: #f6fcf8;
+  color: #fffdf3;
   font-size: 27px;
   line-height: 1.25;
   margin: 0 0 12px;
@@ -339,7 +339,7 @@ body {
   #main-content
   .community-callout-action
   > p:not(.community-callout-kicker) {
-  color: #d2e5da;
+  color: #d8e3d4;
   font-size: 14px;
   line-height: 1.75;
   margin-bottom: 24px;
@@ -349,15 +349,15 @@ body {
   justify-content: space-between;
   padding: 14px 18px;
   min-height: 53px;
-  border: 1px solid #e3f6ea;
-  background: var(--site-surface);
-  color: #2b4435;
+  border: 1px solid #fff5d9;
+  background: #f3e9cf;
+  color: #244b36;
   font-size: 14px;
-  box-shadow: 0 6px 16px #14241b22;
+  box-shadow: 0 6px 16px #0f291522;
   border-radius: 11px;
 }
 .glass-site .community-callout-action > .button:hover {
-  background: var(--site-surface);
+  background: #fff5dd;
 }
 .glass-site .community-callout-contact {
   display: inline-flex;
@@ -365,13 +365,13 @@ body {
   justify-content: center;
   gap: 10px;
   font-size: 12px;
-  color: #d7e9df;
+  color: #e0e9d7;
   margin-top: 18px;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .glass-site .community-callout a:focus-visible {
-  outline: 3px solid #49ad73;
+  outline: 3px solid #ad7849;
   outline-offset: 4px;
 }
 @media (max-width: 1100px) {

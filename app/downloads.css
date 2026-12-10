@@ -36,7 +36,7 @@
   align-items: center;
   gap: 16px;
   padding: 20px 0;
-  border-top: 1px solid #d8e9df;
+  border-top: 1px solid #dce5df;
 }
 .admin-download-list > li > div:first-of-type {
   flex: 1;
@@ -49,7 +49,7 @@
 }
 .admin-download-list p {
   margin: 0 0 7px;
-  color: #578169;
+  color: #647469;
   font-size: 13px;
 }
 .admin-download-actions {
@@ -73,8 +73,8 @@
   }
 }
 .glass-site .header-downloads[aria-current="page"] {
-  background: var(--site-surface);
-  border-color: #bfe4ce;
+  background: #ffffff26;
+  border-color: #d3e9ba;
 }
 @media (min-width: 1400px) {
   .glass-site .masthead-bar {
@@ -96,14 +96,15 @@
   }
 }
 .downloads-page {
-  color: #1f3428;
-  background: var(--site-surface);
+  color: #193a2e;
+  background: #f5f8f3;
 }
 .downloads-intro {
   padding: 28px 0 48px;
   background:
-    var(--site-surface);
-  border-bottom: 1px solid #d4e7dc;
+    radial-gradient(ellipse at 90% 20%, #c9e5ce, transparent 50%),
+    linear-gradient(120deg, #edf5e6, #e3f0e6);
+  border-bottom: 1px solid #d7e5d6;
 }
 .downloads-intro nav {
   display: flex;
@@ -111,7 +112,7 @@
   gap: 12px;
   font-size: 12px;
   margin-bottom: 34px;
-  color: #4e735d;
+  color: #546d60;
 }
 .downloads-intro nav a {
   text-decoration: underline;
@@ -134,7 +135,7 @@
 }
 .downloads-intro-row p:not(.eyebrow) {
   max-width: 580px;
-  color: #4d705c;
+  color: #526b5d;
   font-size: 16px;
   line-height: 1.7;
 }
@@ -144,11 +145,11 @@
   width: 130px;
   height: 130px;
   flex-shrink: 0;
-  background: var(--site-surface);
+  background: #ffffff70;
   border: 1px solid white;
   border-radius: 34px;
-  color: #346649;
-  box-shadow: 0 14px 38px #3f5c4b0c;
+  color: #27734d;
+  box-shadow: 0 14px 38px #3863410c;
   transform: rotate(-6deg);
 }
 .downloads-library {
@@ -167,7 +168,7 @@
   letter-spacing: -0.03em;
 }
 .downloads-toolbar p {
-  color: #557c65;
+  color: #607167;
   font-size: 14px;
   margin: 0;
 }
@@ -176,8 +177,8 @@
   align-items: center;
   gap: 10px;
   padding: 0 15px;
-  background: var(--site-surface);
-  border: 1px solid #d1e5d9;
+  background: white;
+  border: 1px solid #d5e1d8;
   border-radius: 12px;
   width: min(100%, 340px);
   min-height: 48px;
@@ -190,10 +191,10 @@
   box-shadow: none;
   padding: 12px 0;
   border-radius: 0;
-  color: #1f3428;
+  color: #193a2e;
 }
 .downloads-search:focus-within {
-  outline: 2px solid #45785a;
+  outline: 2px solid #38855a;
   outline-offset: 2px;
 }
 .downloads-search input:focus {
@@ -212,28 +213,28 @@
   min-height: 44px;
   font-size: 13px;
   font-weight: 600;
-  color: #446451;
-  background: var(--site-surface);
-  border: 1px solid #d9eae0;
+  color: #476152;
+  background: white;
+  border: 1px solid #dde7dc;
   border-radius: 30px;
   cursor: pointer;
 }
 .downloads-filters button span {
   padding: 2px 6px;
   border-radius: 20px;
-  background: var(--site-surface);
-  color: #3a5646;
+  background: #edf4ea;
+  color: #345c43;
   font-size: 11px;
 }
 .downloads-filters button[aria-pressed="true"] {
   color: white;
-  background: var(--site-surface);
-  border-color: #2b4e3a;
+  background: #21583c;
+  border-color: #21583c;
 }
 .downloads-count {
   font-size: 12px;
   margin: 22px 0 14px;
-  color: #5b856c;
+  color: #68786e;
 }
 .downloads-grid {
   display: grid;
@@ -244,10 +245,10 @@
   display: flex;
   flex-direction: column;
   padding: 25px;
-  background: var(--site-surface);
-  border: 1px solid #dcece3;
+  background: #ffffffeb;
+  border: 1px solid #e0e9df;
   border-radius: 20px;
-  box-shadow: 0 5px 20px #2b433510;
+  box-shadow: 0 5px 20px #244a3110;
   min-width: 0;
 }
 .download-card-top {
@@ -262,19 +263,19 @@
   width: 52px;
   height: 56px;
   border-radius: 14px;
-  color: #406951;
-  background: var(--site-surface);
+  color: #35744d;
+  background: #edf5e9;
 }
 .download-type {
-  color: #4a6d59;
-  background: var(--site-surface);
+  color: #4e6959;
+  background: #f3f6f1;
   padding: 5px 9px;
   border-radius: 6px;
   font-size: 11px;
   font-weight: 700;
 }
 .download-category {
-  color: #527862;
+  color: #54765e;
   font-size: 11px;
   font-weight: 650;
   margin: 0 0 10px;
@@ -286,7 +287,7 @@
   overflow-wrap: anywhere;
 }
 .download-summary {
-  color: #59836a;
+  color: #66766a;
   font-size: 13px;
   line-height: 1.7;
   margin: 0 0 26px;
@@ -297,13 +298,13 @@
   gap: 12px 20px;
   margin-top: auto;
   padding-top: 16px;
-  border-top: 1px solid #e0eee6;
+  border-top: 1px solid #e6ece2;
 }
 .download-card-actions > a {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #325942;
+  color: #27633f;
   font-size: 14px;
   font-weight: 700;
   min-height: 44px;
@@ -312,19 +313,19 @@
   margin-left: auto;
 }
 .download-card-actions > a:hover {
-  color: #152a1e;
+  color: #102f1e;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .downloads-empty {
   text-align: center;
   padding: 55px 22px;
-  border: 1px dashed #c3ddce;
+  border: 1px dashed #c9d8c8;
   border-radius: 20px;
-  background: var(--site-surface);
+  background: #fff;
 }
 .downloads-empty > svg {
-  color: #629075;
+  color: #678b70;
   margin-bottom: 16px;
 }
 .downloads-empty h3 {
@@ -332,7 +333,7 @@
   font-size: 22px;
 }
 .downloads-empty p {
-  color: #59836a;
+  color: #65776a;
   max-width: 470px;
   margin: 0 auto 20px;
   font-size: 14px;
@@ -346,10 +347,10 @@
   gap: 8px;
   min-height: 44px;
   padding: 10px 17px;
-  border: 1px solid #c4decf;
+  border: 1px solid #c7dbc8;
   border-radius: 10px;
-  background: var(--site-surface);
-  color: #2c4c39;
+  background: white;
+  color: #23553b;
   font-size: 13px;
   font-weight: 650;
   cursor: pointer;
@@ -362,26 +363,26 @@
   padding: 26px;
   margin-top: 32px;
   border-radius: 18px;
-  background: var(--site-surface);
+  background: #e8f0e3;
 }
 .downloads-help h3 {
   font-size: 18px;
   margin: 0 0 8px;
 }
 .downloads-help p {
-  color: #4d715c;
+  color: #526c5a;
   font-size: 14px;
   margin: 0 0 10px;
 }
 .downloads-help small {
-  color: #557c65;
+  color: #5e7363;
   font-size: 11px;
 }
 .downloads-help > a {
   flex-shrink: 0;
 }
 .downloads-page :is(a, button):focus-visible {
-  outline: 2px solid #346a4a;
+  outline: 2px solid #26784a;
   outline-offset: 4px;
 }
 @media (max-width: 1000px) {

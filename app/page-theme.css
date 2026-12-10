@@ -12,7 +12,7 @@
   border: 0;
   border-radius: 0;
   overflow: hidden;
-  background: var(--site-surface);
+  background: #174a2b;
   color: #fff;
 }
 .glass-site.is-interior .page-hero > .page-hero-photo {
@@ -34,8 +34,8 @@
   z-index: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, #ffffff08 25%, #ffffff20 75%),
-    linear-gradient(0deg, #ffffff38, transparent 45%);
+    linear-gradient(90deg, #12371f08 25%, #12371f20 75%),
+    linear-gradient(0deg, #12371f38, transparent 45%);
 }
 .glass-site .page-hero-inner {
   position: relative;
@@ -58,15 +58,15 @@
   border: 1px solid #ffffff52;
   border-radius: 24px;
   color: #fff;
-  background: var(--site-surface);
+  background: linear-gradient(125deg, #ffffff0c, transparent 65%), #174a2bd9;
   box-shadow:
-    0 16px 46px #1b342526,
+    0 16px 46px #143b2226,
     inset 0 1px 0 #ffffff12;
   backdrop-filter: blur(16px) saturate(110%);
   -webkit-backdrop-filter: blur(16px) saturate(110%);
 }
 .glass-site .page-hero .breadcrumbs {
-  color: #d9eae0;
+  color: #deead9;
   font-size: 12px;
   line-height: 1.6;
   margin: 0 0 22px;
@@ -74,7 +74,7 @@
   gap: 8px;
 }
 .glass-site .page-hero .breadcrumbs a {
-  color: #e9f4ee;
+  color: #edf5e8;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -82,7 +82,7 @@
   overflow-wrap: anywhere;
 }
 .glass-site #main-content .page-hero .eyebrow {
-  color: #b2dec4;
+  color: #cde3ac;
   margin: 0 0 15px;
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -102,7 +102,7 @@
   font-size: clamp(30px, 3vw, 44px);
 }
 .glass-site #main-content .page-hero .hero-description {
-  color: #dbeae1;
+  color: #e0eadb;
   font-size: 16px;
   line-height: 1.75;
   margin: 0;
@@ -121,19 +121,19 @@
   padding: 6px 12px;
   border: 1px solid #ffffff30;
   border-radius: 999px;
-  background: var(--site-surface);
-  color: #dcebe2;
+  background: #ffffff10;
+  color: #e5edda;
   font-size: 12px;
   font-weight: 650;
 }
 .glass-site .page-hero .button.light {
-  background: var(--site-surface);
-  color: #2b5b3f;
+  background: #eef6e4;
+  color: #235c36;
   border-color: #ffffffb3;
   border-radius: 14px;
 }
 .glass-site .page-hero .button.light:hover {
-  background: var(--site-surface);
+  background: #fff;
 }
 .glass-site.is-interior
   :is(
@@ -147,9 +147,9 @@
   min-width: 0;
   border: 1px solid #ffffffdf;
   border-radius: 22px;
-  background: var(--site-surface);
+  background: linear-gradient(135deg, #ffffffd9, #f5f9f1b8);
   box-shadow:
-    0 12px 32px #2a453510,
+    0 12px 32px #234c3210,
     inset 0 1px 0 #ffffffd9;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -158,8 +158,8 @@
   padding: clamp(22px, 3vw, 38px);
   border: 1px solid #fff;
   border-radius: 24px;
-  background: var(--site-surface);
-  box-shadow: 0 12px 32px #2a453510;
+  background: #ffffffb8;
+  box-shadow: 0 12px 32px #234c3210;
 }
 .glass-site.is-interior .auth-section {
   display: block;
@@ -186,15 +186,15 @@
   margin: 12px 0 20px;
 }
 .glass-site.is-interior .account-sidebar {
-  background: var(--site-surface);
+  background: #ffffffb8;
   border: 1px solid #fff;
   border-radius: 22px;
-  box-shadow: 0 12px 32px #2a453510;
+  box-shadow: 0 12px 32px #234c3210;
 }
 .glass-site.is-interior
   #main-content
   :is(.button, input, select, textarea, summary):focus-visible {
-  outline: 3px solid #599271;
+  outline: 3px solid #74a249;
   outline-offset: 3px;
 }
 /* Small utility and recovery pages keep the same visual language. */
@@ -217,14 +217,14 @@
   padding: clamp(26px, 4vw, 48px);
   border: 1px solid #ffffff52;
   border-radius: 26px;
-  background: var(--site-surface);
+  background: #174a2be6;
   color: #fff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 20px 60px #1b342540;
+  box-shadow: 0 20px 60px #143b2240;
 }
 .error-page .error-panel :is(h1, p, a) {
-  color: #e7f4ec;
+  color: #eef6e5;
 }
 .error-page .error-panel h1 {
   font: 650 clamp(32px, 4vw, 48px)/1.16 var(--heading-font);
@@ -234,12 +234,12 @@
 .error-page .error-panel .button {
   display: inline-flex;
   margin-top: 24px;
-  background: var(--site-surface);
-  color: #2b5b3f;
+  background: #edf5e4;
+  color: #235c36;
   border-radius: 14px;
 }
 .error-page .error-panel .eyebrow {
-  color: #b2dec4;
+  color: #cde3ac;
 }
 .error-page .error-panel .brand {
   margin-bottom: 25px;
@@ -262,7 +262,7 @@
   }
   .glass-site.is-interior .page-hero-shade {
     height: 261px;
-    background: linear-gradient(0deg, #ffffff, transparent 28%);
+    background: linear-gradient(0deg, #174a2b, transparent 28%);
   }
   .glass-site .page-hero-inner {
     display: block;
@@ -284,7 +284,7 @@
   .glass-site .page-hero-copy {
     width: 100%;
     padding: 25px 22px;
-    background: var(--site-surface);
+    background: #174a2be6;
   }
   .glass-site #main-content .page-hero h1 {
     font-size: 34px;
@@ -322,19 +322,19 @@
 }
 .governance-card {
   padding: clamp(24px, 2.6vw, 36px);
-  border: 1px solid #d4e7dc;
+  border: 1px solid #d5e6dc;
   border-radius: 22px;
-  background: var(--site-surface);
+  background: linear-gradient(135deg, #fff, #eef6f1);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 12px 32px #1d362710;
+    0 12px 32px #163d2910;
   scroll-margin-top: max(0px, calc(var(--site-header-height) + 20px - 145px));
 }
 .governance-card:target {
-  border-color: #567f67;
+  border-color: #4b8a66;
   box-shadow:
-    0 0 0 3px #58826a20,
-    0 12px 32px #1d362710;
+    0 0 0 3px #51896e20,
+    0 12px 32px #163d2910;
 }
 .governance-number {
   display: inline-grid;
@@ -342,10 +342,10 @@
   width: 48px;
   height: 48px;
   margin-bottom: 22px;
-  border: 1px solid #d0e5d9;
+  border: 1px solid #cee7d8;
   border-radius: 14px;
-  background: var(--site-surface);
-  color: #2e533d;
+  background: #dff1e7;
+  color: #245d42;
   font-size: 16px;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -354,11 +354,11 @@
   margin: 0 0 14px;
   font-size: clamp(21px, 1.8vw, 26px);
   line-height: 1.3;
-  color: #264131;
+  color: #1f4835;
 }
 .governance-card p {
   margin: 0;
-  color: #476955;
+  color: #4d6357;
   font-size: 15px;
   line-height: 1.8;
 }
@@ -379,7 +379,7 @@
 @media (prefers-reduced-transparency: reduce) {
   .glass-site .page-hero-copy,
   .error-panel {
-    background: var(--site-surface);
+    background: #174a2b;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -392,7 +392,7 @@
       .faq-list details,
       .account-stat-grid > div
     ) {
-    background: var(--site-surface);
+    background: #f8fbf5;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -402,14 +402,14 @@
 ) {
   .glass-site .page-hero-copy,
   .error-panel {
-    background: var(--site-surface);
+    background: #174a2bf5;
   }
 }
 
 /* Keep the complete E-Store artwork clear of navigation and text overlays. */
 .glass-site.is-interior .page-hero.image-first {
   margin-top: 0;
-  background: var(--site-surface);
+  background: linear-gradient(120deg, #174a2b, #286646);
 }
 .glass-site.is-interior .page-hero.image-first > .page-hero-photo {
   position: relative;
@@ -435,7 +435,7 @@
   align-items: center;
   width: 100%;
   padding: 24px 28px;
-  background: var(--site-surface);
+  background: #ffffff0a;
 }
 .glass-site .page-hero.image-first .breadcrumbs {
   grid-column: 1 / -1;

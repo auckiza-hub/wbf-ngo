@@ -7,7 +7,7 @@
   overflow: hidden;
   min-height: 560px;
   height: clamp(560px, 49vw, 780px);
-  background: var(--site-surface);
+  background: #081d18;
   color: #fff;
 }
 .about-cinematic-hero-photo {
@@ -23,11 +23,11 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    #ffffffe8 0%,
-    #ffffffb0 28%,
-    #ffffff32 55%,
-    #ffffff45 70%,
-    #ffffffed 100%
+    #041610e8 0%,
+    #041610b0 28%,
+    #04161032 55%,
+    #04161045 70%,
+    #041610ed 100%
   );
 }
 .about-cinematic-hero::before {
@@ -36,7 +36,7 @@
   z-index: 1;
   width: 380px;
   height: 380px;
-  border: 55px solid #dbece210;
+  border: 55px solid #d9eee410;
   border-radius: 50%;
   right: -170px;
   top: -190px;
@@ -52,7 +52,7 @@
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.3em;
-  color: #d4e7dc;
+  color: #d6e5db;
   margin: 0 0 16px;
 }
 .glass-site #main-content .about-cinematic-hero h1 {
@@ -60,14 +60,14 @@
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.065em;
-  color: #70c493;
+  color: #57dd95;
 }
 .about-cinematic-built {
   display: block;
   font: 400 clamp(25px, 3vw, 48px)/1.2 var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.3em;
-  color: #ecf4ef;
+  color: #edf3ed;
   margin: 0 0 12px;
   padding-left: 0.3em;
 }
@@ -78,8 +78,8 @@
   line-height: 0.9;
   letter-spacing: -0.055em;
   text-transform: uppercase;
-  color: #70c493;
-  text-shadow: 0 4px 30px #0c191130;
+  color: #57dd95;
+  text-shadow: 0 4px 30px #081d1830;
 }
 .about-cinematic-poster-footer {
   position: absolute;
@@ -95,13 +95,13 @@
   margin-inline: auto;
 }
 .glass-site #main-content .about-cinematic-poster-footer p {
-  color: #e1eee6;
+  color: #e1eee4;
   font-size: 13px;
   line-height: 1.7;
   margin: 0;
 }
 .glass-site #main-content .about-cinematic-poster-footer .about-cinematic-poster-kicker {
-  color: #91daaf;
+  color: #83e8ac;
   font-size: 10px;
   letter-spacing: 0.22em;
   margin-bottom: 10px;
@@ -112,14 +112,14 @@
   align-items: center;
   flex-shrink: 0;
   padding: 13px 22px;
-  border: 1px solid #9cd6b466;
+  border: 1px solid #95ddac66;
   border-radius: 30px;
-  color: #f4fbf7;
-  background: var(--site-surface);
+  color: #f0fff4;
+  background: #102e22cc;
   font-size: 13px;
 }
 .about-cinematic-poster-footer a:hover {
-  background: var(--site-surface);
+  background: #245c3b;
 }
 @media (max-width: 700px) {
   .about-cinematic-hero {
@@ -162,7 +162,7 @@
   min-height: clamp(460px, 40vw, 600px);
   overflow: hidden;
   padding: 0;
-  background: var(--site-surface);
+  background: #103c2b;
   color: #fff;
 }
 .about-photo-hero > img {
@@ -184,7 +184,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: var(--site-surface);
+  background: linear-gradient(90deg, transparent 42%, #103c2b4d 47%, #103c2b 52%);
 }
 .about-photo-hero-inner {
   min-width: 0;
@@ -198,11 +198,11 @@
   gap: 12px;
   margin-bottom: 28px;
   font-size: 13px;
-  color: #dfede5;
+  color: #e4eddf;
 }
 .about-photo-hero nav a { text-decoration: underline; text-underline-offset: 4px; }
 .glass-site #main-content .about-photo-hero .eyebrow {
-  color: #b3dec5;
+  color: #cde4ad;
   font-size: 11px;
   letter-spacing: .12em;
   line-height: 1.7;
@@ -218,12 +218,12 @@
   margin: 0 0 24px;
 }
 .glass-site #main-content .about-photo-hero-copy > p:last-child {
-  color: #e0ede5;
+  color: #e6eedf;
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.7;
   margin: 0;
 }
-.about-photo-hero a:focus-visible { outline: 2px solid #dfede5; outline-offset: 5px; }
+.about-photo-hero a:focus-visible { outline: 2px solid #e4eddf; outline-offset: 5px; }
 @media (max-width: 700px) {
   .glass-site .about-photo-hero {
     display: block;
@@ -251,13 +251,13 @@
     right: 0;
     bottom: 100%;
     height: 44px;
-    background: var(--site-surface);
+    background: linear-gradient(0deg, #103c2b, transparent);
   }
   .about-photo-hero nav { margin-bottom: 24px; }
   .glass-site #main-content .about-photo-hero h1 { font-size: clamp(32px, 8vw, 44px); }
 }
 .glass-site .about-overview {
-  background: var(--site-surface);
+  background: #fff;
   padding-block: clamp(40px, 6vw, 88px);
 }
 .about-overview-grid {
@@ -268,7 +268,7 @@
 }
 .about-overview-grid > * { min-width: 0; }
 .glass-site .about-overview-copy h2 {
-  color: #294535;
+  color: #214d35;
   font-size: clamp(30px, 3.2vw, 46px);
   font-weight: 600;
   letter-spacing: -.035em;
@@ -277,14 +277,14 @@
 }
 .glass-site .about-overview-copy > p,
 .glass-site .about-overview-purpose p {
-  color: #3c5848;
+  color: #3e5649;
   font-size: 17px;
   line-height: 1.7;
   margin: 0 0 18px;
 }
 .glass-site .about-overview-copy > .field-help {
   font-size: 13px;
-  color: #537a63;
+  color: #5c7163;
   margin-block: 24px;
 }
 .glass-site .about-overview-copy > .button {
@@ -298,18 +298,18 @@
 }
 .glass-site .about-overview-purpose > article {
   padding: clamp(24px, 2.6vw, 40px);
-  border: 1px solid #d6e8de;
+  border: 1px solid #d7e7e0;
   border-radius: 20px;
 }
 .glass-site .about-overview-purpose .about-overview-vision {
-  background: var(--site-surface);
+  background: linear-gradient(110deg, #e0eef1, #f1f7f6);
 }
 .glass-site .about-overview-purpose .about-overview-mission {
-  background: var(--site-surface);
-  border-color: #d2e6da;
+  background: linear-gradient(110deg, #e0edcc, #f1f6e9);
+  border-color: #dce8d0;
 }
 .glass-site .about-overview-purpose h3 {
-  color: #2d583f;
+  color: #226345;
   font-size: 27px;
   font-weight: 600;
   line-height: 1.25;
@@ -321,18 +321,18 @@
   display: grid;
   grid-template-columns: 200px 1fr;
   gap: 32px;
-  border-top: 1px solid #d9eae0;
+  border-top: 1px solid #dce7df;
   padding-block: 32px;
 }
 .glass-site .about-overview-commitment h3 {
   font-size: 22px;
-  color: #294535;
+  color: #214d35;
   margin: 0;
 }
 .glass-site .about-overview-commitment p {
   font-size: 16px;
   line-height: 1.7;
-  color: #4a6d59;
+  color: #526559;
   margin: 0;
 }
 @media (max-width: 800px) {
@@ -352,7 +352,7 @@
   margin-top: 24px;
 }
 .about-quick-links a {
-  color: #2d513c;
+  color: #245a3d;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -360,7 +360,7 @@
 .about-section-lead {
   max-width: 800px;
   margin: 18px 0 32px;
-  color: #4a6d59;
+  color: #526559;
   line-height: 1.8;
 }
 .about-values-cards,
@@ -375,13 +375,13 @@
 .about-work-cards article,
 .about-explore-cards > a {
   padding: 30px;
-  border: 1px solid #d6e8de;
+  border: 1px solid #dce6d8;
   border-radius: 22px;
-  background: var(--site-surface);
-  box-shadow: 0 10px 32px #1e372810;
+  background: linear-gradient(135deg, #fffffff5, #f6faf0d9);
+  box-shadow: 0 10px 32px #173e2610;
 }
 .about-values-cards svg {
-  color: #416952;
+  color: #367449;
   margin-bottom: 18px;
 }
 .about-detail-section h3 {
@@ -392,7 +392,7 @@
 .about-detail-section article p,
 .about-explore-cards p,
 .about-locations > p {
-  color: #4a6d59;
+  color: #526559;
   font-size: 15px;
   line-height: 1.8;
   margin-bottom: 0;
@@ -400,7 +400,7 @@
 .about-work-number {
   display: block;
   margin-bottom: 22px;
-  color: #5f8b71;
+  color: #63905a;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -411,11 +411,11 @@
 .about-explore-cards > a {
   display: flex;
   flex-direction: column;
-  color: #294535;
+  color: #214d35;
 }
 .about-explore-cards > a:hover {
-  background: var(--site-surface);
-  border-color: #90c1a4;
+  background: #edf5e7;
+  border-color: #9dbb96;
 }
 .about-explore-cards svg {
   margin-top: 24px;
@@ -424,25 +424,25 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   overflow: hidden;
-  border: 1px solid #d6e8de;
+  border: 1px solid #dce6d8;
   border-radius: 22px;
-  background: var(--site-surface);
+  background: #ffffffd9;
 }
 .about-registration-grid > div {
   padding: 22px 28px;
-  border-bottom: 1px solid #deece4;
+  border-bottom: 1px solid #e4ebdf;
 }
 .about-registration-grid > div:nth-child(odd) {
-  border-right: 1px solid #deece4;
+  border-right: 1px solid #e4ebdf;
 }
 .about-registration-grid dt {
   font-size: 13px;
-  color: #58826a;
+  color: #667469;
   margin-bottom: 8px;
 }
 .about-registration-grid dd {
   margin: 0;
-  color: #294535;
+  color: #214d35;
   font-size: 17px;
   font-weight: 600;
   overflow-wrap: anywhere;
@@ -451,8 +451,8 @@
   margin-top: 48px;
   padding: 32px;
   border-radius: 22px;
-  background: var(--site-surface);
-  border: 1px solid #cbe2d5;
+  background: #e9f1e2;
+  border: 1px solid #d5e2cb;
 }
 .about-locations ul {
   display: flex;
@@ -464,10 +464,10 @@
 }
 .about-locations li {
   padding: 8px 13px;
-  border: 1px solid #cde3d6;
+  border: 1px solid #d6e2ce;
   border-radius: 10px;
-  color: #375242;
-  background: var(--site-surface);
+  color: #365340;
+  background: #ffffffcf;
   font-size: 13px;
 }
 @media (max-width: 1000px) {
@@ -505,7 +505,7 @@
   position: relative;
   margin-top: 0;
   overflow: hidden;
-  background: var(--site-surface);
+  background: #174a2b;
   color: #fff;
 }
 .about-banner-photo {
@@ -527,14 +527,14 @@
 .glass-site.is-about
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: var(--site-surface);
+  background: linear-gradient(120deg, #174a2b, #286646);
 }
 .glass-site .about-banner-link {
-  background: var(--site-surface);
+  background: #eef6e4dc;
   border: 1px solid #ffffff99;
   border-radius: 14px;
   box-shadow:
-    0 8px 24px #11251926,
+    0 8px 24px #0b2b2426,
     inset 0 1px 0 #fff8;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -576,9 +576,9 @@
     margin-inline: auto;
     border: 1px solid #ffffff52;
     border-radius: 22px;
-    background: var(--site-surface);
+    background: linear-gradient(125deg, #ffffff0c, transparent 65%), #174a2be6;
     box-shadow:
-      0 16px 46px #1b342526,
+      0 16px 46px #143b2226,
       inset 0 1px 0 #ffffff12;
     backdrop-filter: blur(16px) saturate(110%);
     -webkit-backdrop-filter: blur(16px) saturate(110%);
@@ -590,11 +590,11 @@
     margin: 0 0 18px;
   }
   .about-banner-copy h1 span {
-    color: #abe0c1;
+    color: #d0e7a4;
   }
   .glass-site.is-about #main-content .about-banner-description {
     margin: 0 0 24px;
-    color: #dcebe2;
+    color: #e2edda;
     font-size: 16px;
     line-height: 1.7;
   }
@@ -618,12 +618,12 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .about-banner-copy {
-    background: var(--site-surface);
+    background: #174a2b;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
   .glass-site .about-banner-link {
-    background: var(--site-surface);
+    background: #eef6e4;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }

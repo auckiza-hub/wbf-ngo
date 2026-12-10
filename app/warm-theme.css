@@ -1,157 +1,106 @@
-/* White surfaces and green accents, shared by every page. */
+/* Shared green-and-white palette. Component gradients retain their transparency. */
 :root {
   --site-surface-base: #fff;
-  --site-surface-end: #fff;
+  --site-surface-end: #edf6ef;
   --site-surface: #fff;
   --site-ink: #173e2e;
-  --warm-canvas: var(--site-surface-base);
-  --warm-paper: var(--site-surface-base);
-  --warm-sand: var(--site-surface-base);
-  --warm-line: #87c9a3;
-  --warm-ink: var(--site-ink);
-  --warm-muted: var(--site-ink);
-  --warm-accent: var(--site-ink);
-  --warm-deep: var(--site-ink);
-  --warm-tan: var(--site-surface-base);
-  --warm-tan-hover: var(--site-surface-end);
-  --brand-brown: var(--site-surface-end);
+  --forest: #173e2e;
+  --forest-dark: #112e23;
+  --ivory: #f6faf6;
+  --paper: #fff;
+  --ink: #173e2e;
+  --muted: #567362;
+  --line: #d4e5d9;
   --brand-action: #26773c;
   --brand-deep: #174a2b;
   --brand-soft: #edf5ef;
-  --ivory: var(--site-surface-base);
-  --paper: var(--site-surface-base);
-  --ink: var(--site-ink);
-  --muted: var(--site-ink);
+  --warm-canvas: #f6faf6;
+  --warm-paper: #fff;
+  --warm-sand: #edf6ef;
+  --warm-line: #d4e5d9;
+  --warm-ink: #173e2e;
+  --warm-muted: #567362;
+  --warm-accent: #26773c;
+  --warm-deep: #174a2b;
+  --warm-tan: #26773c;
+  --warm-tan-hover: #174a2b;
 }
 
 body,
 .glass-site,
 .admin-app {
-  --ivory: var(--site-surface-base);
-  --paper: var(--site-surface-base);
-  --muted: var(--site-ink);
-  --line: #87c9a3;
-  --glass-surface: var(--site-surface-base);
-  --glass-border: #87c9a3;
-  --glass-shadow: 0 12px 36px #2b5b3f0c, inset 0 1px 0 #f2fbf580;
-  background: var(--site-surface);
+  background:
+    radial-gradient(ellipse at 0% 15%, #cce5d580, transparent 52%),
+    radial-gradient(ellipse at 100% 85%, #cce5d580, transparent 52%),
+    #f8fbf8;
   color: var(--site-ink);
 }
+::selection { background: #b9dfc6; color: #173e2e; }
 
-/* Intentional site-wide override: includes CMS text, controls and all states. */
-body,
-body :where(*),
-body :where(*)::before,
-body :where(*)::after {
-  color: var(--site-ink) !important;
-  text-shadow: none !important;
-}
-body :where(input, textarea)::placeholder {
-  color: var(--site-ink) !important;
-  opacity: 0.75;
-}
-::selection { background: #8dd2aa; color: var(--site-ink); }
-body :where(a, button, input, select, textarea, summary):focus-visible {
-  outline-color: var(--site-ink);
-}
-
-/* White backgrounds continue across every public page section. */
-.glass-site #main-content > section,
-.glass-site .emerald-auth,
-.glass-site.is-store #main-content,
-.glass-site .wbf-masthead.emerald-glass-header[data-scrolled],
-.glass-site .wbf-masthead.emerald-glass-header[data-scrolled]
-  :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel),
-.admin-app :is(.admin-sidebar, .admin-topbar) {
-  background: var(--site-surface);
-}
-
-/* Keep green type readable where content sits above original photography. */
-.glass-site.is-home .portal-hero-copy,
-.glass-site.is-interior .page-hero:not(.image-first) .page-hero-copy,
-.glass-site .foundation-poster-copy,
-.glass-site .about-photo-hero-copy,
-.glass-site .our-story-content,
-.glass-site .stories-reel-caption,
-.glass-site .emerald-auth-story,
-.error-panel {
-  background: var(--site-surface);
-  padding: clamp(20px, 2.5vw, 32px);
-  border: 1px solid #87c9a3;
-  border-radius: 20px;
-  box-shadow: 0 10px 30px #26493512;
-}
-.glass-site .stories-reel-caption {
-  padding: 12px 14px;
-  border-radius: 14px;
-}
-
-.glass-site.is-home .portal-hero-copy {
-  --site-ink: #fff;
+/* White copy belongs to the green photo vignette, without opaque boxes. */
+.glass-site :is(.portal-hero-copy, .page-hero:not(.image-first) .page-hero-copy,
+  .foundation-poster-copy, .about-photo-hero-copy,
+  .about-cinematic-poster-title, .about-cinematic-poster-footer,
+  .core-team-poster-title, .core-team-poster-footer) {
   background: transparent;
   border: 0;
-  border-radius: 0;
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
-
+.glass-site :is(.portal-hero-copy, .page-hero:not(.image-first) .page-hero-copy,
+  .foundation-poster-copy, .about-photo-hero-copy,
+  .about-cinematic-poster-title, .core-team-poster-title) :is(h1, p, .core-team-built, .core-team-word, .about-cinematic-built, .about-cinematic-word) {
+  color: #fff;
+}
 .glass-site.is-home #main-content .portal-hero-copy h1 {
+  color: #fff;
   font-weight: 900;
 }
-.glass-site.is-home .portal-hero-copy :is(h1, .eyebrow, .portal-hero-description, .portal-hero-secondary) {
-  text-shadow: 0 2px 12px #08120ca6 !important;
+.glass-site .portal-hero-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #103c2420 15%, #103c2440 42%, #103c24cf 100%);
 }
-.glass-site.is-home .portal-hero-actions .button.light {
-  --site-ink: #173e2e;
+.glass-site .portal-hero[data-banner-slide="1"] .portal-hero-stage::after {
+  background: linear-gradient(90deg, #103c24cf, #103c2440 58%, #103c2420 85%);
+}
+.glass-site .portal-hero-actions .button.light {
+  color: #173e2e;
+  background: #fff;
 }
 
-/* Text on the About and Team photo posters also uses an opaque light surface. */
-.glass-site :is(.about-cinematic-poster-title, .core-team-poster-title,
-  .about-cinematic-poster-footer, .core-team-poster-footer) {
-  background: var(--site-surface);
+/* Keep the requested white header, red outline heart, and green footer. */
+.glass-site .wbf-masthead.emerald-glass-header,
+.glass-site .wbf-masthead.emerald-glass-header :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel) {
+  --nav-ink: #176b3f;
+  --nav-glass: #fff;
+  background: #fff;
+  color: #176b3f;
+}
+.glass-site .wbf-masthead :is(.masthead-donate, .mobile-contribute) > .lucide-heart {
+  color: #ed0000;
+  fill: none;
 }
 .glass-site .forest-footer {
-  --site-ink: #f2faf5;
   background: #174a2b;
+  color: #f2faf5;
   border-top: 1px solid #3f8056;
 }
-.glass-site .forest-footer :is(.footer-column, .footer-bottom, .footer-bottom nav a + a) {
-  border-color: #c7e2d14d;
-}
-.glass-site #main-content :is(.button, .banner-primary),
-.glass-site #main-content :is(.button, .banner-primary):hover {
-  background: var(--site-surface);
-  border-color: #63ad82;
-}
-
-/* No filters or recoloring are applied to the supplied logo artwork. */
 .official-brand > img,
 .shop-brand > img { filter: none; }
 
-/* Header, navigation and mobile menus share the same white surface. */
-.glass-site .wbf-masthead.emerald-glass-header {
-  --nav-glass: var(--site-surface-base);
-  --glass-surface: var(--site-surface-base);
-  background: var(--site-surface);
-}
+/* Portraits stay visible from top to bottom, with names on a separate surface. */
+.glass-site .core-team-avatar::after { content: none; }
+.glass-site .core-team-card { opacity: 1; background: #fff; }
+.glass-site .core-team-person { padding-top: 18px; }
 
-/* Green primary actions remain readable against white page surfaces. */
-.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary) {
-  background: #26773c;
-  border-color: #26773c;
-}
-.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary):hover {
-  background: #174a2b;
-  border-color: #174a2b;
-}
-.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary),
-.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary) * {
-  color: #fff !important;
-}
-.glass-site .mobile-dock a[aria-current="page"] {
-  background: #e5f1e8;
-}
-.glass-site .wbf-masthead .masthead-nav-item.is-active > .masthead-nav-label {
-  background: #edf5ef;
+@media (max-width: 600px) {
+  .glass-site .portal-hero-stage::after,
+  .glass-site .portal-hero[data-banner-slide="1"] .portal-hero-stage::after {
+    background: linear-gradient(0deg, #103c24ed, #103c24ad 40%, #103c2420 85%);
+  }
 }

@@ -1,16 +1,16 @@
 .legal-page {
-  --legal-green: #294735;
-  --legal-muted: #537963;
-  --legal-line: #cfe4d8;
-  background: var(--site-surface);
-  color: #293b31;
+  --legal-green: #214f3b;
+  --legal-muted: #616b62;
+  --legal-line: #dedfd4;
+  background: #fcfbf7;
+  color: #263e31;
 }
 .legal-container {
   width: min(1180px, calc(100% - 96px));
   margin-inline: auto;
 }
 .legal-hero {
-  background: var(--site-surface);
+  background: #efeee5;
   border-bottom: 1px solid var(--legal-line);
 }
 .legal-breadcrumb {
@@ -44,7 +44,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--site-surface);
+  background: #6b874a;
 }
 .glass-site #main-content .legal-page h1 {
   margin: 18px 0;
@@ -76,7 +76,7 @@
 .legal-art-orbit {
   position: absolute;
   inset: 0;
-  border: 1px solid #9ec8b0;
+  border: 1px solid #b6c1a5;
   border-radius: 50%;
   transform: rotate(-28deg) scaleY(0.76);
 }
@@ -84,7 +84,7 @@
   content: "";
   position: absolute;
   inset: -20px 20px;
-  border: 1px solid #9ec8b0;
+  border: 1px solid #b6c1a5;
   border-radius: 50%;
   transform: rotate(60deg);
 }
@@ -95,16 +95,16 @@
   display: flex;
   flex-direction: column;
   gap: 9px;
-  background: var(--site-surface);
-  border: 1px solid #a4ccb5;
+  background: #fafbf4;
+  border: 1px solid #b8c3ad;
   border-radius: 9px;
-  box-shadow: 10px 13px 0 #cee4d7;
+  box-shadow: 10px 13px 0 #dce2d0;
   transform: rotate(8deg);
 }
 .legal-art-document > span {
   width: 100%;
   height: 2px;
-  background: var(--site-surface);
+  background: #cad3bd;
 }
 .legal-art-document > span:nth-child(2) {
   width: 60%;
@@ -124,12 +124,12 @@
   gap: 7px;
   font-size: 8px;
   letter-spacing: 0.17em;
-  color: #456653;
+  color: #4c6249;
 }
 .legal-art-caption > span {
   width: 5px;
   height: 5px;
-  background: var(--site-surface);
+  background: #6b874a;
   border-radius: 50%;
 }
 .legal-tabs {
@@ -149,14 +149,14 @@
   margin-bottom: -1px;
   font-size: 13px;
   font-weight: 600;
-  color: #547b64;
+  color: #65705f;
 }
 .legal-tabs a[aria-current] {
   border-color: var(--legal-green);
   color: var(--legal-green);
 }
 .legal-tabs a:hover {
-  color: #152a1e;
+  color: #102f21;
 }
 .legal-tabs a > svg:last-child {
   margin-left: 15px;
@@ -184,22 +184,22 @@
   gap: 14px;
   padding: 10px 0;
   font-size: 13px;
-  color: #486b57;
+  color: #536053;
 }
 .legal-sidebar nav a > span {
-  color: #628f75;
+  color: #7a836e;
   font-size: 11px;
   padding-top: 2px;
 }
 .legal-sidebar nav a:hover {
-  color: #1e3929;
+  color: #16412b;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .legal-help {
   margin-top: 32px;
   padding: 24px;
-  background: var(--site-surface);
+  background: #eaf0e3;
   border-radius: 5px;
 }
 .glass-site #main-content .legal-help h2 {
@@ -211,7 +211,7 @@
 .glass-site #main-content .legal-help p {
   font-size: 13px;
   line-height: 1.65;
-  color: #4c705b;
+  color: #5a6755;
   margin-bottom: 18px;
 }
 .legal-help a {
@@ -224,7 +224,7 @@
 .legal-help small {
   display: block;
   font-size: 10px;
-  color: #527962;
+  color: #64705b;
   margin-top: 16px;
 }
 .legal-document {
@@ -238,7 +238,7 @@
   border-bottom: 1px solid var(--legal-line);
   font-size: 9px;
   letter-spacing: 0.13em;
-  color: #5a846b;
+  color: #727965;
 }
 .legal-overview {
   padding: 32px 0 28px;
@@ -252,7 +252,7 @@
 .glass-site #main-content .legal-document p {
   font-size: 15px;
   line-height: 1.85;
-  color: #4e725d;
+  color: #5c655b;
   letter-spacing: 0;
   margin-bottom: 14px;
 }
@@ -278,7 +278,7 @@
 .legal-section-number {
   padding-top: 4px;
   font-size: 11px;
-  color: #5c886e;
+  color: #718064;
 }
 .glass-site #main-content .legal-section h2 {
   font-size: 22px;
@@ -291,8 +291,8 @@
   display: flex;
   align-items: start;
   gap: 13px;
-  background: var(--site-surface);
-  border-left: 2px solid #6d9b80;
+  background: #f0f0e7;
+  border-left: 2px solid #8d9a6e;
   padding: 18px;
   margin-top: 24px;
 }
@@ -325,7 +325,7 @@
   color: var(--legal-green);
 }
 .legal-page a:focus-visible {
-  outline: 2px solid #325842;
+  outline: 2px solid #286246;
   outline-offset: 5px;
   border-radius: 2px;
 }
@@ -336,7 +336,7 @@
   outline: none;
 }
 .legal-page section[id]:focus-visible {
-  outline: 2px solid #325842;
+  outline: 2px solid #286246;
   outline-offset: 5px;
 }
 .legal-clear-button {
@@ -347,7 +347,7 @@
   padding: 13px 18px;
   border: 1px solid var(--legal-green);
   border-radius: 5px;
-  background: var(--site-surface);
+  background: var(--legal-green);
   color: #fff;
   font-size: 13px;
   line-height: 1.5;
@@ -357,17 +357,17 @@
   flex-shrink: 0;
 }
 .legal-clear-button:hover {
-  background: var(--site-surface);
+  background: #153c2b;
 }
 .legal-clear-button:focus-visible {
-  outline: 2px solid #325842;
+  outline: 2px solid #286246;
   outline-offset: 4px;
 }
 .glass-site #main-content .legal-storage-status:not(:empty) {
   margin-top: 16px;
   padding: 14px 16px;
-  border-left: 2px solid #6d9b80;
-  background: var(--site-surface);
+  border-left: 2px solid #8d9a6e;
+  background: #eaf0e3;
   font-size: 13px;
 }
 .legal-storage-status:empty {

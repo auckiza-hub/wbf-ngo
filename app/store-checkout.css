@@ -10,31 +10,31 @@
   padding: 12px 24px;
 }
 .is-store .product-detail .shop-product-actions .shop-buy-now {
-  background: var(--site-surface);
-  border-color: #33774f;
+  background: #208a4a;
+  border-color: #208a4a;
 }
 .shop-product-quantity {
   display: flex;
   align-items: center;
   gap: 15px;
   font-size: 13px;
-  color: #50755f;
+  color: #55705f;
 }
 .shop-product-quantity select {
-  border: 1px solid #cbe1d4;
+  border: 1px solid #cddfd2;
   border-radius: 10px;
   padding: 8px 12px;
-  background: var(--site-surface);
+  background: white;
 }
 .is-store .product-detail .shop-stock-status {
-  color: #326b4a;
+  color: #227b43;
   font-size: 12px;
 }
 .shop-product-benefits {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  color: #649378;
+  color: #6f8877;
   font-size: 11px;
 }
 .shop-product-benefits span {
@@ -59,7 +59,7 @@
   align-items: center;
   justify-content: center;
   gap: 7px;
-  color: #629075;
+  color: #6b8773;
   font-size: 11px;
   margin: 18px 0 0;
 }
@@ -75,7 +75,7 @@
 }
 .glass-site #main-content .checkout-heading h1 {
   font-size: 40px;
-  color: #1f3729;
+  color: #193d29;
   margin: 0;
 }
 .checkout-heading .shop-kicker {
@@ -85,7 +85,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  color: #58826a;
+  color: #5a8065;
   font-size: 12px;
 }
 .checkout-steps {
@@ -94,7 +94,7 @@
   width: min(600px, 100%);
   gap: 15px;
   padding: 18px 0 28px;
-  color: #8db29c;
+  color: #97a89c;
   font-size: 13px;
 }
 .checkout-steps span {
@@ -105,14 +105,14 @@
 }
 .checkout-steps i {
   height: 1px;
-  background: var(--site-surface);
+  background: #d3e5d9;
   flex: 1;
 }
 .checkout-steps .complete {
-  color: #447659;
+  color: #378357;
 }
 .checkout-steps .active {
-  color: #1e3728;
+  color: #173e2a;
   font-weight: 700;
 }
 .checkout-layout {
@@ -127,7 +127,7 @@
   gap: 18px;
 }
 .checkout-section {
-  background: var(--site-surface);
+  background: #ffffffd9;
   border: 1px solid #fff;
   border-radius: 20px;
   overflow: hidden;
@@ -137,21 +137,21 @@
   align-items: center;
   gap: 12px;
   padding: 20px 24px;
-  border-bottom: 1px solid #e7f2ec;
+  border-bottom: 1px solid #e9f0eb;
 }
 .checkout-section-title > span {
   display: grid;
   place-items: center;
   width: 34px;
   height: 34px;
-  background: var(--site-surface);
+  background: #e2f1e7;
   border-radius: 10px;
-  color: #4e765f;
+  color: #43815b;
   flex-shrink: 0;
 }
 .glass-site #main-content .checkout-section-title h2 {
   font-size: 17px;
-  color: #324b3c;
+  color: #2c513a;
   margin: 0;
   letter-spacing: -0.025em;
   line-height: 1.4;
@@ -161,14 +161,14 @@
   border: 0;
   border-radius: 10px;
   padding: 8px 12px;
-  background: var(--site-surface);
-  color: #476e57;
+  background: #edf6f0;
+  color: #3c7951;
   font: inherit;
   font-size: 11px;
   cursor: pointer;
 }
 .checkout-section-title > svg {
-  color: #5f9576;
+  color: #50a46c;
   margin-left: auto;
 }
 .checkout-address,
@@ -186,12 +186,12 @@
 }
 .checkout-address .field label {
   font-size: 12px;
-  color: #567f67;
+  color: #5d7866;
 }
 .is-store .checkout-address .field input {
-  background: var(--site-surface);
-  color: #2f4839;
-  border: 1px solid #d7e9df;
+  background: #f8fbf9;
+  color: #294e36;
+  border: 1px solid #d8e8dd;
   border-radius: 11px;
   padding: 12px 14px;
   font-size: 14px;
@@ -205,13 +205,13 @@
 }
 .checkout-address-saved strong {
   font-size: 14px;
-  color: #385243;
+  color: #31593f;
 }
 .glass-site #main-content .checkout-address-saved p,
 .glass-site #main-content .checkout-login p {
   font-size: 13px;
   line-height: 1.7;
-  color: #649478;
+  color: #718778;
   margin: 10px 0 0;
 }
 .checkout-login .shop-primary {
@@ -227,14 +227,14 @@
   align-items: center;
   gap: 15px;
   padding: 18px;
-  border: 1px solid #deece4;
+  border: 1px solid #e0eae3;
   border-radius: 14px;
-  color: #649478;
+  color: #6d8b76;
   cursor: pointer;
 }
 .checkout-payment-options > label.selected {
-  background: var(--site-surface);
-  border-color: #86ad96;
+  background: #ecf8ef;
+  border-color: #7cb78b;
 }
 .checkout-payment-options input {
   accent-color: #33694a;
@@ -247,14 +247,14 @@
 }
 .checkout-payment-options strong {
   display: block;
-  color: #375142;
+  color: #31573b;
   font-size: 14px;
 }
 .checkout-payment-options small {
   display: block;
   font-size: 11px;
   line-height: 1.6;
-  color: #719e84;
+  color: #7d9283;
   margin-top: 4px;
 }
 .checkout-section > .notice {
@@ -280,7 +280,7 @@
   display: block;
   border: 0;
   background: none;
-  color: #537a63;
+  color: #4b825a;
   font: inherit;
   font-size: 11px;
   margin: 0 auto 20px;
@@ -292,20 +292,20 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  color: #78a38a;
+  color: #85968a;
   font-size: 10px;
   padding: 0 20px 20px;
   margin: 0;
 }
 .glass-site #main-content .checkout-test-note {
   font-size: 12px;
-  color: #388e5c;
+  color: #8e6e38;
   margin: 0 24px 20px;
 }
 .checkout-summary {
   position: sticky;
   top: 25px;
-  background: var(--site-surface);
+  background: white;
   border: 1px solid #fff;
   padding: 25px;
   border-radius: 20px;
@@ -313,7 +313,7 @@
 }
 .glass-site #main-content .checkout-summary h2 {
   font-size: 21px;
-  color: #2c4637;
+  color: #254d35;
   margin: 0 0 23px;
 }
 .checkout-summary-item {
@@ -321,15 +321,15 @@
   align-items: center;
   gap: 12px;
   padding: 18px 0;
-  border-bottom: 1px solid #e8f2ec;
+  border-bottom: 1px solid #e9f1eb;
 }
 .checkout-summary-item > img,
 .checkout-summary-item > span {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: var(--site-surface);
-  color: #77a289;
+  background: #ecf5ef;
+  color: #76a383;
   display: grid;
   place-items: center;
   object-fit: contain;
@@ -341,43 +341,43 @@
 }
 .checkout-summary-item strong {
   font-size: 12px;
-  color: #405d4c;
+  color: #3d6047;
   display: block;
 }
 .checkout-summary-item small {
   font-size: 10px;
-  color: #80a891;
+  color: #8b9d90;
   display: block;
   margin-top: 5px;
 }
 .checkout-summary-item b {
   font-size: 13px;
-  color: #355040;
+  color: #2d583d;
   white-space: nowrap;
 }
 .checkout-price-row {
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  color: #608d73;
+  color: #6b8271;
   font-size: 12px;
   margin-top: 20px;
 }
 .checkout-price-row strong {
-  color: #42624f;
+  color: #3b694a;
 }
 .checkout-total {
-  border-top: 1px solid #deece4;
+  border-top: 1px solid #dfebe3;
   padding-top: 22px;
   margin-top: 22px;
   font-size: 16px;
-  color: #2a4334;
+  color: #234a32;
 }
 .glass-site #main-content .checkout-summary > p {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #80a891;
+  color: #8b9d91;
   font-size: 10px;
   margin: 24px 0 0;
   line-height: 1.7;
@@ -385,13 +385,13 @@
 .checkout-success,
 .checkout-empty {
   text-align: center;
-  background: var(--site-surface);
+  background: white;
   border-radius: 24px;
   padding: 60px 25px;
   margin-block: 40px;
 }
 .checkout-success > svg {
-  color: #528b6a;
+  color: #429b5d;
   margin: 0 auto 25px;
 }
 .checkout-success .shop-kicker {
@@ -399,13 +399,13 @@
 }
 .glass-site #main-content .checkout-success h1,
 .glass-site #main-content .checkout-empty h1 {
-  color: #254532;
+  color: #1d4d31;
   font-size: clamp(28px, 4vw, 44px);
   margin: 0 0 25px;
 }
 .glass-site #main-content .checkout-success p,
 .glass-site #main-content .checkout-empty p {
-  color: #618f74;
+  color: #6a8674;
   font-size: 14px;
   line-height: 1.8;
   max-width: 600px;
@@ -419,19 +419,19 @@
   gap: 25px;
   margin-top: 30px;
   font-size: 13px;
-  color: #467058;
+  color: #3a7c50;
 }
 .status-paid,
 .status-processing,
 .status-shipped,
 .status-delivered {
-  color: #326346;
-  background: var(--site-surface);
+  color: #257042;
+  background: #dff2e6;
 }
 .status-payment_pending,
 .status-paid_review {
-  color: #2e8b55;
-  background: var(--site-surface);
+  color: #946625;
+  background: #fbefda;
 }
 @media (max-width: 800px) {
   .checkout-layout {

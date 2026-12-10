@@ -1,14 +1,14 @@
 .glass-site:not(.is-auth):not(.is-member) {
-  --motion-ink: #143020;
-  --motion-green: #24583a;
+  --motion-ink: #063e2d;
+  --motion-green: #087444;
   --motion-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 .glass-site.is-home {
-  background: var(--site-surface);
+  background: #f7faf5;
 }
 .glass-site.is-home .portal-intro {
   isolation: isolate;
-  background: var(--site-surface);
+  background: radial-gradient(at 100% 20%, #d5f4b9 0%, #0000 42%), #f7faf5;
   padding-block: clamp(40px, 6vw, 88px);
   position: relative;
   overflow: clip;
@@ -18,34 +18,34 @@
   position: relative;
 }
 .glass-site.is-home .portal-intro-card {
-  background: var(--site-surface);
-  border: 1px solid #d8e9df;
+  background: linear-gradient(145deg, #fffffff5, #f6fcefec);
+  border: 1px solid #dbe8d9;
   border-radius: 28px;
   box-shadow:
-    0 24px 60px -35px #1d372850,
+    0 24px 60px -35px #163e3250,
     inset 0 2px #fff;
 }
 .glass-site.is-home .portal-intro-card > img {
   border-radius: 20px;
-  box-shadow: 0 14px 28px -16px #19342470;
+  box-shadow: 0 14px 28px -16px #123b3970;
 }
 .glass-site.is-home .portal-intro-reverse {
   margin-top: 42px;
 }
 .glass-site.is-home .portal-principles {
-  background: var(--site-surface);
+  background: #eaf3e5;
   border-block: 1px solid #d7e9df;
 }
 .glass-site.is-home .portal-principle-grid article {
-  background: var(--site-surface);
-  border: 1px solid #d2e5da;
+  background: linear-gradient(155deg, #fff, #f7fcf2);
+  border: 1px solid #d6e5d2;
   border-radius: 25px;
-  box-shadow: 0 20px 40px -28px #20442f66;
+  box-shadow: 0 20px 40px -28px #164e3666;
 }
 .glass-site.is-home .portal-principle-grid article > span {
-  color: #e4f6ec;
-  background: var(--site-surface);
-  border: 1px solid #6d9b8050;
+  color: #f0ffdb;
+  background: linear-gradient(135deg, #429967, #075435);
+  border: 1px solid #6b9d7750;
   border-radius: 18px;
   place-items: center;
   width: 58px;
@@ -56,27 +56,28 @@
   transform: rotate(-7deg);
   box-shadow:
     inset 0 2px 2px #fff5,
-    0 8px 16px -6px #204e3355;
+    0 8px 16px -6px #145a3d55;
 }
 .glass-site.is-home .portal-discovery {
-  background: var(--site-surface);
+  background: radial-gradient(at 5% 100%, #d9eec5, #0000 55%), #f7faf5;
 }
 .glass-site.is-home
   :is(.portal-discovery-card, .portal-feature-card, .portal-events) {
-  background-color: var(--site-surface-base);
-  border-color: #d8e9df;
+  background-color: #fff;
+  border-color: #dbe8d9;
   border-radius: 26px;
-  box-shadow: 0 20px 45px -30px #18372555;
+  box-shadow: 0 20px 45px -30px #103f3455;
 }
 .glass-site.is-home :is(.portal-pathfinder, .portal-account-band) {
   background:
-    var(--site-surface);
+    radial-gradient(at 90% 0, #397a46, #0000 65%),
+    linear-gradient(130deg, #075239, #052e25);
 }
 .glass-site.is-home .portal-account-panel {
-  border: 1px solid #bee0cc55;
+  border: 1px solid #bfe4ba55;
   box-shadow:
     inset 0 1px #ffffff38,
-    0 24px 60px -30px #09150e99;
+    0 24px 60px -30px #001e1b99;
 }
 .glass-site:not(.is-auth):not(.is-member) #main-content .button {
   transition:
@@ -84,14 +85,14 @@
     box-shadow 0.25s,
     background-color 0.25s;
   border-radius: 999px;
-  box-shadow: 0 6px 16px -9px #14312077;
+  box-shadow: 0 6px 16px -9px #073e3377;
 }
 .glass-site:not(.is-auth):not(.is-member) #main-content .button svg {
   transition: transform 0.25s var(--motion-ease);
 }
 .glass-site #main-content :is(a, button, [tabindex="0"]):focus-visible {
   outline-offset: 5px;
-  outline: 3px solid #46765a;
+  outline: 3px solid #398359;
 }
 .growth-sculpture {
   aspect-ratio: 1;
@@ -103,32 +104,45 @@
   right: -32px;
 }
 .growth-orb {
-  background: var(--site-surface);
+  background: radial-gradient(
+    circle at 28% 24%,
+    #f2ffd4,
+    #a6d885 34%,
+    #287343 69%,
+    #083f31
+  );
   border-radius: 50%;
   position: absolute;
   inset: 22%;
   box-shadow:
-    inset -10px -14px 24px #193e2838,
-    12px 26px 28px -12px #203e2d45;
+    inset -10px -14px 24px #0c4b3438,
+    12px 26px 28px -12px #18463145;
 }
 .growth-orbit {
-  border: 14px solid #81aa92;
+  border: 14px solid #84b477;
   border-radius: 50%;
   position: absolute;
   inset: 8%;
   transform: rotateX(62deg) rotate(-28deg);
   box-shadow:
-    inset 0 3px 3px #e2f5ea,
-    0 5px #446a54,
-    0 15px 20px #22433020;
+    inset 0 3px 3px #f1ffd8,
+    0 5px #39754c,
+    0 15px 20px #194c3520;
 }
 .growth-leaf {
-  background: var(--site-surface);
+  background: linear-gradient(
+    125deg,
+    #e3f6ba,
+    #73af56 45%,
+    #1d633e 48%,
+    #93c66a 52%,
+    #2d7947
+  );
   border-radius: 90% 0;
   width: 24%;
   height: 36%;
   position: absolute;
-  box-shadow: 9px 12px 16px #1c352628;
+  box-shadow: 9px 12px 16px #163b3028;
 }
 .growth-leaf-one {
   top: 3%;
@@ -151,7 +165,7 @@
   display: flex;
 }
 .focus-carousel-toolbar > span {
-  color: #466653;
+  color: #44684e;
   align-items: center;
   gap: 9px;
   font-size: 12px;
@@ -162,10 +176,10 @@
   display: flex;
 }
 .focus-carousel-controls button {
-  color: #204a31;
+  color: #145638;
   cursor: pointer;
-  background: var(--site-surface);
-  border: 1px solid #b3d4c1;
+  background: #f7fcf2;
+  border: 1px solid #bad1b6;
   border-radius: 50%;
   place-items: center;
   width: 44px;
@@ -178,7 +192,7 @@
 }
 .focus-carousel-controls button:hover:not(:disabled) {
   color: #fff;
-  background: var(--site-surface);
+  background: #145638;
 }
 .focus-carousel-controls button:disabled {
   opacity: 0.38;
@@ -188,7 +202,7 @@
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
   scrollbar-width: thin;
-  scrollbar-color: #709e83 #deede4;
+  scrollbar-color: #739e70 #e3ecdf;
   cursor: grab;
   padding: 20px 6px 30px;
   scroll-padding-inline: 6px;
@@ -205,7 +219,7 @@
   border-radius: 24px;
   flex: 0 0 calc(33.3333% - 16px);
   min-width: 0;
-  box-shadow: 0 15px 22px -19px #1f422e80;
+  box-shadow: 0 15px 22px -19px #164b3680;
 }
 .focus-carousel-track[data-dragging] {
   cursor: grabbing;
@@ -238,7 +252,11 @@
     border-radius: inherit;
     pointer-events: none;
     opacity: 0;
-    background: var(--site-surface);
+    background: radial-gradient(
+      circle at var(--glow-x, 50%) var(--glow-y, 50%),
+      #dfffc428,
+      transparent 65%
+    );
     transition: opacity 0.3s;
     position: absolute;
     inset: 0;
@@ -246,7 +264,7 @@
   .glass-site.motion-enabled [data-motion-active="true"] {
     transition-duration: 0.12s;
     box-shadow:
-      0 28px 48px -27px #1b412b70,
+      0 28px 48px -27px #0c503c70,
       inset 0 1px #ffffffb0;
   }
   .motion-enabled [data-motion-active="true"]:after {
@@ -268,7 +286,7 @@
   @media (hover: hover) and (pointer: fine) {
     .glass-site:not(.is-auth):not(.is-member) #main-content .button:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 22px -10px #14312066;
+      box-shadow: 0 12px 22px -10px #073e3366;
     }
     .glass-site:not(.is-auth):not(.is-member) #main-content .button:hover svg {
       transform: translate(2px, -2px);

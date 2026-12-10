@@ -1,7 +1,7 @@
 .glass-site.is-auth
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: var(--site-surface);
+  background: #05251c;
 }
 
 .emerald-auth {
@@ -9,7 +9,7 @@
     linear-gradient(90deg, #0f0a0666, #0d090640),
     url("/images/auth-emerald-background.png") center / cover,
     #150e09;
-  color: #f8fcfa;
+  color: #f7fcf8;
   padding: clamp(48px, 6vw, 100px) 32px;
   min-height: calc(100svh - 190px);
   display: grid;
@@ -32,7 +32,7 @@
 }
 
 .glass-site #main-content .emerald-auth-eyebrow {
-  color: #acd1bb;
+  color: #a9d4bc;
   font-size: 11px;
   letter-spacing: 0.2em;
   margin: 0 0 24px;
@@ -50,11 +50,11 @@
 }
 
 .emerald-auth-story h1 span {
-  color: #a0dfba;
+  color: #92edb7;
 }
 
 .glass-site #main-content .emerald-auth-story > p:not(.emerald-auth-eyebrow) {
-  color: #cbe2d5;
+  color: #d0ddd3;
   font-size: clamp(17px, 1.5vw, 21px);
   line-height: 1.65;
   margin: 0;
@@ -66,16 +66,16 @@
   width: 62px;
   height: 6px;
   border-radius: 10px;
-  background: var(--site-surface);
+  background: #39df98;
   margin-top: 25px;
 }
 
 .emerald-auth-panel {
   min-width: 0;
   padding: clamp(28px, 3.8vw, 54px);
-  border: 1px solid #b1dac24d;
+  border: 1px solid #acdfb54d;
   border-radius: 28px;
-  background: var(--site-surface);
+  background: linear-gradient(135deg, #163b2752, #000d08ab);
   box-shadow:
     0 24px 70px #0006,
     inset 0 1px 0 #ffffff12;
@@ -94,7 +94,7 @@
 }
 
 .glass-site #main-content .emerald-auth-subtitle {
-  color: #b7d7c4;
+  color: #c0cec4;
   font-size: 16px;
   line-height: 1.6;
   margin: 0 0 30px;
@@ -112,7 +112,7 @@
   position: absolute;
   left: 19px;
   top: 19px;
-  color: #acd1bb;
+  color: #b5c8bb;
   pointer-events: none;
 }
 .emerald-auth-field .field {
@@ -130,24 +130,24 @@
   width: 100%;
   height: 60px;
   padding: 0 52px;
-  border: 1px solid #b7d9c542;
-  border-left-color: #79b39199;
+  border: 1px solid #b3ddba42;
+  border-left-color: #6ac28a99;
   border-radius: 15px;
-  background: var(--site-surface);
-  color: #f6fcf9;
+  background: #00120a42;
+  color: #f3fff7;
   font: inherit;
   font-size: 15px;
   box-shadow: inset 0 1px 2px #0002;
   color-scheme: dark;
 }
 .emerald-auth-field input::placeholder {
-  color: #aed2bd;
+  color: #b9c7bf;
   opacity: 1;
 }
 .glass-site .emerald-auth-field input:focus {
-  outline: 2px solid #7cca9c;
+  outline: 2px solid #60e6a4;
   outline-offset: 3px;
-  border-color: #7cca9c;
+  border-color: #60e6a4;
 }
 .emerald-password-toggle {
   position: absolute;
@@ -159,23 +159,23 @@
   border: 0;
   border-radius: 9px;
   background: transparent;
-  color: #acd1bb;
+  color: #b5c8bb;
   cursor: pointer;
 }
 .emerald-password-toggle:hover {
   color: #fff;
-  background: var(--site-surface);
+  background: #ffffff0d;
 }
 .glass-site #main-content .emerald-auth-help {
   margin: -7px 0 -2px;
   font-size: 12px;
-  color: #b4d5c2;
+  color: #bbcec1;
 }
 .emerald-auth-consent {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  color: #b9d7c5;
+  color: #c1cfc5;
   font-size: 12px;
   line-height: 1.7;
 }
@@ -187,7 +187,7 @@
   accent-color: #44a56c;
 }
 .emerald-auth-panel a {
-  color: #75c697;
+  color: #56e5a5;
   text-underline-offset: 4px;
 }
 .emerald-auth-forgot {
@@ -204,13 +204,13 @@
   min-height: 60px;
   margin-top: 8px;
   padding: 15px 48px;
-  border: 1px solid #4bb5778c;
+  border: 1px solid #28d88a8c;
   border-radius: 15px;
   color: #fff;
-  background: var(--site-surface);
+  background: linear-gradient(115deg, #0bb676, #00673e);
   box-shadow:
-    inset 0 1px 0 #c6ecd62e,
-    0 8px 24px #0c1f1459;
+    inset 0 1px 0 #b3ffd82e,
+    0 8px 24px #002b2259;
   font: inherit;
   font-size: 18px;
   font-weight: 650;
@@ -229,12 +229,12 @@
   cursor: wait;
 }
 .emerald-auth :is(a, button, input):focus-visible {
-  outline: 2px solid #93dbb1;
+  outline: 2px solid #7bf3b6;
   outline-offset: 4px;
 }
 .glass-site #main-content .emerald-auth-switch {
   text-align: center;
-  color: #b7d7c4;
+  color: #c0cec4;
   font-size: 14px;
   margin: 25px 0 0;
 }
@@ -247,18 +247,18 @@
   align-items: center;
   gap: 7px;
   font-size: 11px;
-  color: #9cc8ae;
+  color: #a7bdb0;
   margin: 22px 0 0;
 }
 .emerald-auth-panel .notice {
   margin-bottom: 20px;
-  color: #e1f5e9;
-  background: var(--site-surface);
-  border: 1px solid #6eb38b;
+  color: #d7ffe4;
+  background: #104e33ed;
+  border: 1px solid #5bc68a;
 }
 .emerald-auth-panel .notice.error {
   color: #ffe5e1;
-  background: var(--site-surface);
+  background: #511f23e6;
   border-color: #e49b91;
 }
 
@@ -313,7 +313,7 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .emerald-auth-panel {
-    background: var(--site-surface);
+    background: #052419;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -324,7 +324,7 @@
   gap: 6px;
   padding: 5px;
   margin: 20px 0;
-  background: var(--site-surface);
+  background: #ffffff09;
   border: 1px solid #ffffff24;
   border-radius: 12px;
 }
@@ -335,19 +335,19 @@
   padding: 8px;
   border: 1px solid transparent;
   border-radius: 8px;
-  color: #d9e9e0;
+  color: #dbe7df;
   background: transparent;
   font-size: 13px;
   font-weight: 650;
   cursor: pointer;
 }
 .auth-account-types button[aria-pressed="true"] {
-  background: var(--site-surface);
-  color: #193424;
-  border-color: #d9f3e4;
+  background: #b9ebcf;
+  color: #123b2b;
+  border-color: #d6f6e4;
 }
 .auth-account-types button:focus-visible {
-  outline: 2px solid #90daaf;
+  outline: 2px solid #7febaf;
   outline-offset: 2px;
 }
 
@@ -360,7 +360,7 @@
   gap: 8px;
 }
 .registration-types legend {
-  color: #e3efe8;
+  color: #e3efe5;
   font-size: 14px;
   font-weight: 650;
   margin-bottom: 12px;
@@ -384,10 +384,10 @@
   gap: 8px;
   min-height: 76px;
   padding: 13px 9px;
-  border: 1px solid #a8ceb84d;
+  border: 1px solid #a3d3b14d;
   border-radius: 12px;
-  background: var(--site-surface);
-  color: #d7e8de;
+  background: #ffffff05;
+  color: #d7e8dc;
   font-size: 12px;
   font-weight: 650;
   text-align: center;
@@ -395,18 +395,18 @@
 .registration-types small {
   font-size: 10px;
   letter-spacing: 0.1em;
-  color: #94b6a2;
+  color: #8ebc9c;
 }
 .registration-types input:checked + span {
-  color: #193525;
-  background: var(--site-surface);
-  border-color: #e2f5ea;
+  color: #123c27;
+  background: #c9edcf;
+  border-color: #e4f8df;
 }
 .registration-types input:checked + span small {
-  color: #416550;
+  color: #376f48;
 }
 .registration-types input:focus-visible + span {
-  outline: 2px solid #85d6a7;
+  outline: 2px solid #75e6a6;
   outline-offset: 3px;
 }
 .registration-reference {

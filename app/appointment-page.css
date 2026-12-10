@@ -1,8 +1,8 @@
 .glass-site .appointment-page {
   background:
-    var(--site-surface);
+    radial-gradient(ellipse at 5% 8%, #eaf1df, transparent 48%), #f8faf4;
   padding: 24px 28px 80px;
-  color: #1f3629;
+  color: #193c2d;
 }
 .booking-wrap {
   max-width: 1240px;
@@ -13,12 +13,12 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 10px;
-  color: #608e73;
+  color: #73806e;
   font-size: 12px;
   margin-bottom: 38px;
 }
 .booking-breadcrumb a {
-  color: #496c58;
+  color: #50664f;
   text-decoration: none;
 }
 .booking-breadcrumb a:hover {
@@ -37,7 +37,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  color: #466e57;
+  color: #50783c;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.2em;
@@ -47,28 +47,28 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--site-surface);
-  box-shadow: 0 0 0 5px #d1eadb;
+  background: #7fa44f;
+  box-shadow: 0 0 0 5px #e3edce;
 }
 .glass-site #main-content .booking-story h1 {
   font-size: clamp(36px, 3.5vw, 54px);
   line-height: 1.13;
   font-weight: 650;
   letter-spacing: -0.045em;
-  color: #1e3628;
+  color: #173d2b;
   margin: 0 0 22px;
   text-wrap: balance;
 }
 .booking-story h1 em {
   font-family: Georgia, serif;
   font-weight: 400;
-  color: #4b765d;
+  color: #618140;
 }
 .glass-site #main-content .booking-lead {
   font-size: 16px;
   line-height: 1.75;
   max-width: 470px;
-  color: #537a63;
+  color: #61705d;
   margin: 0 0 22px;
 }
 .booking-chips {
@@ -82,16 +82,16 @@
   gap: 7px;
   font-size: 11px;
   padding: 8px 10px;
-  border: 1px solid #cce2d5;
+  border: 1px solid #d9e3cb;
   border-radius: 99px;
-  color: #476955;
+  color: #536e42;
 }
 .booking-photo {
   position: relative;
   margin: 30px 0 28px;
   overflow: hidden;
   border-radius: 20px;
-  background: var(--site-surface);
+  background: #224c35;
 }
 .booking-photo img {
   display: block;
@@ -103,13 +103,13 @@
 }
 .booking-photo figcaption {
   padding: 15px 20px;
-  background: var(--site-surface);
-  color: #eaf6ef;
+  background: #1b4934;
+  color: #f4f8e9;
   font-size: 14px;
 }
 .booking-photo figcaption > span {
   display: block;
-  color: #a7cfb8;
+  color: #c4d4a2;
   font-size: 9px;
   letter-spacing: 0.16em;
   margin-bottom: 5px;
@@ -118,7 +118,7 @@
   font-size: 18px;
   font-weight: 650;
   margin: 0 0 18px;
-  color: #284333;
+  color: #204b34;
 }
 .booking-next ol {
   padding: 0;
@@ -137,47 +137,47 @@
   place-items: center;
   flex: 0 0 31px;
   height: 31px;
-  border: 1px solid #cbe1d4;
+  border: 1px solid #d8e2ca;
   border-radius: 50%;
   font-size: 11px;
   font-weight: 650;
-  color: #567e67;
+  color: #6b894b;
 }
 .glass-site #main-content .booking-next h3 {
   margin: 0 0 5px;
   font-size: 14px;
   font-weight: 650;
-  color: #375041;
+  color: #34533b;
 }
 .glass-site #main-content .booking-next p {
   margin: 0;
   font-size: 13px;
   line-height: 1.65;
-  color: #5b856c;
+  color: #6e7967;
 }
 .booking-contact {
   display: block;
-  border-top: 1px solid #d5e8dd;
+  border-top: 1px solid #dfe6d7;
   padding-top: 20px;
   margin-top: 25px;
   font-size: 13px;
-  color: #5a836b;
+  color: #6c7964;
   text-decoration: none;
 }
 .booking-contact span {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: #325842;
+  color: #28623d;
   font-weight: 650;
   margin-left: 3px;
 }
 .booking-card {
-  background: var(--site-surface);
-  border: 1px solid #dbeae1;
+  background: #fff;
+  border: 1px solid #e3e9dc;
   padding: 30px;
   border-radius: 24px;
-  box-shadow: 0 18px 55px #2a433410;
+  box-shadow: 0 18px 55px #294a2310;
 }
 .booking-card-heading {
   display: flex;
@@ -190,14 +190,14 @@
   flex: 0 0 50px;
   height: 50px;
   border-radius: 15px;
-  color: #3c634c;
-  background: var(--site-surface);
+  color: #456d32;
+  background: #edf3e1;
 }
 .glass-site #main-content .booking-card-heading p {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.18em;
-  color: #649277;
+  color: #7b8b6b;
   margin: 0 0 6px;
 }
 .glass-site #main-content .booking-card-heading h2 {
@@ -205,12 +205,12 @@
   font-weight: 650;
   line-height: 1.2;
   letter-spacing: -0.03em;
-  color: #2a3e32;
+  color: #25432c;
   margin: 0;
 }
 .glass-site #main-content .booking-form-intro {
   font-size: 13px;
-  color: #649378;
+  color: #7a8572;
   margin: 18px 0 24px;
 }
 .booking-fields {
@@ -228,7 +228,7 @@
   align-items: center;
   margin: 24px 0 16px;
   padding-top: 20px;
-  border-top: 1px solid #e7f1eb;
+  border-top: 1px solid #edf0e8;
 }
 .booking-section-title:first-of-type {
   margin-top: 0;
@@ -236,12 +236,12 @@
 .booking-section-title > span {
   font-size: 10px;
   font-weight: 600;
-  color: #6a997e;
+  color: #83996a;
 }
 .glass-site #main-content .booking-section-title h3 {
   font-size: 14px;
   font-weight: 650;
-  color: #354f40;
+  color: #345035;
   margin: 0;
 }
 .booking-field-grid {
@@ -258,20 +258,20 @@
   font-size: 12px;
   line-height: 1.4;
   font-weight: 550;
-  color: #415f4e;
+  color: #4b5e42;
   margin-bottom: 8px;
 }
 .glass-site #main-content .booking-card .field em {
-  color: #5c876e;
+  color: #748b58;
 }
 .glass-site #main-content .booking-card .field :is(input, select, textarea) {
   width: 100%;
   min-width: 0;
   max-width: 100%;
   min-height: 46px;
-  border: 1px solid #d5e8dd;
-  background: var(--site-surface);
-  color: #2f4538;
+  border: 1px solid #dfe5d8;
+  background: #fbfcf8;
+  color: #294b32;
   border-radius: 10px;
   padding: 11px 12px;
   font-size: 13px;
@@ -282,14 +282,14 @@
   .booking-card
   .field
   :is(input, textarea)::placeholder {
-  color: #76a288;
+  color: #8c9682;
 }
 .glass-site
   #main-content
   .booking-card
   .field
   :is(input, select, textarea):focus {
-  outline: 2px solid #608f74;
+  outline: 2px solid #779b54;
   outline-offset: 2px;
 }
 .booking-format {
@@ -312,17 +312,17 @@
   gap: 8px;
   min-height: 78px;
   padding: 12px 6px;
-  border: 1px solid #d5e8dd;
+  border: 1px solid #dfe5d8;
   border-radius: 11px;
-  color: #628f75;
+  color: #78836e;
   font-size: 11px;
   cursor: pointer;
   text-align: center;
 }
 .booking-format label.selected {
-  color: #3e5b4a;
-  background: var(--site-surface);
-  border-color: #83ab94;
+  color: #386138;
+  background: #f0f6e7;
+  border-color: #99b678;
 }
 .booking-format input {
   position: absolute;
@@ -331,7 +331,7 @@
   height: 1px;
 }
 .booking-format label:focus-within {
-  outline: 2px solid #608f74;
+  outline: 2px solid #779b54;
   outline-offset: 2px;
 }
 .booking-format-check {
@@ -346,7 +346,7 @@
   font-size: 11px;
   line-height: 1.6;
   margin: 10px 0 20px;
-  color: #649378;
+  color: #7c886f;
 }
 .booking-time-note svg {
   flex-shrink: 0;
@@ -359,7 +359,7 @@
   margin: 20px 0;
   font-size: 11px;
   line-height: 1.7;
-  color: #5d886f;
+  color: #717e67;
   cursor: pointer;
 }
 .booking-consent input {
@@ -370,7 +370,7 @@
   margin-top: 2px;
 }
 .booking-consent a {
-  color: #3f5e4c;
+  color: #3e6637;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -385,13 +385,13 @@
   border: 0;
   border-radius: 12px;
   color: #fff;
-  background: var(--site-surface);
+  background: #235539;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
 }
 .booking-submit:hover {
-  background: var(--site-surface);
+  background: #173e29;
 }
 .booking-submit:disabled {
   cursor: wait;
@@ -399,7 +399,7 @@
 }
 .booking-submit:focus-visible,
 .booking-contact:focus-visible {
-  outline: 2px solid #608f74;
+  outline: 2px solid #779b54;
   outline-offset: 4px;
 }
 .glass-site #main-content .booking-private {
@@ -407,7 +407,7 @@
   gap: 6px;
   align-items: center;
   justify-content: center;
-  color: #66967a;
+  color: #7d8874;
   font-size: 10px;
   line-height: 1.6;
   margin: 14px 0 0;
@@ -423,25 +423,25 @@
 }
 .booking-success {
   padding-top: 35px;
-  color: #41604e;
+  color: #47663b;
 }
 .booking-success:focus {
   outline: none;
 }
 .glass-site #main-content .booking-success h3 {
-  color: #2e4738;
+  color: #274e32;
   font-size: 26px;
   line-height: 1.3;
   margin: 18px 0 12px;
 }
 .glass-site #main-content .booking-success p {
   font-size: 14px;
-  color: #5a846b;
+  color: #6d7c62;
   line-height: 1.8;
 }
 .booking-success dl {
-  background: var(--site-surface);
-  border: 1px solid #d9e9e0;
+  background: #f4f8ed;
+  border: 1px solid #e3ebd7;
   padding: 20px;
   border-radius: 14px;
   display: grid;
@@ -449,19 +449,19 @@
   margin: 24px 0;
 }
 .booking-success dt {
-  color: #628f75;
+  color: #75876a;
   font-size: 11px;
   margin-bottom: 5px;
 }
 .booking-success dd {
   margin: 0;
-  color: #344d3e;
+  color: #315035;
   font-size: 14px;
   font-weight: 600;
 }
 .booking-confirmation-note {
   padding-left: 14px;
-  border-left: 2px solid #b0d3bf;
+  border-left: 2px solid #c7d4af;
 }
 .booking-success .button {
   margin-top: 16px;
