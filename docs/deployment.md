@@ -7,13 +7,13 @@
 - **Supabase Storage:** uploaded images, PDFs and partnership documents in the private `wbf-files` bucket.
 - Bundled files under `public/` deploy with the website. Temporary shopping-bag/UI preferences may remain in the browser until a submission is completed.
 
-The current workspace already points to `qpxwshgvrscluvfixiyl`. The earlier migration verified 402 records across 27 application tables. The original 11 uploaded objects (9,587,611 bytes) are preserved in `outputs/storage-backup/` with SHA-256 checksums. Those bytes still need importing into Storage. This code change does not publish a Vercel deployment or activate Storage without its server key.
+The current workspace points to `wdnftqhhnmoqubjlmsmi` (Seoul). On 10 December 2026, the historical 402-record backup and current local PGlite data were merged into 412 records across 27 application tables, preserving historical revisions. All three SQL migrations were applied and every imported row was verified. All 11 uploaded objects (9,587,611 bytes) were copied to the private `wbf-files` bucket and checksum-verified; all 10 database-referenced media files passed the storage check. The source backups remain under ignored `outputs/`. Vercel publication is pending. The production build, 16 PostgreSQL tests, 8 Storage tests, and 28 runtime checks passed. A signed 5 MiB private upload and authenticated download were checksum-verified, with anonymous access denied. For the local production preview, use `http://localhost:5173` so the request origin matches Next.js.
 
-## 1. Finish Supabase configuration locally
+## 1. Supabase configuration and verification
 
-Use Node 22. The current `.env.local` already contains the database connection. Preserve it. In a new checkout, copy `.env.example` to `.env.local` and fill the variables.
+Use Node 22. The current `.env.local` already contains the working database connection and Storage server key. Preserve it. In a new checkout, copy `.env.example` to `.env.local` and fill the variables.
 
-From Supabase **Settings → API Keys**, copy a server secret key into `.env.local` as `SUPABASE_SECRET_KEY`. A legacy `SUPABASE_SERVICE_ROLE_KEY` is also supported. The publishable key and database password do not replace this Storage credential. Keep secrets out of chat, Git and frontend variables.
+For a new environment, obtain a server secret key from Supabase **Settings → API Keys** and set `SUPABASE_SECRET_KEY`. A legacy `SUPABASE_SERVICE_ROLE_KEY` is also supported. The publishable key and database password do not replace this Storage credential. Keep secrets out of chat, Git and frontend variables.
 
 ```sh
 npm ci
@@ -47,8 +47,8 @@ Add these **server environment variables** under Project Settings → Environmen
 
 | Variable | Value / purpose |
 | --- | --- |
-| `DATABASE_URL` | Supabase transaction-pooler URI on port 6543; username `postgres.qpxwshgvrscluvfixiyl`; password must be URL-encoded |
-| `SUPABASE_URL` | `https://qpxwshgvrscluvfixiyl.supabase.co` |
+| `DATABASE_URL` | Supabase transaction-pooler URI on port 6543; username `postgres.wdnftqhhnmoqubjlmsmi`; password must be URL-encoded |
+| `SUPABASE_URL` | `https://wdnftqhhnmoqubjlmsmi.supabase.co` |
 | `SUPABASE_SECRET_KEY` | Server secret from Supabase API Keys |
 | `SUPABASE_STORAGE_BUCKET` | `wbf-files` |
 | `CRON_SECRET` | Existing random value in `.env.local`; authorizes daily staging cleanup |

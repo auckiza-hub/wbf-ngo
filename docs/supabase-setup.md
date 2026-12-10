@@ -1,8 +1,8 @@
 # Supabase setup
 
-The app has one database provider: Supabase PostgreSQL. It connects from the Vercel Node runtime to the transaction pooler with strict TLS and prepared statements disabled. Uploaded bytes use private Supabase Storage; table metadata alone does not migrate files.
+Production and the current local configuration use Supabase PostgreSQL. PGlite remains available only for isolated local development and tests. The app connects from the Vercel Node runtime to the transaction pooler with strict TLS and prepared statements disabled. Uploaded bytes use private Supabase Storage; table metadata alone does not migrate files.
 
-Follow [the deployment guide](deployment.md) for the exact variables, migration/import commands and Vercel settings. The existing database has already received the 27-table data migration; do not reimport account data or edit applied migration files. The new `0002_upload_tickets.sql` migration still needs applying as part of deployment preparation.
+Follow [the deployment guide](deployment.md) for the exact variables, migration/import commands and Vercel settings. Project `wdnftqhhnmoqubjlmsmi` received the verified 412-record, 27-table migration on 10 December 2026. All three migrations, including `0002_upload_tickets.sql`, are applied. All 11 backed-up files are verified in private Supabase Storage. Do not reimport account data or edit applied migration files. Vercel publication remains pending.
 
 - Schema: `db/schema.ts`.
 - PostgreSQL migrations: `supabase/migrations/`.

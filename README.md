@@ -14,7 +14,7 @@ npm run storage:setup
 npm run dev -- --hostname 127.0.0.1
 ```
 
-The current workspace already has `.env.local` and migrated database records. Do not overwrite it or bootstrap another administrator. Storage activation requires `SUPABASE_SECRET_KEY`; see the setup guide to import the preserved uploaded files.
+The current workspace already has `.env.local` and migrated database records. Do not overwrite it or bootstrap another administrator. Supabase Storage is configured and the 11 preserved uploaded files have been imported and checksum-verified. See the deployment guide for the completed migration and pending Vercel publication.
 
 Open the printed local URL (normally http://127.0.0.1:5173). In another terminal, create the first administrator:
 
