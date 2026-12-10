@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Play, X } from "lucide-react";
+import { ArrowUpRight, Play, X } from "lucide-react";
 import { lockPageScroll } from "@/lib/scroll-lock";
 import stories from "@/lib/instagram-reels.json";
 
@@ -98,14 +98,6 @@ export function StoriesMotion() {
             );
           })}
         </div>
-        <div className="stories-controls">
-          <button type="button" aria-label="Previous story" onClick={() => change(-1)}><ArrowLeft size={20} /></button>
-          <select className="stories-select" aria-label="Choose a reel" value={active} onChange={(event) => setActive(Number(event.target.value))}>
-            {stories.map((story, index) => <option key={story.id} value={index}>{index + 1} / {stories.length} · {story.title}</option>)}
-          </select>
-          <button type="button" aria-label="Next story" onClick={() => change(1)}><ArrowRight size={20} /></button>
-        </div>
-        <p className="stories-status" aria-live="polite" aria-atomic="true">{active + 1} / {stories.length} · {stories[active].title}</p>
       </div>
       <dialog ref={dialog} className="stories-player" aria-labelledby="stories-player-title" onCancel={() => setPlaying(null)} onClose={() => setPlaying(null)} onClick={(event) => { if (event.target === event.currentTarget) setPlaying(null); }}>
         {playing !== null && <div className="stories-player-inner">
