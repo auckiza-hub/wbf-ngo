@@ -33,14 +33,15 @@
   .glass-site .masthead-topline .masthead-location :is(strong, small) { color: #2f4438; }
   .glass-site .wbf-masthead .masthead-bar {
     grid-template-columns: 44px minmax(0, 1fr) 44px;
-    padding: 4px 18px 14px;
+    padding: 2px 14px 8px;
+    gap: 4px;
     background: transparent;
     box-shadow: none;
   }
-  .glass-site .wbf-masthead .brand-full { grid-column: 2; justify-self: center; gap: 8px; }
-  .glass-site .wbf-masthead .brand-full > img { width: 36px; height: 36px; filter: none; }
+  .glass-site .wbf-masthead .brand-full { grid-column: 2; justify-self: center; gap: 7px; }
+  .glass-site .wbf-masthead .brand-full > img { width: 32px; height: 32px; filter: none; }
   .glass-site .wbf-masthead .brand-full :is(strong, small) { color: #1f3729; }
-  .glass-site .wbf-masthead .brand-full strong { font-size: 23px; }
+  .glass-site .wbf-masthead .brand-full strong { font-size: 20px; }
   .glass-site .wbf-masthead .brand-full small { font-size: 8px; }
   .glass-site .wbf-masthead .brand-wordmark { padding-left: 0; border: 0; }
   .glass-site .wbf-masthead .masthead-toggle { grid-column: 1; }
@@ -56,8 +57,36 @@
   .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle):focus-visible {
     outline-color: #325741;
   }
-  .glass-site .masthead-panel { border-radius: 26px 26px 0 0; }
-  .glass-site .masthead-panel :is(.header-action, .masthead-search, .masthead-nav-label, .masthead-mega) { border-radius: 18px; }
+  .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle) svg { width: 20px; height: 20px; }
+  .glass-site .masthead-panel {
+    padding: 12px 14px max(24px, env(safe-area-inset-bottom));
+    border-radius: 20px 20px 0 0;
+  }
+  .glass-site .masthead-panel :is(.header-action, .masthead-search, .masthead-nav-label, .masthead-mega) { border-radius: 14px; }
+  .glass-site .masthead-panel .masthead-actions { gap: 6px; margin-bottom: 12px; }
+  .glass-site .masthead-panel .masthead-actions :is(a.header-action, button.header-action) {
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .glass-site .masthead-panel .masthead-actions svg { width: 16px; height: 16px; }
+  .glass-site .masthead-panel .masthead-nav-item + .masthead-nav-item { margin-top: 0; }
+  .glass-site .masthead-panel .masthead-nav-label { min-height: 44px; }
+  .glass-site .masthead-panel .masthead-nav-label > a {
+    min-height: 44px;
+    padding: 10px 8px;
+    font-size: 13px;
+    line-height: 22px;
+  }
+  .glass-site .masthead-panel .masthead-nav-label > button { width: 44px; height: 44px; min-height: 44px; }
+  .glass-site .masthead-panel .masthead-nav-label > button svg { width: 16px; height: 16px; }
+  .glass-site .masthead-panel .masthead-mega { padding: 8px; margin-bottom: 8px; }
+  .glass-site .masthead-panel :is(.masthead-mega-links > a, .header-account-menu > a, .header-account-menu > button) {
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
   .glass-site .wbf-masthead .masthead-panel {
     --nav-ink: #33714d;
     background: var(--site-surface);

@@ -86,3 +86,13 @@
     min-height: 44px;
   }
 }
+
+@media (max-width: 700px) {
+  .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search {
+    min-height: 46px;
+    margin-top: 4px;
+    padding: 0 4px 0 14px;
+  }
+  .glass-site .wbf-masthead .masthead-search .search-pill-divider { height: 22px; margin-inline: 6px; }
+  .glass-site .wbf-masthead .masthead-search :is(a, button) svg { width: 18px; height: 18px; }
+}
