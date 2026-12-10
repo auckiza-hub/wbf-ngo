@@ -79,9 +79,9 @@
 .glass-site .portal-hero-shade {
   background: linear-gradient(
     90deg,
-    #4a3024e0,
-    #5b3d2b7d 42%,
-    #7b513812 70%,
+    #ecddcae0,
+    #ecddca7d 42%,
+    #ecddca12 70%,
     transparent
   );
 }
@@ -121,7 +121,7 @@
   color: #e6d2ba;
 }
 .glass-site .work-hero-shade {
-  background: linear-gradient(90deg, #4a3024e6, #5c3d2b80 48%, #79503608);
+  background: linear-gradient(90deg, #ecddcae6, #ecddca80 48%, #ecddca08);
 }
 .glass-site .our-story-panel {
   background: var(--site-surface);
@@ -166,8 +166,8 @@
   }
   .glass-site .work-hero-shade {
     background:
-      linear-gradient(90deg, #4a3024ec, #5c3d2b99),
-      linear-gradient(0deg, #4a3024de, transparent 85%);
+      linear-gradient(90deg, #ecddcaec, #ecddca99),
+      linear-gradient(0deg, #ecddcade, transparent 85%);
   }
 }
 @media (prefers-reduced-transparency: reduce) {

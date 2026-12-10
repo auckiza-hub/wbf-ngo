@@ -70,6 +70,8 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 /* Keep green type readable where content sits above original photography. */
 .glass-site.is-home .portal-hero-copy,
 .glass-site.is-interior .page-hero:not(.image-first) .page-hero-copy,
+.glass-site .foundation-poster-copy,
+.glass-site .about-photo-hero-copy,
 .glass-site .our-story-content,
 .glass-site .stories-reel-caption,
 .glass-site .emerald-auth-story,
@@ -83,6 +85,12 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 .glass-site .stories-reel-caption {
   padding: 12px 14px;
   border-radius: 14px;
+}
+
+/* Text on the About and Team photo posters also uses an opaque light surface. */
+.glass-site :is(.about-cinematic-poster-title, .core-team-poster-title,
+  .about-cinematic-poster-footer, .core-team-poster-footer) {
+  background: var(--site-surface);
 }
 .glass-site .forest-footer {
   border-top: 1px solid #c9a887;

@@ -403,12 +403,12 @@ summary:focus-visible {
   background:
     linear-gradient(
       90deg,
-      #261c15 1%,
-      #261c15f5 23%,
-      #261c15b8 43%,
-      #261c1515 76%
+      #ecddca 1%,
+      #ecddcaf5 23%,
+      #ecddcab8 43%,
+      #ecddca15 76%
     ),
-    linear-gradient(0deg, #261c1550, transparent 50%);
+    linear-gradient(0deg, #ecddca50, transparent 50%);
 }
 .hero-inner {
   display: flex;
@@ -3819,8 +3819,8 @@ td .inline-button {
   }
   .hero-shade {
     background:
-      linear-gradient(90deg, #261c15e8, #261c1580 70%, #261c1545),
-      linear-gradient(0deg, #261c15cf, transparent 30%);
+      linear-gradient(90deg, #ecddcae8, #ecddca80 70%, #ecddca45),
+      linear-gradient(0deg, #ecddcacf, transparent 30%);
   }
   .hero-copy {
     max-width: 470px;
@@ -11402,7 +11402,7 @@ html {
 }
 .work-hero-shade {
   z-index: -1;
-  background: linear-gradient(90deg, #281c12f5 0%, #302218e8 23%, #2a1f16b8 42%, #31251c38 64%, transparent 83%);
+  background: linear-gradient(90deg, #ecddcaf5 0%, #ecddcae8 23%, #ecddcab8 42%, #ecddca38 64%, transparent 83%);
 }
 .work-hero-content {
   position: relative;
@@ -11507,7 +11507,7 @@ html {
 }
 @media (max-width: 900px) {
   .work-hero-photo { object-position: 60% 40%; }
-  .work-hero-shade { background: linear-gradient(90deg, #281c12f5, #2a1f16ca 48%, #2a1f1635); }
+  .work-hero-shade { background: linear-gradient(90deg, #ecddcaf5, #ecddcaca 48%, #ecddca35); }
   .work-hero h1 { font-size: clamp(48px, 7.2vw, 64px); }
   .work-hero-description { max-width: 75%; }
   .work-hero-pillars { gap: 14px; }
@@ -11516,7 +11516,7 @@ html {
 }
 @media (max-width: 600px) {
   .work-hero-photo { object-position: 67% center; }
-  .work-hero-shade { background: linear-gradient(90deg, #281c12ec, #2f2218a8), linear-gradient(0deg, #291e15de, transparent 85%); }
+  .work-hero-shade { background: linear-gradient(90deg, #ecddcaec, #ecddcaa8), linear-gradient(0deg, #ecddcade, transparent 85%); }
   .work-hero-content { padding-top: 26px; padding-bottom: 77px; }
   .work-hero-breadcrumb { margin-bottom: 28px; }
   .work-hero h1 { font-size: clamp(39px, 10.8vw, 62px); margin-bottom: 28px; }

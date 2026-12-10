@@ -23,9 +23,9 @@
   background: linear-gradient(
     90deg,
     transparent 27%,
-    #2619101f 45%,
-    #261910c4 73%,
-    #261910e3
+    #ecddca1f 45%,
+    #ecddcac4 73%,
+    #ecddcae3
   );
 }
 .foundation-poster-inner {
@@ -419,9 +419,9 @@
   .foundation-poster-shade {
     background: linear-gradient(
       0deg,
-      #25190ff5,
-      #25190fcc 35%,
-      #25190f33 70%,
+      #ecddcaf5,
+      #ecddcacc 35%,
+      #ecddca33 70%,
       transparent
     );
   }

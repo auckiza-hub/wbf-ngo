@@ -34,8 +34,8 @@
   z-index: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, #31231808 25%, #31231820 75%),
-    linear-gradient(0deg, #31231838, transparent 45%);
+    linear-gradient(90deg, #ecddca08 25%, #ecddca20 75%),
+    linear-gradient(0deg, #ecddca38, transparent 45%);
 }
 .glass-site .page-hero-inner {
   position: relative;
@@ -262,7 +262,7 @@
   }
   .glass-site.is-interior .page-hero-shade {
     height: 261px;
-    background: linear-gradient(0deg, #4a3024, transparent 28%);
+    background: linear-gradient(0deg, #ecddca, transparent 28%);
   }
   .glass-site .page-hero-inner {
     display: block;

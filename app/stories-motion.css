@@ -11,7 +11,7 @@
 .stories-reel { position: absolute; top: 24px; left: 50%; width: 292px; aspect-ratio: 9 / 16; padding: 0; border: 4px solid #fff; border-radius: 26px; overflow: hidden; background: var(--site-surface); cursor: pointer; color: white; text-align: left; box-shadow: 0 20px 42px #37281d26, 0 2px 6px #37281d12; transform: translateX(calc(-50% + var(--story-offset) * 260px)) scale(.86) rotateY(calc(var(--story-offset) * -23deg)) rotateZ(calc(var(--story-offset) * 4deg)); transition: transform 480ms cubic-bezier(.2,.7,.2,1), box-shadow 300ms ease; }
 .stories-reel[data-active="true"] { transform: translateX(-50%) scale(1); box-shadow: 0 28px 50px #37281d30, 0 4px 12px #37281d14; }
 .stories-reel > img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
-.stories-reel-shade { position: absolute; inset: 0; background: linear-gradient(180deg, #1b120b59, transparent 25%, transparent 50%, #1a110bed); pointer-events: none; }
+.stories-reel-shade { position: absolute; inset: 0; background: linear-gradient(180deg, #ecddca59, transparent 25%, transparent 50%, #ecddcaed); pointer-events: none; }
 .stories-reel-badge { position: absolute; top: 14px; left: 14px; display: flex; align-items: center; gap: 7px; background: var(--site-surface); border: 1px solid #ffffff66; border-radius: 999px; padding: 8px 11px; font-size: 10px; letter-spacing: .1em; backdrop-filter: blur(10px); }
 .stories-reel-play { position: absolute; top: 45%; left: 50%; transform: translate(-50%,-50%); width: 62px; height: 62px; display: grid; place-items: center; border: 1px solid #ffffffb3; border-radius: 50%; background: var(--site-surface); backdrop-filter: blur(10px); box-shadow: 0 4px 24px #0002; }
 .stories-reel-play > svg { margin-left: 3px; }

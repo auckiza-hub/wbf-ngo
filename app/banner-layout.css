@@ -25,9 +25,9 @@
   height: 100%;
   background: linear-gradient(90deg,
       transparent 22%,
-      #21160e20 46%,
-      #21160eb8 77%,
-      #21160edb);
+      #ecddca20 46%,
+      #ecddcab8 77%,
+      #ecddcadb);
   pointer-events: none;
 }
 
@@ -202,9 +202,9 @@
 
   .glass-site .page-hero:not(.image-first) .page-hero-shade {
     background: linear-gradient(0deg,
-        #24180ff2,
-        #24180fc7 37%,
-        #24180f40 67%,
+        #ecddcaf2,
+        #ecddcac7 37%,
+        #ecddca40 67%,
         transparent 88%);
   }
 

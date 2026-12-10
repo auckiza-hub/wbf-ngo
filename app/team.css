@@ -28,11 +28,11 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    #120c08e8 0%,
-    #120c08b0 28%,
-    #120c0832 55%,
-    #120c0845 70%,
-    #120c08ed 100%
+    #ecddcae8 0%,
+    #ecddcab0 28%,
+    #ecddca32 55%,
+    #ecddca45 70%,
+    #ecddcaed 100%
   );
 }
 .core-team-hero::before {

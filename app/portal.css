@@ -220,9 +220,9 @@
   z-index: 1;
   background: linear-gradient(
     90deg,
-    #2b1c11de 0%,
-    #32241995 42%,
-    #37291f20 68%,
+    #ecddcade 0%,
+    #ecddca95 42%,
+    #ecddca20 68%,
     transparent
   );
 }
