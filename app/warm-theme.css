@@ -57,7 +57,6 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 
 /* White backgrounds continue across every public page section. */
 .glass-site #main-content > section,
-.glass-site .forest-footer,
 .glass-site .emerald-auth,
 .glass-site.is-store #main-content,
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled],
@@ -88,12 +87,23 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
 }
 
 .glass-site.is-home .portal-hero-copy {
-  background: var(--site-surface);
+  --site-ink: #fff;
+  background: transparent;
   border: 0;
   border-radius: 0;
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+}
+
+.glass-site.is-home #main-content .portal-hero-copy h1 {
+  font-weight: 900;
+}
+.glass-site.is-home .portal-hero-copy :is(h1, .eyebrow, .portal-hero-description, .portal-hero-secondary) {
+  text-shadow: 0 2px 12px #08120ca6 !important;
+}
+.glass-site.is-home .portal-hero-actions .button.light {
+  --site-ink: #173e2e;
 }
 
 /* Text on the About and Team photo posters also uses an opaque light surface. */
@@ -102,10 +112,12 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
   background: var(--site-surface);
 }
 .glass-site .forest-footer {
-  border-top: 1px solid #87c9a3;
+  --site-ink: #f2faf5;
+  background: #174a2b;
+  border-top: 1px solid #3f8056;
 }
 .glass-site .forest-footer :is(.footer-column, .footer-bottom, .footer-bottom nav a + a) {
-  border-color: #73b99066;
+  border-color: #c7e2d14d;
 }
 .glass-site #main-content :is(.button, .banner-primary),
 .glass-site #main-content :is(.button, .banner-primary):hover {

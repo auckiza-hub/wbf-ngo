@@ -321,7 +321,7 @@ export const Handshake = dimensionalIcon(
   HandshakeOutline,
   "handshake",
 );
-export const Heart = dimensionalIcon("Heart", HeartOutline, "heart");
+export const Heart = HeartOutline;
 export const HeartHandshake = dimensionalIcon(
   "HeartHandshake",
   HeartHandshakeOutline,

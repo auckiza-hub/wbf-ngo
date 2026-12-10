@@ -1,5 +1,6 @@
 /* Shared header palette for every viewport, including desktop and tablet. */
 .glass-site .wbf-masthead :is(.masthead-donate, .mobile-contribute) > .lucide-heart {
+  --site-ink: #ed0000;
   color: #ed0000;
   fill: none;
 }

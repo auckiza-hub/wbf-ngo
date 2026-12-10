@@ -1,6 +1,7 @@
 "use client";
 
 import { forwardRef, useId, type SVGProps } from "react";
+import { Heart } from "lucide-react";
 import { iconArtwork } from "../icons/artwork";
 
 export type RealisticIconName =
@@ -80,6 +81,13 @@ export const RealisticIcon = forwardRef<
   ref,
 ) {
   const uid = `object-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  if (name === "heart") {
+    return (
+      <Heart ref={ref} size={size} className={className} {...props}>
+        {children}
+      </Heart>
+    );
+  }
   return (
     <svg
       ref={ref}
