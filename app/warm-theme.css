@@ -1,13 +1,18 @@
-/* Finishing touches for the brown / beige palette, shared by every route. */
+/* Light brown and cream finishes, shared by every route. */
 :root {
-  --warm-canvas: #faf6ef;
+  --warm-canvas: #fcf8f2;
   --warm-paper: #fffdf8;
-  --warm-sand: #f0e5d5;
+  --warm-sand: #f4eadc;
   --warm-line: #dfcdb8;
   --warm-ink: #493226;
   --warm-muted: #756453;
-  --warm-accent: #795036;
-  --warm-deep: #4a3024;
+  --warm-accent: #946b4e;
+  --warm-deep: #735039;
+  --warm-tan: #d4b493;
+  --warm-tan-hover: #c5a17b;
+  --brand-brown: #a37c5d;
+  --brand-action: var(--warm-accent);
+  --brand-deep: var(--warm-deep);
   --ivory: var(--warm-canvas);
   --paper: var(--warm-paper);
   --ink: var(--warm-ink);
@@ -26,7 +31,7 @@ body { background: var(--warm-canvas); }
   --glass-border: #e8dac7;
   --glass-shadow: 0 12px 36px #5b3d2b0c, inset 0 1px 0 #fffdf8;
   color: var(--warm-ink);
-  background: linear-gradient(135deg, #faf6ef, #f3eadc 60%, #fbf8f2);
+  background: linear-gradient(135deg, #fcf8f2, #f7efe4 60%, #fffaf4);
 }
 
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled],
@@ -59,13 +64,45 @@ body { background: var(--warm-canvas); }
   background: linear-gradient(115deg, #eee0cc, #fbf6ed 52%, #eaddca);
   border-top: 1px solid #e1ceb6;
 }
-.glass-site :is(.portal-account-band, .community-callout-action) {
-  background: linear-gradient(120deg, #795036, #513627);
-  border-color: #b9997266;
+.glass-site :is(.portal-account-band, .community-callout-action, .portal-pathfinder) {
+  background: linear-gradient(120deg, #e7d3ba, #d7b895);
+  border-color: #c8a785;
+  color: var(--warm-ink);
 }
 .glass-site .forest-footer {
-  background: linear-gradient(120deg, #4a3024, #64442f);
-  border-top: 1px solid #a9845c;
+  background: linear-gradient(120deg, #ecddca, #dcc0a0);
+  border-top: 1px solid #c9a887;
+  color: var(--warm-ink);
+}
+
+.glass-site #main-content :is(.portal-account-band, .community-callout-action, .portal-pathfinder)
+  :is(h2, h3, p, p:not(.eyebrow), label, a, .eyebrow, .community-callout-kicker),
+.glass-site .site-footer.forest-footer :is(h3, p, a, strong, small, .footer-bottom, .photo-disclosure) {
+  color: var(--warm-ink);
+}
+.glass-site .forest-footer :is(.footer-column > a, .footer-bottom nav a):hover {
+  color: #6c482f;
+}
+.glass-site .forest-footer :is(.footer-column, .footer-bottom, .footer-bottom nav a + a) {
+  border-color: #b996733d;
+}
+.glass-site .portal-account-panel {
+  background: #fffaf280;
+  border-color: #fffaf2b3;
+}
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary) {
+  background: var(--warm-tan);
+  border-color: #c2a07b;
+  color: #3e2b20;
+}
+.glass-site #main-content :is(.button, .banner-primary):not(.light):not(.secondary):hover {
+  background: var(--warm-tan-hover);
+  border-color: #b59069;
+  color: #342319;
+}
+.glass-site .wbf-masthead.emerald-glass-header[data-scrolled]
+  :is(.masthead-nav-label, .header-action, .masthead-location, .brand-full strong, .brand-full small, .brand-tagline) {
+  color: #876044;
 }
 
 /* Original logo pixels are never recolored by the surrounding theme. */
