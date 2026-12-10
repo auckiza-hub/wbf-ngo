@@ -7,13 +7,13 @@
   --nav-ink: #714b33;
   --nav-glass: #fff;
   --nav-edge: #eae3db;
-  background: #fff;
+  background: var(--site-surface);
   color: #714b33;
   border-bottom: 1px solid #eae3db;
   box-shadow: 0 4px 18px #49322608;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel) {
-  background: #fff;
+  background: var(--site-surface);
   color: #714b33;
   border-color: #eae3db;
   box-shadow: none;
@@ -26,7 +26,7 @@
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .brand-wordmark { border-color: #eae3db; }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-search, .header-action, .masthead-toggle, .mobile-contribute, .masthead-location) {
-  background: #fff;
+  background: var(--site-surface);
   color: #714b33;
   border-color: #e4dbd0;
   box-shadow: none;
@@ -41,12 +41,12 @@
   opacity: 1;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-nav-label {
-  background: #fff;
+  background: var(--site-surface);
   border-color: transparent;
   box-shadow: none;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
-  background: linear-gradient(115deg, #ffffffed, #f7f3eede 55%, #ffffffeb);
+  background: var(--site-surface);
   color: #714b33;
   border-color: #ffffffd9;
   box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 #e9e2d999, 0 20px 48px #37271a24;
@@ -58,12 +58,12 @@
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .header-account-summary small { color: #6c5849; }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .header-account-menu > button, .masthead-mega-heading > button) {
-  background: #fff;
+  background: var(--site-surface);
   color: #714b33;
   border-color: #eae3db;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.header-action:hover, .masthead-toggle:hover, .mobile-contribute:hover, .masthead-location:hover, .masthead-nav-label:hover, .masthead-nav-label:focus-within, .masthead-nav-item.is-active > .masthead-nav-label, .masthead-mega-links > a:hover, .masthead-mega-links > a[aria-current="page"], .header-account-menu > a:hover, .header-account-menu > button:hover) {
-  background: #f6f2ee;
+  background: var(--site-surface);
   color: #503520;
   border-color: #ded3c5;
   box-shadow: none;
@@ -133,25 +133,25 @@
 }
 /* Glass tiles share the same treatment across all navigation groups. */
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .masthead-mega-heading > button) {
-  background: linear-gradient(125deg, #ffffffb8, #ffffff52);
+  background: var(--site-surface);
   border-color: #ffffffd9;
   box-shadow: inset 0 1px 0 #ffffffeb, 0 3px 12px #37281d08;
   transition: background 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega-links > a, .header-account-menu > a, .masthead-mega-heading > button):is(:hover, :focus-visible, [aria-current="page"]) {
-  background: linear-gradient(125deg, #ffffffeb, #eee6dccc);
+  background: var(--site-surface);
   border-color: #d1c0ac;
   color: #472f1d;
   box-shadow: inset 0 1px 0 #fff, 0 6px 18px #422e1f14;
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
-    background: #f8f5f2;
+    background: var(--site-surface);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] :is(.masthead-mega, .header-account-menu) {
-    background: #f8f5f2;
+    background: var(--site-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }

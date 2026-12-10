@@ -6,13 +6,7 @@
     0 14px 38px #37281c12, inset 0 1px 0 #fff, inset 0 -1px 0 #ffffff60;
 }
 .glass-site {
-  background: linear-gradient(
-    125deg,
-    #ebe4dc,
-    #f6f3f0 34%,
-    #eee9e2 68%,
-    #f6f3f0
-  );
+  background: var(--site-surface);
   --portal-green: #443021;
   --terra: #5e4939;
   --terra-dark: #422f20;
@@ -39,7 +33,7 @@
 }
 .glass-site .wbf-masthead {
   border: 0;
-  background: #faf7f3c9;
+  background: var(--site-surface);
   box-shadow: 0 5px 25px #36261a14;
   backdrop-filter: blur(28px) saturate(135%);
   -webkit-backdrop-filter: blur(28px) saturate(135%);
@@ -49,7 +43,7 @@
   justify-content: space-between;
   gap: 20px;
   padding: 4px 24px;
-  background: #38291d;
+  background: var(--site-surface);
   color: #f9f7f5;
   font-size: 11px;
   line-height: 1.6;
@@ -115,7 +109,7 @@
   width: 100%;
   display: flex;
   min-height: 40px;
-  background: #ffffffa6;
+  background: var(--site-surface);
   border: 1px solid #e4dbd0;
   border-radius: 10px;
 }
@@ -134,7 +128,7 @@
   padding: 8px 8px;
 }
 .glass-site .masthead-donate {
-  background: linear-gradient(130deg, #543c29, #37271a);
+  background: var(--site-surface);
   border-radius: 10px;
   min-height: 40px;
   box-shadow: 0 5px 14px #42302220;
@@ -187,7 +181,7 @@
   box-shadow: 0 14px 38px #37281c24;
 }
 .glass-site .masthead-dropdown {
-  background: #f9f6f3f5;
+  background: var(--site-surface);
   backdrop-filter: blur(28px);
   -webkit-backdrop-filter: blur(28px);
 }
@@ -207,7 +201,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #3d2d20;
+  background: var(--site-surface);
 }
 .glass-site .portal-hero-photo {
   position: absolute;
@@ -245,7 +239,7 @@
   padding: 34px;
   border: 1px solid #ffffff57;
   border-radius: 20px;
-  background: #37271b80;
+  background: var(--site-surface);
   box-shadow:
     0 15px 45px #26191029,
     inset 0 1px 0 #ffffff30;
@@ -279,7 +273,7 @@
   gap: 20px;
 }
 .glass-site .portal-hero-actions .button.light {
-  background: #f7f2eb;
+  background: var(--site-surface);
   border-color: #fff;
   color: #423023;
   font-size: 13px;
@@ -298,7 +292,7 @@
   bottom: 15px;
   right: 0;
   padding: 4px 9px;
-  background: #322419ad;
+  background: var(--site-surface);
   border: 1px solid #ffffff35;
   border-radius: 5px;
   color: #f6f2ee;
@@ -327,7 +321,7 @@
   flex: 0 0 clamp(210px, 14vw, 230px);
   width: clamp(210px, 14vw, 230px);
   min-width: 0;
-  background: #ffffffb8;
+  background: var(--site-surface);
   border: 1px solid #fff;
   border-radius: 14px;
   box-shadow: var(--glass-shadow);
@@ -360,7 +354,7 @@
   padding: 24px;
   border-radius: 24px;
   border: 1px solid #fff;
-  background: #ffffffa8;
+  background: var(--site-surface);
   box-shadow: var(--glass-shadow);
   backdrop-filter: blur(26px);
   -webkit-backdrop-filter: blur(26px);
@@ -406,7 +400,7 @@
 .portal-events,
 .portal-discovery-card,
 .portal-principle-grid article {
-  background: #ffffff99;
+  background: var(--site-surface);
   border: 1px solid #fff;
   box-shadow: var(--glass-shadow);
   border-radius: 22px;
@@ -476,7 +470,7 @@
   padding: 16px;
   border: 1px solid #e4dbcf;
   border-radius: 13px;
-  background: #f9f7f4ad;
+  background: var(--site-surface);
   transition: border-color 0.2s;
 }
 .portal-event-card:hover {
@@ -547,7 +541,7 @@
   margin: 0;
 }
 .glass-site .portal-discovery {
-  background: #e9e1d866;
+  background: var(--site-surface);
   border-block: 1px solid #ffffffc7;
 }
 .portal-discovery-grid {
@@ -581,7 +575,7 @@
 }
 .portal-pathfinder {
   padding: 32px;
-  background: linear-gradient(140deg, #543e2eee, #37271bed);
+  background: var(--site-surface);
   border: 1px solid #9a856b;
   box-shadow:
     0 18px 40px #3b2b1e1c,
@@ -618,7 +612,7 @@
   min-height: 50px;
   padding: 12px;
   border: 1px solid #ffffff70;
-  background: #ffffffee;
+  background: var(--site-surface);
   color: #433428;
   border-radius: 10px;
   font-size: 14px;
@@ -638,7 +632,7 @@
   margin-top: 22px;
 }
 .portal-account-band {
-  background: linear-gradient(120deg, #443020, #5d4532);
+  background: var(--site-surface);
   padding: 55px 0;
   color: #fff;
   border-block: 1px solid #927d64;
@@ -663,7 +657,7 @@
 }
 .portal-account-panel {
   border: 1px solid #ffffff70;
-  background: #ffffff17;
+  background: var(--site-surface);
   box-shadow:
     inset 0 1px 0 #ffffff30,
     0 14px 38px #26190f26;
@@ -794,7 +788,7 @@
     right: 12px;
     margin: 0;
     padding: 18px;
-    background: #f8f5f2f7;
+    background: var(--site-surface);
     border: 1px solid #fff;
     border-radius: 16px;
     box-shadow: 0 15px 35px #37281c26;
@@ -826,7 +820,7 @@
     position: static;
     box-shadow: none;
     padding: 0 10px 10px;
-    background: #ffffff90;
+    background: var(--site-surface);
   }
   .portal-hero-copy {
     width: 68%;
@@ -914,7 +908,7 @@
     height: 40px;
   }
   .portal-hero-stage {
-    background: #443123;
+    background: var(--site-surface);
   }
   .glass-site .portal-hero-photo {
     position: relative;
@@ -935,7 +929,7 @@
     width: 100%;
     margin-top: -28px;
     padding: 25px 22px;
-    background: #36271cd9;
+    background: var(--site-surface);
     border-color: #ffffff54;
   }
   .glass-site #main-content .portal-hero-copy h1 {
@@ -1069,14 +1063,14 @@
     --glass-surface: #faf8f6;
   }
   .portal-hero-copy {
-    background: #3f2e21;
+    background: var(--site-surface);
   }
   .portal-intro-card,
   .portal-feature-card,
   .portal-events,
   .portal-discovery-card,
   .portal-principle-grid article {
-    background: #faf8f6;
+    background: var(--site-surface);
   }
 }
 
@@ -1095,13 +1089,13 @@
   padding: 6px 11px;
   border: 1px solid #e1d6c9;
   border-radius: 20px;
-  background: #ffffff80;
+  background: var(--site-surface);
   color: #604f42;
   font: 600 12px var(--sans);
   cursor: pointer;
 }
 .portal-partner-pause:hover {
-  background: #fff;
+  background: var(--site-surface);
 }
 .portal-partner-viewport {
   overflow-x: auto;
@@ -1131,7 +1125,7 @@
     box-shadow 220ms ease;
 }
 .portal-partner-grid li:has(a:is(:hover, :focus-visible)) {
-  background: #ffffffed;
+  background: var(--site-surface);
   box-shadow:
     0 8px 22px #45362a26,
     inset 0 1px 0 #fff;

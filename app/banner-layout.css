@@ -3,7 +3,7 @@
 .glass-site.is-home .portal-hero-stage {
   display: block;
   position: relative;
-  background: #36281d;
+  background: var(--site-surface);
 }
 
 .glass-site.is-interior .page-hero:not(.image-first)>.page-hero-photo,
@@ -110,7 +110,7 @@
 }
 
 .glass-site .page-hero:not(.image-first) .page-hero-topics span {
-  background: #25190f59;
+  background: var(--site-surface);
   border-color: #ffffff4d;
   color: #f6f1eb;
   font-size: 11px;
@@ -119,7 +119,7 @@
 
 .glass-site .page-hero:not(.image-first) .button.light,
 .glass-site.is-home .portal-hero-actions .button.light {
-  background: #f6f1ea;
+  background: var(--site-surface);
   color: #422f21;
   font-size: 13px;
   min-height: 46px;
@@ -140,12 +140,12 @@
 
 .glass-site.is-home .portal-photo-note {
   font-size: 9px;
-  background: #25190f66;
+  background: var(--site-surface);
 }
 
 /* The shop keeps its artwork behind its copy too. */
 .glass-site .shop-hero {
-  background: #f1ece5;
+  background: var(--site-surface);
 }
 
 .shop-hero-visual {
@@ -245,7 +245,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(0deg, #f1ece5, #f1ece5f5 48%, transparent 85%);
+    background: var(--site-surface);
   }
 
   .shop-hero-visual img {

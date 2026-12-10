@@ -1,9 +1,6 @@
 .admin-app {
   background:
-    radial-gradient(ellipse at 7% 10%, #d6c4adb3, transparent 42%),
-    radial-gradient(ellipse at 88% 12%, #e8d5be8c, transparent 40%),
-    radial-gradient(ellipse at 78% 65%, #dbccba9c, transparent 45%),
-    linear-gradient(135deg, #f3efeb, #f7f5f2 48%, #f0ebe4);
+    var(--site-surface);
   background-attachment: fixed;
   color: #28201a;
   --muted: #806957;
@@ -19,7 +16,7 @@
   bottom: 12px;
   left: 12px;
   padding: 27px 16px 20px;
-  background: linear-gradient(155deg, #ffffffcc, #f9f5f1a6);
+  background: var(--site-surface);
   color: #6c594a;
   border: 1px solid #ffffffd9;
   border-radius: 26px;
@@ -70,7 +67,7 @@
   gap: 13px;
 }
 .admin-app .admin-sidebar nav a.active {
-  background: linear-gradient(125deg, #4c331f, #5e3f27 55%, #775236);
+  background: var(--site-surface);
   color: white;
   box-shadow:
     0 7px 20px #4c331f2b,
@@ -78,7 +75,7 @@
 }
 .admin-app .admin-sidebar nav a:hover:not(.active) {
   color: #533824;
-  background: #f3efea;
+  background: var(--site-surface);
 }
 .admin-app .admin-sidebar nav a svg {
   flex-shrink: 0;
@@ -102,8 +99,7 @@
   border: 1px solid #bda58866;
   border-radius: 20px;
   background:
-    radial-gradient(ellipse at 100% 0, #aa937873, transparent 70%),
-    linear-gradient(145deg, #48301ded, #372416f2);
+    var(--site-surface);
   box-shadow:
     0 12px 28px #4a321f1a,
     inset 0 1px 0 #ffffff30;
@@ -128,7 +124,7 @@
   gap: 8px;
   padding: 9px 12px;
   border-radius: 24px;
-  background: #e7d0b4;
+  background: var(--site-surface);
   color: #3c2818;
   font-size: 10px;
   font-weight: 650;
@@ -142,7 +138,7 @@
   min-height: 74px;
   height: auto;
   margin: 16px 24px 8px;
-  background: var(--admin-glass);
+  background: var(--site-surface);
   backdrop-filter: blur(24px) saturate(135%);
   -webkit-backdrop-filter: blur(24px) saturate(135%);
   border: 1px solid #ffffffc9;
@@ -158,7 +154,7 @@
   color: #3e3229;
 }
 .admin-app .admin-avatar {
-  background: linear-gradient(135deg, #f3ede5, #d9ccbc);
+  background: var(--site-surface);
   border: 2px solid #ffffffc9;
   box-shadow: 0 3px 10px #5d402a20;
   color: #574232;
@@ -173,7 +169,7 @@
   padding: 10px 15px;
   border: 1px solid #ffffffb3;
   border-radius: 30px;
-  background: #ffffff66;
+  background: var(--site-surface);
   box-shadow: inset 0 1px 3px #59453509;
   color: #8e7461;
   margin-left: auto;
@@ -222,7 +218,7 @@
   max-width: 690px;
 }
 .admin-app .button {
-  background: linear-gradient(125deg, #543823, #6e492d);
+  background: var(--site-surface);
   border: 1px solid #785235;
   color: white;
   border-radius: 12px;
@@ -233,12 +229,12 @@
     0 5px 14px #4f342020;
 }
 .admin-app .button.secondary {
-  background: #ffffff99;
+  background: var(--site-surface);
   border-color: #ffffffd9;
   color: #5d4737;
 }
 .admin-app .button:hover {
-  background: #5a3c25;
+  background: var(--site-surface);
   color: white;
 }
 .admin-app .button.small {
@@ -285,7 +281,7 @@
   padding: 21px 24px;
   border: 1px solid #ffffffe0;
   border-radius: 24px;
-  background: var(--admin-glass);
+  background: var(--site-surface);
   box-shadow: var(--admin-glass-shadow);
   backdrop-filter: blur(22px) saturate(125%);
   -webkit-backdrop-filter: blur(22px) saturate(125%);
@@ -296,8 +292,7 @@
 }
 .admin-app .admin-stat:first-child {
   background:
-    radial-gradient(ellipse at 100% 0, #b3977566, transparent 70%),
-    linear-gradient(140deg, #3c2818f2, #634229e8);
+    var(--site-surface);
   color: white;
   border-color: #cbb09066;
   box-shadow:
@@ -305,16 +300,16 @@
     inset 0 1px 0 #f4e9dc45;
 }
 .admin-app .admin-stat:nth-child(3) {
-  background: linear-gradient(135deg, #f9f3ebb3, #ffffff78);
+  background: var(--site-surface);
 }
 .admin-app .admin-stat:nth-child(4) {
-  background: linear-gradient(135deg, #fbf7f3b3, #ffffff78);
+  background: var(--site-surface);
 }
 .admin-app .admin-stat > span {
   position: static;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, #f8f3edd9, #e5dbcf73);
+  background: var(--site-surface);
   border: 1px solid #ffffff99;
   color: #624e3f;
   border-radius: 15px;
@@ -323,7 +318,7 @@
   margin-bottom: 17px;
 }
 .admin-app .admin-stat:first-child > span {
-  background: #ebdecd;
+  background: var(--site-surface);
   color: #432c1b;
 }
 .admin-app .admin-stat > p {
@@ -353,7 +348,7 @@
   color: #d5c7b5;
 }
 .admin-app .admin-card {
-  background: var(--admin-glass);
+  background: var(--site-surface);
   border: 1px solid #ffffffd9;
   border-radius: 26px;
   padding: 25px;
@@ -411,7 +406,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background: #f9f7f4;
+  background: var(--site-surface);
   border: 1px solid #fff;
   box-shadow: inset 0 2px 10px #5c463614;
 }
@@ -441,13 +436,13 @@
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #462e1c;
+  background: var(--site-surface);
 }
 .admin-product-legend .legend-1 {
-  background: #a3835c;
+  background: var(--site-surface);
 }
 .admin-product-legend .legend-2 {
-  background: #e0d1bf;
+  background: var(--site-surface);
 }
 .admin-product-legend strong {
   margin-left: auto;
@@ -481,13 +476,7 @@
 .admin-app .bar-chart {
   height: 235px;
   border-bottom: 1px solid #eee8e0;
-  background: repeating-linear-gradient(
-    to top,
-    transparent,
-    transparent 45px,
-    #f4f0eb 45px,
-    #f4f0eb 46px
-  );
+  background: var(--site-surface);
   padding: 20px 10px 0;
   overflow-x: auto;
   gap: 20px;
@@ -498,11 +487,11 @@
 .admin-app .bar-chart > div > div {
   width: 28px;
   border-radius: 10px 10px 0 0;
-  background: linear-gradient(0deg, #916442, #c0a788);
+  background: var(--site-surface);
   margin-inline: auto;
 }
 .admin-app .bar-chart > div:nth-child(even) > div {
-  background: linear-gradient(0deg, #462e1c, #735137);
+  background: var(--site-surface);
 }
 .admin-app .bar-chart span {
   font-size: 10px;
@@ -540,10 +529,10 @@
   color: #aa9883;
 }
 .admin-app .activity-dot {
-  background: #a0896c;
+  background: var(--site-surface);
 }
 .admin-app .admin-toolbar {
-  background: var(--admin-glass);
+  background: var(--site-surface);
   padding: 16px;
   border: 1px solid #ffffffc9;
   box-shadow: var(--admin-glass-shadow);
@@ -555,20 +544,20 @@
 .admin-app .table-scroll {
   border: 1px solid #ffffffd9;
   border-radius: 18px;
-  background: #ffffff8c;
+  background: var(--site-surface);
   box-shadow: var(--admin-glass-shadow);
 }
 .admin-app .admin-card .table-scroll {
   border: 0;
   border-radius: 10px;
-  background: #ffffff29;
+  background: var(--site-surface);
   box-shadow: none;
 }
 .admin-app table {
   font-size: 12px;
 }
 .admin-app th {
-  background: #f2eee980;
+  background: var(--site-surface);
   color: #8c735f;
   font-size: 10px;
   padding: 14px 16px;
@@ -591,7 +580,7 @@
   margin-top: 4px;
 }
 .admin-app .table-button {
-  background: #f6f2ee;
+  background: var(--site-surface);
   color: #694e3a;
   border: 1px solid #e6ddd3;
   border-radius: 9px;
@@ -601,7 +590,7 @@
 .admin-app .field input,
 .admin-app .field select,
 .admin-app .field textarea {
-  background: #ffffff99;
+  background: var(--site-surface);
   border: 1px solid #eae2d9;
   border-radius: 11px;
   color: #524338;
@@ -621,12 +610,12 @@
   font-size: 12px;
 }
 .admin-app .modal-backdrop {
-  background: #26190f70;
+  background: var(--site-surface);
   backdrop-filter: blur(8px);
   padding: 24px;
 }
 .admin-app .editor-modal {
-  background: linear-gradient(140deg, #fefdfbe8, #f9f7f4ed);
+  background: var(--site-surface);
   backdrop-filter: blur(28px) saturate(120%);
   -webkit-backdrop-filter: blur(28px) saturate(120%);
   border: 1px solid #fff;
@@ -643,11 +632,11 @@
 .admin-app .modal-header .icon-button {
   color: #866e5c;
   border-radius: 50%;
-  background: #f3efea;
+  background: var(--site-surface);
 }
 .admin-app .product-editor .product-upload {
   border-radius: 16px;
-  background: #f7f4f0;
+  background: var(--site-surface);
 }
 .admin-app .store-management-stats {
   gap: 14px;
@@ -655,13 +644,13 @@
 .admin-app .store-management-stats > span {
   border: 1px solid #ffffffd9;
   border-radius: 16px;
-  background: var(--admin-glass);
+  background: var(--site-surface);
   box-shadow: var(--admin-glass-shadow);
   padding: 18px 20px;
 }
 .admin-app .store-management-filters {
   border-radius: 16px;
-  background: #ffffffa6;
+  background: var(--site-surface);
   border: 1px solid #ede6de;
   padding: 16px;
 }
@@ -676,7 +665,7 @@
   border-radius: 20px;
   color: #684d39;
   border: 1px solid #e9e1d8;
-  background: white;
+  background: var(--site-surface);
 }
 .admin-app .status {
   border-radius: 20px;
@@ -695,7 +684,7 @@
   border: 1px solid #ffffffd9;
   border-radius: 22px;
   padding: 28px;
-  background: linear-gradient(120deg, #f2e8dca6, #ffffff8c);
+  background: var(--site-surface);
   box-shadow: var(--admin-glass-shadow);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -711,7 +700,7 @@
   height: 48px;
   border-radius: 15px;
   color: #664a34;
-  background: #e5dbcf;
+  background: var(--site-surface);
   margin-bottom: 15px;
 }
 .admin-app #main-content .employee-intro h2 {
@@ -740,7 +729,7 @@
   gap: 10px;
   width: min(420px, 100%);
   padding: 11px 15px;
-  background: #ffffff99;
+  background: var(--site-surface);
   color: #9e8a71;
   border: 1px solid #ece5dd;
   border-radius: 13px;
@@ -773,7 +762,7 @@
   height: 35px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: #efeae3;
+  background: var(--site-surface);
   color: #755f4e;
   font-size: 13px;
   font-weight: 650;
@@ -784,7 +773,7 @@
   gap: 14px;
   padding: 20px;
   border: 1px solid #e3d8cb;
-  background: #f8f3ed;
+  background: var(--site-surface);
   border-radius: 16px;
   margin-block: 20px;
   color: #755c49;
@@ -823,7 +812,7 @@
   padding: 18px;
   border-radius: 14px;
   border: 1px solid #e8dfd5;
-  background: #f6f2ee;
+  background: var(--site-surface);
   color: #765b46;
 }
 .employee-access-preview > svg {
@@ -948,7 +937,7 @@
     width: 35px;
     height: 35px;
     place-items: center;
-    background: #ece5dc;
+    background: var(--site-surface);
     color: #69513f;
     border-radius: 10px;
   }
@@ -1060,10 +1049,10 @@
     ) {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
-    background: #fcfaf8;
+    background: var(--site-surface);
   }
   .admin-app .admin-stat:first-child {
-    background: #4c331f;
+    background: var(--site-surface);
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1105,7 +1094,7 @@
   padding: 24px;
   border: 1px solid #d8cbba;
   border-radius: 20px;
-  background: #f8f4f0;
+  background: var(--site-surface);
   margin-block: 20px;
 }
 .registration-credentials-heading {

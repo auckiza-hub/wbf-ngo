@@ -2,7 +2,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #35261a;
+  background: var(--site-surface);
   color: white;
 }
 .foundation-poster > img,
@@ -75,7 +75,7 @@
   margin: 0;
 }
 .foundation-topic-nav {
-  background: #f7f4f0;
+  background: var(--site-surface);
   border-bottom: 1px solid #e6ddd3;
 }
 .foundation-topic-nav > div {
@@ -96,10 +96,10 @@
 }
 .foundation-topic-nav a[aria-current="page"] {
   color: white;
-  background: #523b2b;
+  background: var(--site-surface);
 }
 .foundation-topic-nav a:hover {
-  background: #eae2d9;
+  background: var(--site-surface);
   color: #412e20;
 }
 .foundation-purpose-grid {
@@ -110,11 +110,11 @@
 .foundation-purpose-grid article {
   padding: clamp(26px, 3vw, 48px);
   border-radius: 26px;
-  background: #f6f1eb;
+  background: var(--site-surface);
   border: 1px solid #e6ddd3;
 }
 .foundation-purpose-grid article:nth-child(2) {
-  background: #f1ede7;
+  background: var(--site-surface);
 }
 .foundation-purpose-grid article > svg {
   display: block;
@@ -130,7 +130,7 @@
 }
 .foundation-band {
   padding-block: 60px;
-  background: #f3eee9;
+  background: var(--site-surface);
   border-block: 1px solid #e9e1d7;
 }
 .foundation-content-grid {
@@ -140,7 +140,7 @@
 }
 .foundation-content-grid > :is(article, a) {
   padding: 30px;
-  background: #fff;
+  background: var(--site-surface);
   border: 1px solid #e8dfd5;
   border-radius: 22px;
   min-width: 0;
@@ -257,7 +257,7 @@
   padding: 28px;
   border: 1px solid #e4dbcf;
   border-radius: 22px;
-  background: #ffffff9c;
+  background: var(--site-surface);
 }
 .governance-practice h3 {
   color: #44362b;
@@ -285,11 +285,11 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] {
-  background: #ffffff;
+  background: var(--site-surface);
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] {
-  background: #f9f4ed;
+  background: var(--site-surface);
 }
 
 .governance-banner-title {
@@ -309,11 +309,11 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] .governance-breadcrumbs-bar {
-  background: #ffffff;
+  background: var(--site-surface);
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-breadcrumbs-bar {
-  background: #f9f4ed;
+  background: var(--site-surface);
 }
 
 .governance-breadcrumbs-bar nav {
@@ -354,11 +354,11 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] .governance-artwork-full-banner {
-  background: #ffffff;
+  background: var(--site-surface);
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-artwork-full-banner {
-  background: #f9f4ed;
+  background: var(--site-surface);
 }
 
 .governance-artwork-full-banner > img {
@@ -473,7 +473,7 @@
   padding: 28px;
   border: 1px solid #e8dfd5;
   border-radius: 22px;
-  background: #ffffffb3;
+  background: var(--site-surface);
 }
 .thematic-contact-strip {
   padding-top: 0;
@@ -510,7 +510,7 @@
   padding: 28px;
   border: 1px solid #e8dfd5;
   border-radius: 22px;
-  background: #ffffffb3;
+  background: var(--site-surface);
 }
 .initiative-contact-strip,
 .initiative-workshop {
@@ -524,7 +524,7 @@
   padding: 30px;
   border: 1px solid #e8dfd5;
   border-radius: 22px;
-  background: white;
+  background: var(--site-surface);
 }
 .initiative-workshop-card > div {
   flex: 1 1 240px;
@@ -572,7 +572,7 @@
   margin-bottom: 28px;
   border: 1px solid #e8dfd5;
   border-radius: 16px;
-  background: #f3eee9;
+  background: var(--site-surface);
   color: #5d4d40;
   font-size: 14px;
   line-height: 1.7;
@@ -594,7 +594,7 @@
 }
 .resource-policy-links {
   padding-block: 30px;
-  background: #f6f3ef;
+  background: var(--site-surface);
 }
 .resource-policy-links h2 {
   font-size: clamp(25px, 2.6vw, 36px);
@@ -610,7 +610,7 @@
 }
 
 .policy-library {
-  background: #f7f4f0;
+  background: var(--site-surface);
   border-bottom: 1px solid #e8dfd5;
 }
 .policy-library-heading {
@@ -658,7 +658,7 @@
   overflow: hidden;
   border: 1px solid #e8dfd5;
   border-radius: 16px;
-  background: #fff;
+  background: var(--site-surface);
   text-decoration: none;
   transition: border-color 180ms ease, box-shadow 180ms ease;
 }

@@ -3,7 +3,7 @@
   padding: 32px clamp(20px, 5vw, 80px) 0;
   color: #3b3129;
   background:
-    radial-gradient(ellipse at 25% 0%, #f2eee9, transparent 60%), #e7ded3;
+    var(--site-surface);
 }
 .partner-portal-footer {
   width: min(1280px, 100%);
@@ -38,7 +38,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(ellipse at 23% 43%, #32251b70, transparent 53%);
+  background: var(--site-surface);
   pointer-events: none;
 }
 .partner-portal-story {
@@ -88,7 +88,7 @@
   padding: 40px 32px 30px;
   border: 1.5px solid #ffffffe0;
   border-radius: 34px;
-  background: linear-gradient(140deg, #f8f5f18c, #efe9e26b);
+  background: var(--site-surface);
   box-shadow:
     9px 16px 26px #3b302836,
     inset 1px 1px 1px #ffffffbf;
@@ -145,7 +145,7 @@
   border: 1px solid #ffffffdb;
   border-bottom-color: #dccfc0;
   border-radius: 40px;
-  background: #fffffff0;
+  background: var(--site-surface);
   color: #3b3028;
   color-scheme: light;
   font-size: 13px;
@@ -174,7 +174,7 @@
 }
 .partner-portal .emerald-password-toggle:hover {
   color: #42362d;
-  background: #f0ebe4;
+  background: var(--site-surface);
 }
 .partner-portal .emerald-auth-panel a {
   color: #4c3e34;
@@ -189,7 +189,7 @@
   padding: 12px 38px;
   border: 1px solid #4f4035;
   border-radius: 40px;
-  background: #3a2f27;
+  background: var(--site-surface);
   color: #fff;
   font-size: 15px;
   font-weight: 600;
@@ -198,7 +198,7 @@
     inset 0 1px 1px #ffffff24;
 }
 .partner-portal .emerald-auth-submit:hover {
-  background: #2e231a;
+  background: var(--site-surface);
   filter: none;
 }
 .partner-portal .emerald-auth-submit:disabled {
@@ -240,7 +240,7 @@
   content: "";
   flex: 1;
   height: 1px;
-  background: #6b574852;
+  background: var(--site-surface);
 }
 .partner-regular-login a {
   display: inline-flex;
@@ -266,12 +266,12 @@
 }
 .partner-portal .emerald-auth-panel .notice.error {
   color: #852626;
-  background: #fff0ed;
+  background: var(--site-surface);
   border-color: #d6a299;
 }
 .partner-portal .emerald-auth-panel .notice:not(.error) {
   color: #45372c;
-  background: #f5f0ea;
+  background: var(--site-surface);
   border-color: #b2a28e;
 }
 .glass-site #main-content .partner-portal .emerald-auth-switch {
@@ -283,7 +283,7 @@
   left: 24px;
   top: -100px;
   z-index: 100;
-  background: #fff;
+  background: var(--site-surface);
   padding: 12px 18px;
   border-radius: 8px;
 }
@@ -325,7 +325,7 @@
     text-align: center;
   }
   .partner-portal-layout::before {
-    background: linear-gradient(#f2eee8b3, transparent 40%);
+    background: var(--site-surface);
   }
   .glass-site #main-content .partner-portal-eyebrow {
     font-size: 9px;
@@ -351,7 +351,7 @@
   }
   .partner-form-shell {
     padding: 28px 23px;
-    background: #f2eee9c9;
+    background: var(--site-surface);
     border-radius: 28px;
   }
   .glass-site #main-content .partner-portal .emerald-auth-panel h2 {

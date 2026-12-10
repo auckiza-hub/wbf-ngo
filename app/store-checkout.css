@@ -10,7 +10,7 @@
   padding: 12px 24px;
 }
 .is-store .product-detail .shop-product-actions .shop-buy-now {
-  background: #775033;
+  background: var(--site-surface);
   border-color: #775033;
 }
 .shop-product-quantity {
@@ -24,7 +24,7 @@
   border: 1px solid #e1d7cb;
   border-radius: 10px;
   padding: 8px 12px;
-  background: white;
+  background: var(--site-surface);
 }
 .is-store .product-detail .shop-stock-status {
   color: #6b4b32;
@@ -105,7 +105,7 @@
 }
 .checkout-steps i {
   height: 1px;
-  background: #e6ddd2;
+  background: var(--site-surface);
   flex: 1;
 }
 .checkout-steps .complete {
@@ -127,7 +127,7 @@
   gap: 18px;
 }
 .checkout-section {
-  background: #ffffffd9;
+  background: var(--site-surface);
   border: 1px solid #fff;
   border-radius: 20px;
   overflow: hidden;
@@ -144,7 +144,7 @@
   place-items: center;
   width: 34px;
   height: 34px;
-  background: #f0eae3;
+  background: var(--site-surface);
   border-radius: 10px;
   color: #765f4e;
   flex-shrink: 0;
@@ -161,7 +161,7 @@
   border: 0;
   border-radius: 10px;
   padding: 8px 12px;
-  background: #f5f2ee;
+  background: var(--site-surface);
   color: #6e5847;
   font: inherit;
   font-size: 11px;
@@ -189,7 +189,7 @@
   color: #7f6856;
 }
 .is-store .checkout-address .field input {
-  background: #fbfaf8;
+  background: var(--site-surface);
   color: #483a2f;
   border: 1px solid #e9e1d7;
   border-radius: 11px;
@@ -233,7 +233,7 @@
   cursor: pointer;
 }
 .checkout-payment-options > label.selected {
-  background: #f7f2ed;
+  background: var(--site-surface);
   border-color: #ad9b86;
 }
 .checkout-payment-options input {
@@ -305,7 +305,7 @@
 .checkout-summary {
   position: sticky;
   top: 25px;
-  background: white;
+  background: var(--site-surface);
   border: 1px solid #fff;
   padding: 25px;
   border-radius: 20px;
@@ -328,7 +328,7 @@
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: #f5f1ec;
+  background: var(--site-surface);
   color: #a28f77;
   display: grid;
   place-items: center;
@@ -385,7 +385,7 @@
 .checkout-success,
 .checkout-empty {
   text-align: center;
-  background: white;
+  background: var(--site-surface);
   border-radius: 24px;
   padding: 60px 25px;
   margin-block: 40px;
@@ -426,12 +426,12 @@
 .status-shipped,
 .status-delivered {
   color: #634732;
-  background: #f0e9e1;
+  background: var(--site-surface);
 }
 .status-payment_pending,
 .status-paid_review {
   color: #946625;
-  background: #fbefda;
+  background: var(--site-surface);
 }
 @media (max-width: 800px) {
   .checkout-layout {

@@ -7,7 +7,7 @@
   overflow: hidden;
   min-height: 560px;
   height: clamp(560px, 49vw, 780px);
-  background: #19120c;
+  background: var(--site-surface);
   color: #fff;
 }
 .about-cinematic-hero-photo {
@@ -115,11 +115,11 @@
   border: 1px solid #d6bc9c66;
   border-radius: 30px;
   color: #fbf8f4;
-  background: #291e15cc;
+  background: var(--site-surface);
   font-size: 13px;
 }
 .about-cinematic-poster-footer a:hover {
-  background: #523e2e;
+  background: var(--site-surface);
 }
 @media (max-width: 700px) {
   .about-cinematic-hero {
@@ -162,7 +162,7 @@
   min-height: clamp(460px, 40vw, 600px);
   overflow: hidden;
   padding: 0;
-  background: #342418;
+  background: var(--site-surface);
   color: #fff;
 }
 .about-photo-hero > img {
@@ -184,7 +184,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: linear-gradient(90deg, transparent 42%, #3424184d 47%, #342418 52%);
+  background: var(--site-surface);
 }
 .about-photo-hero-inner {
   min-width: 0;
@@ -251,13 +251,13 @@
     right: 0;
     bottom: 100%;
     height: 44px;
-    background: linear-gradient(0deg, #342418, transparent);
+    background: var(--site-surface);
   }
   .about-photo-hero nav { margin-bottom: 24px; }
   .glass-site #main-content .about-photo-hero h1 { font-size: clamp(32px, 8vw, 44px); }
 }
 .glass-site .about-overview {
-  background: #fff;
+  background: var(--site-surface);
   padding-block: clamp(40px, 6vw, 88px);
 }
 .about-overview-grid {
@@ -302,10 +302,10 @@
   border-radius: 20px;
 }
 .glass-site .about-overview-purpose .about-overview-vision {
-  background: linear-gradient(110deg, #efe9e2, #f7f4f1);
+  background: var(--site-surface);
 }
 .glass-site .about-overview-purpose .about-overview-mission {
-  background: linear-gradient(110deg, #eadecf, #f5f0ea);
+  background: var(--site-surface);
   border-color: #e6ddd2;
 }
 .glass-site .about-overview-purpose h3 {
@@ -377,7 +377,7 @@
   padding: 30px;
   border: 1px solid #e8e0d6;
   border-radius: 22px;
-  background: linear-gradient(135deg, #fffffff5, #f9f5f1d9);
+  background: var(--site-surface);
   box-shadow: 0 10px 32px #37291e10;
 }
 .about-values-cards svg {
@@ -414,7 +414,7 @@
   color: #453529;
 }
 .about-explore-cards > a:hover {
-  background: #f4efe8;
+  background: var(--site-surface);
   border-color: #c1ab90;
 }
 .about-explore-cards svg {
@@ -426,7 +426,7 @@
   overflow: hidden;
   border: 1px solid #e8e0d6;
   border-radius: 22px;
-  background: #ffffffd9;
+  background: var(--site-surface);
 }
 .about-registration-grid > div {
   padding: 22px 28px;
@@ -451,7 +451,7 @@
   margin-top: 48px;
   padding: 32px;
   border-radius: 22px;
-  background: #f0eae3;
+  background: var(--site-surface);
   border: 1px solid #e2d8cb;
 }
 .about-locations ul {
@@ -467,7 +467,7 @@
   border: 1px solid #e3d9cd;
   border-radius: 10px;
   color: #524337;
-  background: #ffffffcf;
+  background: var(--site-surface);
   font-size: 13px;
 }
 @media (max-width: 1000px) {
@@ -505,7 +505,7 @@
   position: relative;
   margin-top: 0;
   overflow: hidden;
-  background: #4a3024;
+  background: var(--site-surface);
   color: #fff;
 }
 .about-banner-photo {
@@ -527,10 +527,10 @@
 .glass-site.is-about
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: linear-gradient(120deg, #4a3024, #5b4433);
+  background: var(--site-surface);
 }
 .glass-site .about-banner-link {
-  background: #f4eee6dc;
+  background: var(--site-surface);
   border: 1px solid #ffffff99;
   border-radius: 14px;
   box-shadow:
@@ -576,7 +576,7 @@
     margin-inline: auto;
     border: 1px solid #ffffff52;
     border-radius: 22px;
-    background: linear-gradient(125deg, #ffffff0c, transparent 65%), #4a3024e6;
+    background: var(--site-surface);
     box-shadow:
       0 16px 46px #34261b26,
       inset 0 1px 0 #ffffff12;
@@ -618,12 +618,12 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .about-banner-copy {
-    background: #4a3024;
+    background: var(--site-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
   .glass-site .about-banner-link {
-    background: #f4eee6;
+    background: var(--site-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }

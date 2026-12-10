@@ -73,7 +73,7 @@
   }
 }
 .glass-site .header-downloads[aria-current="page"] {
-  background: #ffffff26;
+  background: var(--site-surface);
   border-color: #e4d3bf;
 }
 @media (min-width: 1400px) {
@@ -97,13 +97,12 @@
 }
 .downloads-page {
   color: #34281f;
-  background: #f8f6f3;
+  background: var(--site-surface);
 }
 .downloads-intro {
   padding: 28px 0 48px;
   background:
-    radial-gradient(ellipse at 90% 20%, #e2d8cc, transparent 50%),
-    linear-gradient(120deg, #f4eee7, #f0eae3);
+    var(--site-surface);
   border-bottom: 1px solid #e7ded4;
 }
 .downloads-intro nav {
@@ -145,7 +144,7 @@
   width: 130px;
   height: 130px;
   flex-shrink: 0;
-  background: #ffffff70;
+  background: var(--site-surface);
   border: 1px solid white;
   border-radius: 34px;
   color: #664a34;
@@ -177,7 +176,7 @@
   align-items: center;
   gap: 10px;
   padding: 0 15px;
-  background: white;
+  background: var(--site-surface);
   border: 1px solid #e5dcd1;
   border-radius: 12px;
   width: min(100%, 340px);
@@ -214,7 +213,7 @@
   font-size: 13px;
   font-weight: 600;
   color: #645244;
-  background: white;
+  background: var(--site-surface);
   border: 1px solid #eae2d9;
   border-radius: 30px;
   cursor: pointer;
@@ -222,13 +221,13 @@
 .downloads-filters button span {
   padding: 2px 6px;
   border-radius: 20px;
-  background: #f3efeb;
+  background: var(--site-surface);
   color: #56463a;
   font-size: 11px;
 }
 .downloads-filters button[aria-pressed="true"] {
   color: white;
-  background: #4e3a2b;
+  background: var(--site-surface);
   border-color: #4e3a2b;
 }
 .downloads-count {
@@ -245,7 +244,7 @@
   display: flex;
   flex-direction: column;
   padding: 25px;
-  background: #ffffffeb;
+  background: var(--site-surface);
   border: 1px solid #ece5dc;
   border-radius: 20px;
   box-shadow: 0 5px 20px #43352b10;
@@ -264,11 +263,11 @@
   height: 56px;
   border-radius: 14px;
   color: #695240;
-  background: #f4efea;
+  background: var(--site-surface);
 }
 .download-type {
   color: #6d594a;
-  background: #f7f4f0;
+  background: var(--site-surface);
   padding: 5px 9px;
   border-radius: 6px;
   font-size: 11px;
@@ -322,7 +321,7 @@
   padding: 55px 22px;
   border: 1px dashed #ddd1c3;
   border-radius: 20px;
-  background: #fff;
+  background: var(--site-surface);
 }
 .downloads-empty > svg {
   color: #907662;
@@ -349,7 +348,7 @@
   padding: 10px 17px;
   border: 1px solid #ded2c4;
   border-radius: 10px;
-  background: white;
+  background: var(--site-surface);
   color: #4c3a2c;
   font-size: 13px;
   font-weight: 650;
@@ -363,7 +362,7 @@
   padding: 26px;
   margin-top: 32px;
   border-radius: 18px;
-  background: #f0eae3;
+  background: var(--site-surface);
 }
 .downloads-help h3 {
   font-size: 18px;

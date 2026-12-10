@@ -1,7 +1,7 @@
 .glass-site.is-auth
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: #1e140c;
+  background: var(--site-surface);
 }
 
 .emerald-auth {
@@ -66,7 +66,7 @@
   width: 62px;
   height: 6px;
   border-radius: 10px;
-  background: #bc915c;
+  background: var(--site-surface);
   margin-top: 25px;
 }
 
@@ -75,7 +75,7 @@
   padding: clamp(28px, 3.8vw, 54px);
   border: 1px solid #dac8b14d;
   border-radius: 28px;
-  background: linear-gradient(135deg, #35271c52, #090604ab);
+  background: var(--site-surface);
   box-shadow:
     0 24px 70px #0006,
     inset 0 1px 0 #ffffff12;
@@ -133,7 +133,7 @@
   border: 1px solid #d9cab742;
   border-left-color: #b3997999;
   border-radius: 15px;
-  background: #0d080542;
+  background: var(--site-surface);
   color: #fcf9f6;
   font: inherit;
   font-size: 15px;
@@ -164,7 +164,7 @@
 }
 .emerald-password-toggle:hover {
   color: #fff;
-  background: #ffffff0d;
+  background: var(--site-surface);
 }
 .glass-site #main-content .emerald-auth-help {
   margin: -7px 0 -2px;
@@ -207,7 +207,7 @@
   border: 1px solid #b5854b8c;
   border-radius: 15px;
   color: #fff;
-  background: linear-gradient(115deg, #895b38, #49311e);
+  background: var(--site-surface);
   box-shadow:
     inset 0 1px 0 #eddbc52e,
     0 8px 24px #1f140c59;
@@ -253,12 +253,12 @@
 .emerald-auth-panel .notice {
   margin-bottom: 20px;
   color: #f5ece1;
-  background: #432c1bed;
+  background: var(--site-surface);
   border: 1px solid #b3946e;
 }
 .emerald-auth-panel .notice.error {
   color: #ffe5e1;
-  background: #511f23e6;
+  background: var(--site-surface);
   border-color: #e49b91;
 }
 
@@ -313,7 +313,7 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .emerald-auth-panel {
-    background: #1d130c;
+    background: var(--site-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -324,7 +324,7 @@
   gap: 6px;
   padding: 5px;
   margin: 20px 0;
-  background: #ffffff09;
+  background: var(--site-surface);
   border: 1px solid #ffffff24;
   border-radius: 12px;
 }
@@ -342,7 +342,7 @@
   cursor: pointer;
 }
 .auth-account-types button[aria-pressed="true"] {
-  background: #e6d4be;
+  background: var(--site-surface);
   color: #342519;
   border-color: #f3e7d9;
 }
@@ -386,7 +386,7 @@
   padding: 13px 9px;
   border: 1px solid #cebda84d;
   border-radius: 12px;
-  background: #ffffff05;
+  background: var(--site-surface);
   color: #e8e0d7;
   font-size: 12px;
   font-weight: 650;
@@ -399,7 +399,7 @@
 }
 .registration-types input:checked + span {
   color: #352519;
-  background: #e9dccd;
+  background: var(--site-surface);
   border-color: #f5ece2;
 }
 .registration-types input:checked + span small {

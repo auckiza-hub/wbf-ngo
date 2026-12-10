@@ -9,7 +9,7 @@
   padding: 3px 6px 3px 18px;
   border: 1px solid #e8e0d7;
   border-radius: 999px;
-  background: #fff;
+  background: var(--site-surface);
   box-shadow: 0 3px 14px #3e332a0c;
   color: #816957;
   backdrop-filter: none;
@@ -36,7 +36,7 @@
   width: 1px;
   flex: 0 0 1px;
   margin: 0 10px;
-  background: #e6ddd3;
+  background: var(--site-surface);
 }
 .glass-site .wbf-masthead .masthead-search :is(a, button) {
   display: inline-flex;
@@ -54,7 +54,7 @@
 }
 .glass-site .wbf-masthead .masthead-search :is(a, button):hover {
   color: #58412f;
-  background: #f5f0ea;
+  background: var(--site-surface);
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search:focus-within {
   border-color: #9f8b73;

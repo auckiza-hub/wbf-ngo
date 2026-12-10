@@ -1,6 +1,6 @@
 .glass-site .appointment-page {
   background:
-    radial-gradient(ellipse at 5% 8%, #efe9e1, transparent 48%), #f9f7f5;
+    var(--site-surface);
   padding: 24px 28px 80px;
   color: #36291f;
 }
@@ -47,7 +47,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #95765e;
+  background: var(--site-surface);
   box-shadow: 0 0 0 5px #eadfd1;
 }
 .glass-site #main-content .booking-story h1 {
@@ -91,7 +91,7 @@
   margin: 30px 0 28px;
   overflow: hidden;
   border-radius: 20px;
-  background: #453529;
+  background: var(--site-surface);
 }
 .booking-photo img {
   display: block;
@@ -103,7 +103,7 @@
 }
 .booking-photo figcaption {
   padding: 15px 20px;
-  background: #413023;
+  background: var(--site-surface);
   color: #f6f1ea;
   font-size: 14px;
 }
@@ -173,7 +173,7 @@
   margin-left: 3px;
 }
 .booking-card {
-  background: #fff;
+  background: var(--site-surface);
   border: 1px solid #eae3db;
   padding: 30px;
   border-radius: 24px;
@@ -191,7 +191,7 @@
   height: 50px;
   border-radius: 15px;
   color: #634d3c;
-  background: #f1ebe3;
+  background: var(--site-surface);
 }
 .glass-site #main-content .booking-card-heading p {
   font-size: 9px;
@@ -270,7 +270,7 @@
   max-width: 100%;
   min-height: 46px;
   border: 1px solid #e8dfd5;
-  background: #fcfaf8;
+  background: var(--site-surface);
   color: #45392f;
   border-radius: 10px;
   padding: 11px 12px;
@@ -321,7 +321,7 @@
 }
 .booking-format label.selected {
   color: #5b4b3e;
-  background: #f4efe9;
+  background: var(--site-surface);
   border-color: #ab9983;
 }
 .booking-format input {
@@ -385,13 +385,13 @@
   border: 0;
   border-radius: 12px;
   color: #fff;
-  background: #4c3a2c;
+  background: var(--site-surface);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
 }
 .booking-submit:hover {
-  background: #37291e;
+  background: var(--site-surface);
 }
 .booking-submit:disabled {
   cursor: wait;
@@ -440,7 +440,7 @@
   line-height: 1.8;
 }
 .booking-success dl {
-  background: #f7f3ee;
+  background: var(--site-surface);
   border: 1px solid #e9e2d9;
   padding: 20px;
   border-radius: 14px;

@@ -4,11 +4,11 @@
   --motion-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 .glass-site.is-home {
-  background: #faf8f5;
+  background: var(--site-surface);
 }
 .glass-site.is-home .portal-intro {
   isolation: isolate;
-  background: radial-gradient(at 100% 20%, #ecd9c1 0%, #0000 42%), #faf8f5;
+  background: var(--site-surface);
   padding-block: clamp(40px, 6vw, 88px);
   position: relative;
   overflow: clip;
@@ -18,7 +18,7 @@
   position: relative;
 }
 .glass-site.is-home .portal-intro-card {
-  background: linear-gradient(145deg, #fffffff5, #faf6f1ec);
+  background: var(--site-surface);
   border: 1px solid #e9e1d8;
   border-radius: 28px;
   box-shadow:
@@ -33,18 +33,18 @@
   margin-top: 42px;
 }
 .glass-site.is-home .portal-principles {
-  background: #f2ede6;
+  background: var(--site-surface);
   border-block: 1px solid #e9e1d7;
 }
 .glass-site.is-home .portal-principle-grid article {
-  background: linear-gradient(155deg, #fff, #fbf7f3);
+  background: var(--site-surface);
   border: 1px solid #e5dcd2;
   border-radius: 25px;
   box-shadow: 0 20px 40px -28px #44302066;
 }
 .glass-site.is-home .portal-principle-grid article > span {
   color: #f6eee4;
-  background: linear-gradient(135deg, #8a6a51, #412b1a);
+  background: var(--site-surface);
   border: 1px solid #9b866d50;
   border-radius: 18px;
   place-items: center;
@@ -59,19 +59,18 @@
     0 8px 16px -6px #4e342055;
 }
 .glass-site.is-home .portal-discovery {
-  background: radial-gradient(at 5% 100%, #eadbc9, #0000 55%), #faf8f5;
+  background: var(--site-surface);
 }
 .glass-site.is-home
   :is(.portal-discovery-card, .portal-feature-card, .portal-events) {
-  background-color: #fff;
+  background-color: var(--site-surface-base);
   border-color: #e9e1d8;
   border-radius: 26px;
   box-shadow: 0 20px 45px -30px #37251855;
 }
 .glass-site.is-home :is(.portal-pathfinder, .portal-account-band) {
   background:
-    radial-gradient(at 90% 0, #6f5744, #0000 65%),
-    linear-gradient(130deg, #3f2a1a, #24180f);
+    var(--site-surface);
 }
 .glass-site.is-home .portal-account-panel {
   border: 1px solid #e0d1be55;
@@ -104,13 +103,7 @@
   right: -32px;
 }
 .growth-orb {
-  background: radial-gradient(
-    circle at 28% 24%,
-    #f5ebde,
-    #d0b28d 34%,
-    #664a35 69%,
-    #322215
-  );
+  background: var(--site-surface);
   border-radius: 50%;
   position: absolute;
   inset: 22%;
@@ -130,14 +123,7 @@
     0 15px 20px #43302220;
 }
 .growth-leaf {
-  background: linear-gradient(
-    125deg,
-    #ecdac4,
-    #9f8566 45%,
-    #573d29 48%,
-    #b69b7a 52%,
-    #6c503a
-  );
+  background: var(--site-surface);
   border-radius: 90% 0;
   width: 24%;
   height: 36%;
@@ -178,7 +164,7 @@
 .focus-carousel-controls button {
   color: #4a3220;
   cursor: pointer;
-  background: #fbf7f3;
+  background: var(--site-surface);
   border: 1px solid #d4c5b3;
   border-radius: 50%;
   place-items: center;
@@ -192,7 +178,7 @@
 }
 .focus-carousel-controls button:hover:not(:disabled) {
   color: #fff;
-  background: #4a3220;
+  background: var(--site-surface);
 }
 .focus-carousel-controls button:disabled {
   opacity: 0.38;
@@ -252,11 +238,7 @@
     border-radius: inherit;
     pointer-events: none;
     opacity: 0;
-    background: radial-gradient(
-      circle at var(--glow-x, 50%) var(--glow-y, 50%),
-      #f1e3d228,
-      transparent 65%
-    );
+    background: var(--site-surface);
     transition: opacity 0.3s;
     position: absolute;
     inset: 0;

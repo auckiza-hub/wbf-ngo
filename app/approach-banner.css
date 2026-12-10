@@ -1,13 +1,13 @@
 .glass-site:is(.is-approach, .is-team)
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: linear-gradient(120deg, #4a3024, #5b4433);
+  background: var(--site-surface);
 }
 
 :is(.approach-banner, .team-banner) {
   position: relative;
   overflow: hidden;
-  background: #302013;
+  background: var(--site-surface);
 }
 
 :is(.approach-banner, .team-banner) > img {

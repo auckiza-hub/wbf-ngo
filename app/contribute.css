@@ -1,9 +1,7 @@
 .contribute-page {
   color: #211a14;
   background:
-    radial-gradient(ellipse at 2% 0%, #ffffffec, transparent 60%),
-    radial-gradient(ellipse at 90% 18%, #fdfaf7e8, transparent 70%),
-    linear-gradient(145deg, #f3eee8 20%, #f2eae1 55%, #d4c0a7);
+    var(--site-surface);
   padding: 32px clamp(18px, 3vw, 48px) 40px;
 }
 .contribute-layout {
@@ -23,12 +21,7 @@
   padding: 26px 26px 30px;
   overflow: hidden;
   border-radius: 26px 26px 0 0;
-  background: linear-gradient(
-    100deg,
-    #ffffffd9 15%,
-    #ffffff70 65%,
-    transparent
-  );
+  background: var(--site-surface);
   isolation: isolate;
 }
 .contribute-portrait {
@@ -48,7 +41,7 @@
   border-radius: 30px;
   padding: 4px 13px;
   margin: 0 0 12px;
-  background: #f1eae1;
+  background: var(--site-surface);
   color: #4b321e;
   font-size: 10px;
   letter-spacing: 0.27em;
@@ -88,7 +81,7 @@
   width: 48px;
   height: 48px;
   margin: 0 auto 8px;
-  background: #f1e8de;
+  background: var(--site-surface);
   border-radius: 50%;
   color: #503521;
 }
@@ -110,7 +103,7 @@
   border-radius: 25px;
   border: 1px solid #fff;
   padding: 22px 20px 18px;
-  background: #fffffff5;
+  background: var(--site-surface);
   box-shadow: 0 14px 32px #50372310;
 }
 .glass-site #main-content .contribute-impact h2 {
@@ -142,7 +135,7 @@
   overflow: hidden;
   border-radius: 13px;
   border: 1px solid #f2eee8;
-  background: linear-gradient(#fff, #fdfcfb);
+  background: var(--site-surface);
   box-shadow: 0 6px 15px #42332706;
 }
 .contribute-cards article > svg {
@@ -159,7 +152,7 @@
   height: 48px;
   border: 3px solid #fff;
   border-radius: 50%;
-  background: #f9f5f1;
+  background: var(--site-surface);
   color: #533722;
   box-shadow: 0 2px 8px #4e3c2e09;
 }
@@ -183,7 +176,7 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-top: 14px;
   padding: 23px 10px;
-  background: linear-gradient(120deg, #3a2718, #5d3e26);
+  background: var(--site-surface);
   border: 1px solid #ffffff30;
   color: #fff;
   border-radius: 23px;
@@ -215,7 +208,7 @@
   padding: 24px;
   border: 1px solid #fff;
   border-radius: 25px;
-  background: linear-gradient(140deg, #fff, #fefdfbf5);
+  background: var(--site-surface);
   box-shadow: 0 15px 48px #4b352512;
   scroll-margin-top: calc(var(--site-header-height, 220px) + 18px);
 }
@@ -254,14 +247,14 @@
 .contribute-mode button {
   border-radius: 8px;
   padding: 10px 12px;
-  background: #f6f3ef;
+  background: var(--site-surface);
   color: #362c25;
   font-size: 11px;
   min-height: 38px;
   cursor: pointer;
 }
 .contribute-mode button[aria-pressed="true"] {
-  background: linear-gradient(115deg, #614733, #462e1c);
+  background: var(--site-surface);
   color: #fff;
   font-weight: 650;
 }
@@ -283,7 +276,7 @@
   border: 1px solid #eae3da;
   border-radius: 8px;
   padding: 12px 5px;
-  background: #fff;
+  background: var(--site-surface);
   color: #28211b;
   cursor: pointer;
   min-height: 73px;
@@ -301,7 +294,7 @@
 }
 .contribute-amounts button[aria-pressed="true"] {
   border-color: #765033;
-  background: #f4efe8;
+  background: var(--site-surface);
   box-shadow: inset 0 0 0 1px #76503312;
 }
 .contribute-amounts button[aria-pressed="true"] span {
@@ -315,7 +308,7 @@
   border-radius: 8px;
   padding: 0 13px;
   margin-top: 10px;
-  background: #fff;
+  background: var(--site-surface);
 }
 .contribute-other-amount > span:first-child {
   font-size: 17px;
@@ -335,7 +328,7 @@
 }
 .contribute-other-amount.is-selected {
   border-color: #765033;
-  background: #fcfaf7;
+  background: var(--site-surface);
 }
 .contribute-other-amount:focus-within {
   outline: 2px solid #6f4e34;
@@ -361,7 +354,7 @@
   gap: 8px;
   padding: 9px 7px;
   min-height: 67px;
-  background: #fff;
+  background: var(--site-surface);
   border: 1px solid #ebe4db;
   border-radius: 8px;
   cursor: pointer;
@@ -382,7 +375,7 @@
   height: 34px;
   flex: 0 0 34px;
   border-radius: 50%;
-  background: #f6f3ef;
+  background: var(--site-surface);
   color: #543822;
 }
 .contribute-cause strong {
@@ -400,10 +393,10 @@
 }
 .contribute-cause:has(input:checked) {
   border-color: #714f35;
-  background: #f6f1ea;
+  background: var(--site-surface);
 }
 .contribute-cause:has(input:checked) .contribute-cause-icon {
-  background: #f1e8de;
+  background: var(--site-surface);
 }
 .contribute-cause:has(input:focus-visible) {
   outline: 2px solid #6f4e34;
@@ -431,7 +424,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 5px;
-  background: #fff;
+  background: var(--site-surface);
   border: 1px solid #eae3da;
   border-radius: 8px;
   padding: 0 10px;
@@ -503,7 +496,7 @@
   padding: 6px 4px;
   font-size: 9px;
   text-align: center;
-  background: #ffffff90;
+  background: var(--site-surface);
 }
 .contribute-methods > span:first-child {
   color: #583b24;
@@ -521,7 +514,7 @@
   padding: 9px 11px;
   margin: 10px 0;
   border: 1px solid #e9e1d8;
-  background: #f6f2ed;
+  background: var(--site-surface);
   border-radius: 8px;
   font-size: 11px;
   line-height: 1.5;
@@ -535,7 +528,7 @@
   gap: 12px;
   min-height: 45px;
   padding: 12px;
-  background: linear-gradient(110deg, #765033, #4f3420);
+  background: var(--site-surface);
   color: #fff;
   border-radius: 8px;
   font-size: 13px;

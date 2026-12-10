@@ -2,7 +2,7 @@
   --legal-green: #473629;
   --legal-muted: #796353;
   --legal-line: #e4dbcf;
-  background: #fcfbf7;
+  background: var(--site-surface);
   color: #3b3129;
 }
 .legal-container {
@@ -10,7 +10,7 @@
   margin-inline: auto;
 }
 .legal-hero {
-  background: #efeee5;
+  background: var(--site-surface);
   border-bottom: 1px solid var(--legal-line);
 }
 .legal-breadcrumb {
@@ -44,7 +44,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #7c6655;
+  background: var(--site-surface);
 }
 .glass-site #main-content .legal-page h1 {
   margin: 18px 0;
@@ -95,7 +95,7 @@
   display: flex;
   flex-direction: column;
   gap: 9px;
-  background: #faf8f5;
+  background: var(--site-surface);
   border: 1px solid #ccbaa4;
   border-radius: 9px;
   box-shadow: 10px 13px 0 #e4dace;
@@ -104,7 +104,7 @@
 .legal-art-document > span {
   width: 100%;
   height: 2px;
-  background: #d7cab9;
+  background: var(--site-surface);
 }
 .legal-art-document > span:nth-child(2) {
   width: 60%;
@@ -129,7 +129,7 @@
 .legal-art-caption > span {
   width: 5px;
   height: 5px;
-  background: #7c6655;
+  background: var(--site-surface);
   border-radius: 50%;
 }
 .legal-tabs {
@@ -199,7 +199,7 @@
 .legal-help {
   margin-top: 32px;
   padding: 24px;
-  background: #f0eae3;
+  background: var(--site-surface);
   border-radius: 5px;
 }
 .glass-site #main-content .legal-help h2 {
@@ -291,7 +291,7 @@
   display: flex;
   align-items: start;
   gap: 13px;
-  background: #f0f0e7;
+  background: var(--site-surface);
   border-left: 2px solid #9b866d;
   padding: 18px;
   margin-top: 24px;
@@ -347,7 +347,7 @@
   padding: 13px 18px;
   border: 1px solid var(--legal-green);
   border-radius: 5px;
-  background: var(--legal-green);
+  background: var(--site-surface);
   color: #fff;
   font-size: 13px;
   line-height: 1.5;
@@ -357,7 +357,7 @@
   flex-shrink: 0;
 }
 .legal-clear-button:hover {
-  background: #35271c;
+  background: var(--site-surface);
 }
 .legal-clear-button:focus-visible {
   outline: 2px solid #584232;
@@ -367,7 +367,7 @@
   margin-top: 16px;
   padding: 14px 16px;
   border-left: 2px solid #9b866d;
-  background: #f0eae3;
+  background: var(--site-surface);
   font-size: 13px;
 }
 .legal-storage-status:empty {

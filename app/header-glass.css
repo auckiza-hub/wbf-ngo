@@ -10,12 +10,10 @@
   .wbf-masthead.emerald-glass-header[data-scrolled]
   .navigation-backdrop {
   background:
-    radial-gradient(ellipse at 18% 0%, #e7d0b34d, transparent 47%),
-    radial-gradient(ellipse at 73% 100%, #bc9e7b38, transparent 52%),
-    linear-gradient(112deg, #302014 0%, #543a26 45%, #332215 100%);
+    var(--site-surface);
 }
 .glass-site .emerald-glass-header .masthead-bar {
-  background: linear-gradient(110deg, #ffffff0a, #ffffff02 45%, #eddcc709);
+  background: var(--site-surface);
   box-shadow: inset 0 1px 0 #f8f2ea24;
 }
 .glass-site .emerald-glass-header .brand-full > img {
@@ -25,7 +23,7 @@
 .glass-site .emerald-glass-header .masthead-actions > .header-action,
 .glass-site .emerald-glass-header .header-account > .header-action,
 .glass-site .emerald-glass-header .masthead-toggle {
-  background: linear-gradient(135deg, #fbf8f421, #f7eee40a);
+  background: var(--site-surface);
   border: 1px solid #f5ece04a;
   border-top-color: #fbf6f17a;
   border-radius: 14px;
@@ -46,7 +44,7 @@
   opacity: 1;
 }
 .glass-site .emerald-glass-header .masthead-actions > .portal-register {
-  background: linear-gradient(135deg, #f9f4ee, #ebddcb);
+  background: var(--site-surface);
   color: #37281c;
   border-color: #faf5ee;
   box-shadow:
@@ -57,14 +55,14 @@
 .glass-site .emerald-glass-header .masthead-actions > .header-action:hover,
 .glass-site .emerald-glass-header .header-account > .header-action:hover,
 .glass-site .emerald-glass-header .masthead-toggle:hover {
-  background: linear-gradient(135deg, #f9f3ec38, #f7eee417);
+  background: var(--site-surface);
   border-color: #f9f2eaa3;
   box-shadow:
     inset 0 1px 0 #ffffff4d,
     0 6px 20px #1a110b38;
 }
 .glass-site .emerald-glass-header .masthead-actions > .portal-register:hover {
-  background: linear-gradient(135deg, #fff, #f4e9dc);
+  background: var(--site-surface);
   color: #37281c;
 }
 .glass-site .emerald-glass-header .masthead-search:focus-within {
@@ -74,7 +72,7 @@
     inset 0 1px 0 #ffffff40;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-nav {
-  background: linear-gradient(110deg, #1a110a1c, #e3c8a70a 55%, #1a110a26);
+  background: var(--site-surface);
   border-top-color: #f6ede230;
   box-shadow: inset 0 1px 0 #ffffff08;
 }
@@ -83,7 +81,7 @@
   .emerald-glass-header
   .masthead-nav-item.is-active
   > .masthead-nav-label {
-  background: linear-gradient(135deg, #f8f2ea28, #f7eee40d);
+  background: var(--site-surface);
   border-color: #f6ede15e;
   box-shadow:
     inset 0 1px 0 #ffffff33,
@@ -91,7 +89,7 @@
 }
 .glass-site .emerald-glass-header .masthead-mega,
 .glass-site .emerald-glass-header .header-account-menu {
-  background: linear-gradient(135deg, #503c2ded, #2c1d12ee);
+  background: var(--site-surface);
   border: 1px solid #f5ebdf5c;
   border-top-color: #fbf6f18c;
   box-shadow:
@@ -111,7 +109,7 @@
 }
 .glass-site .emerald-glass-header .masthead-mega-links > a,
 .glass-site .emerald-glass-header .header-account-menu > :is(a, button) {
-  background: linear-gradient(135deg, #faf5ee0e, #faf5ee05);
+  background: var(--site-surface);
   border-color: #f6ede11f;
   color: #faf6f1;
 }
@@ -119,7 +117,7 @@
   color: #decfbc;
 }
 .glass-site .emerald-glass-header .masthead-mega-heading > button {
-  background: #f9f4ee12;
+  background: var(--site-surface);
   color: #f1e8dc;
 }
 .glass-site
@@ -127,7 +125,7 @@
   .masthead-mega-links
   > a:is(:hover, [aria-current="page"]),
 .glass-site .emerald-glass-header .header-account-menu > :is(a, button):hover {
-  background: #f5ebde23;
+  background: var(--site-surface);
   border-color: #f7eee459;
   color: #fff;
 }
@@ -137,7 +135,7 @@
 }
 @media (max-width: 900px) {
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-nav {
-    background: linear-gradient(135deg, #503c2df5, #2c1d12f5);
+    background: var(--site-surface);
     border-color: #f5ebdf57;
     box-shadow:
       inset 0 1px 0 #ffffff24,
@@ -149,7 +147,7 @@
 @media (prefers-reduced-transparency: reduce) {
   .glass-site .emerald-glass-header :is(.masthead-mega, .header-account-menu),
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-nav {
-    background: #422f20;
+    background: var(--site-surface);
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
