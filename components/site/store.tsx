@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, type PointerEvent } from "react";
 import {
   ShoppingBag,
   Plus,
@@ -60,14 +60,50 @@ function ProductArt({ product, size = 60 }: { product: Entry; size?: number }) {
 function ProductGallery({ product }: { product: Entry }) {
   const images = productImages(product);
   const [selected, setSelected] = useState(0);
+  const [zoomed, setZoomed] = useState(false);
   const active = Math.min(selected, Math.max(0, images.length - 1));
+  function followPointer(event: PointerEvent<HTMLButtonElement>) {
+    if (event.pointerType !== "mouse") return;
+    const frame = event.currentTarget;
+    const bounds = frame.getBoundingClientRect();
+    const x = Math.max(0, Math.min(100, ((event.clientX - bounds.left) / bounds.width) * 100));
+    const y = Math.max(0, Math.min(100, ((event.clientY - bounds.top) / bounds.height) * 100));
+    frame.style.setProperty("--zoom-x", `${x}%`);
+    frame.style.setProperty("--zoom-y", `${y}%`);
+  }
   return (
     <div className="shop-product-gallery" aria-label="Product photos">
-      <div className="product-placeholder">
-        {images.length ? <img src={images[active]} alt={`${product.title} — photo ${active + 1} of ${images.length}`} /> : <ProductArt product={product} size={110} />}
-      </div>
+      {images.length ? (
+        <button
+          type="button"
+          className="product-placeholder shop-product-zoom"
+          aria-label={`Zoom ${product.title} photo ${active + 1}`}
+          aria-pressed={zoomed}
+          onPointerEnter={(event) => {
+            if (event.pointerType === "mouse" && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+              followPointer(event);
+              setZoomed(true);
+            }
+          }}
+          onPointerMove={followPointer}
+          onPointerLeave={(event) => { if (event.pointerType === "mouse") setZoomed(false); }}
+          onPointerCancel={() => setZoomed(false)}
+          onBlur={() => setZoomed(false)}
+          onClick={(event) => {
+            if (event.detail === 0 || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+              event.currentTarget.style.setProperty("--zoom-x", "50%");
+              event.currentTarget.style.setProperty("--zoom-y", "50%");
+              setZoomed((value) => !value);
+            }
+          }}
+          onKeyDown={(event) => { if (event.key === "Escape") setZoomed(false); }}
+        >
+          <img src={images[active]} alt={`${product.title} — photo ${active + 1} of ${images.length}`} draggable={false} />
+          <span className="shop-zoom-hint" aria-hidden="true"><Search size={14} />{zoomed ? "Zoomed · 2×" : <><span className="shop-zoom-hover-hint">Hover to zoom</span><span className="shop-zoom-tap-hint">Tap to zoom</span></>}</span>
+        </button>
+      ) : <div className="product-placeholder"><ProductArt product={product} size={110} /></div>}
       {images.length > 1 && <div className="shop-product-thumbnails" role="group" aria-label="Choose a product photo">
-        {images.map((image, index) => <button key={image} type="button" aria-label={`View photo ${index + 1} of ${product.title}`} aria-pressed={index === active} onClick={() => setSelected(index)}><img src={image} alt="" /></button>)}
+        {images.map((image, index) => <button key={image} type="button" aria-label={`View photo ${index + 1} of ${product.title}`} aria-pressed={index === active} onClick={() => { setSelected(index); setZoomed(false); }}><img src={image} alt="" /></button>)}
       </div>}
     </div>
   );
@@ -264,17 +300,20 @@ export function Store({ slug }: { slug?: string }) {
         <>
           {!slug && (
             <>
-              <section className="shop-supplied-banner shop-width" aria-label="WBF E-Store — Handprinted products">
+              <section className="shop-supplied-banner shop-width" aria-labelledby="shop-banner-heading">
                 <div className="shop-banner-artwork">
                   <img src="/images/store-handprinted-clean.png" alt="WBF E-Store handprinted collection, featuring floral apparel and a matching tote bag." width={1604} height={981} fetchPriority="high" />
-                  <h1 className="shop-banner-title">WBF E-STORE</h1>
                   <span className="shop-banner-label">Handprinted products</span>
                 </div>
                 <div className="shop-banner-copy">
-                  <p className="shop-banner-eyebrow">HANDCRAFTED WITH CARE</p>
-                  <h2>Every piece.<br />A personal touch.</h2>
+                  <p className="shop-banner-eyebrow">WBF E-STORE <span>Handcrafted with care</span></p>
+                  <h1 id="shop-banner-heading">Every piece.<br /><em>A personal<br /> touch.</em></h1>
                   <p className="shop-banner-description">Explore handprinted clothing, home décor and accessories, thoughtfully crafted by skilled artisans.</p>
-                  <a href="#collection" className="shop-banner-cta">Shop the collection <span><ArrowRight size={19} aria-hidden="true" /></span></a>
+                  <div className="shop-banner-actions">
+                    <a href="#collection" className="shop-banner-cta">Shop the collection <span><ArrowRight size={19} aria-hidden="true" /></span></a>
+                    <a href="#categories" className="shop-banner-secondary">Explore categories <ArrowUpRight size={16} aria-hidden="true" /></a>
+                  </div>
+                  <p className="shop-banner-details">Clothing <span aria-hidden="true">·</span> Home décor <span aria-hidden="true">·</span> Accessories</p>
                 </div>
               </section>
               <section className="shop-category-section shop-width" id="categories" aria-labelledby="category-title">
@@ -488,12 +527,15 @@ export function Store({ slug }: { slug?: string }) {
                       >
                         <ProductArt product={p} />
                       </a>
-                      <div>
+                      <div className="shop-product-info">
+                        <p className="shop-product-category">{category(p)}</p>
                         <a href={"/product/?slug=" + p.slug}>
                           <h3>{p.title}</h3>
                         </a>
-                        <p className="shop-product-category">{category(p)}</p>
-                        <strong>{money(price(p))}</strong>
+                        <div className="shop-product-price-row">
+                          <strong>{money(price(p))}</strong>
+                          <small aria-live="polite">{cart[p.id] > 0 ? `${cart[p.id]} in your bag` : ""}</small>
+                        </div>
                         <button
                           className="shop-add"
                           disabled={!ready || p.data.stock === 0}
@@ -504,12 +546,9 @@ export function Store({ slug }: { slug?: string }) {
                           }
                           onClick={() => update(p.id, 1)}
                         >
-                          <ShoppingBag size={18} />
+                          <span>{p.data.stock === 0 ? "Out of stock" : "Add to bag"}</span>
+                          {p.data.stock !== 0 && <Plus size={18} aria-hidden="true" />}
                         </button>
-                        {p.data.stock === 0 && <small>Out of stock</small>}
-                        {cart[p.id] > 0 && (
-                          <small>{cart[p.id]} in your bag</small>
-                        )}
                       </div>
                     </article>
                   ))}
