@@ -56,6 +56,15 @@
   color: #246331;
   background: #f0f6e9;
 }
+.glass-site .wbf-masthead .masthead-search :is(a, button) svg {
+  width: 24px;
+  height: 24px;
+  filter: saturate(1.35) brightness(.78) contrast(1.18) drop-shadow(0 1px 1px #173e2e26);
+}
+.glass-site .wbf-masthead .masthead-search .search-pill-account svg {
+  width: 26px;
+  height: 26px;
+}
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search:focus-within {
   border-color: #83a969;
   box-shadow: 0 0 0 3px #83a96922;
@@ -94,5 +103,4 @@
     padding: 0 4px 0 14px;
   }
   .glass-site .wbf-masthead .masthead-search .search-pill-divider { height: 22px; margin-inline: 6px; }
-  .glass-site .wbf-masthead .masthead-search :is(a, button) svg { width: 18px; height: 18px; }
 }
