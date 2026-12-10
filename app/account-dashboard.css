@@ -1,6 +1,6 @@
 .glass-site.is-member {
-  background: #f2f7f9;
-  color: #182639;
+  background: #f8f6f3;
+  color: #33271e;
   min-height: 100vh;
 }
 .member-shell {
@@ -16,8 +16,8 @@
   display: flex;
   flex-direction: column;
   padding: 30px 14px 22px;
-  color: #e9f7f5;
-  background: linear-gradient(160deg, #174e5b, #205c6a 55%, #154350);
+  color: #f6f1ea;
+  background: linear-gradient(160deg, #4f3623, #5d422d 55%, #46301f);
 }
 .member-brand {
   display: flex;
@@ -40,7 +40,7 @@
 .member-brand small {
   display: block;
   font-size: 8px;
-  color: #c1e0e4;
+  color: #e0d4c4;
   margin-top: 5px;
 }
 .member-sidebar nav {
@@ -56,7 +56,7 @@
   min-height: 48px;
   border: 0;
   border-radius: 15px;
-  color: #e7f2f4;
+  color: #f3eee8;
   background: transparent;
   font: inherit;
   font-size: 12px;
@@ -67,14 +67,14 @@
   flex-shrink: 0;
 }
 .member-sidebar nav .active {
-  background: #9dd9dc5c;
+  background: #d6bfa35c;
   color: white;
 }
 .member-sidebar nav :is(button, a):hover {
   background: #ffffff18;
 }
 .member-sidebar nav .active:hover {
-  background: #9dd9dc6b;
+  background: #d6bfa36b;
 }
 .member-sidebar-bottom {
   margin-top: auto;
@@ -82,15 +82,15 @@
 }
 .member-purpose {
   padding: 20px;
-  border: 1px solid #acd5d340;
+  border: 1px solid #d2c2af40;
   border-radius: 18px;
-  background: radial-gradient(ellipse at 100% 100%, #77bca429, transparent 75%);
+  background: radial-gradient(ellipse at 100% 100%, #b09c8329, transparent 75%);
 }
 .member-purpose > svg {
-  color: #a0e1c9;
+  color: #dac3a6;
 }
 .glass-site #main-content .member-purpose p {
-  color: #efffff;
+  color: #fbf7f3;
   font-size: 14px;
   line-height: 1.5;
   margin: 10px 0 0;
@@ -106,7 +106,7 @@
   padding: 13px 8px 0;
   font: inherit;
   font-size: 11px;
-  color: #d0e7e7;
+  color: #e5dcd2;
   background: none;
   border: 0;
   cursor: pointer;
@@ -115,7 +115,7 @@
   min-width: 0;
   padding: 24px 26px 32px;
   background:
-    radial-gradient(ellipse at 70% 0, #e9f4f6, transparent 65%), #f5f8fa;
+    radial-gradient(ellipse at 70% 0, #f5f0ea, transparent 65%), #faf8f5;
 }
 .member-header {
   display: flex;
@@ -128,14 +128,14 @@
   min-width: 0;
 }
 .glass-site #main-content .member-heading h1 {
-  color: #101e32;
+  color: #2c2016;
   margin: 0 0 4px;
   font-size: 34px;
   line-height: 1.2;
   letter-spacing: -0.045em;
 }
 .glass-site #main-content .member-heading p {
-  color: #667488;
+  color: #8e7460;
   font-size: 12px;
   line-height: 1.6;
   margin: 0;
@@ -150,17 +150,17 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  background: #e7edf1;
+  background: #f1ede7;
   padding: 10px 13px;
   border-radius: 14px;
-  color: #6c7d8f;
+  color: #958066;
 }
 .glass-site .member-search input {
   background: transparent;
   border: 0;
   font: inherit;
   font-size: 11px;
-  color: #26374b;
+  color: #45372c;
   width: 150px;
   min-width: 0;
   outline: none;
@@ -170,7 +170,7 @@
   min-height: 0;
 }
 .member-search:focus-within {
-  outline: 2px solid #46867b;
+  outline: 2px solid #7b6351;
   outline-offset: 3px;
 }
 .member-notifications {
@@ -179,7 +179,7 @@
   position: relative;
   border: 0;
   background: transparent;
-  color: #254559;
+  color: #503d2e;
   width: 36px;
   height: 40px;
   cursor: pointer;
@@ -202,15 +202,15 @@
   background: none;
   text-align: left;
   cursor: pointer;
-  color: #192a40;
+  color: #392b20;
 }
 .member-avatar {
   width: 42px;
   height: 42px;
   border: 3px solid white;
   border-radius: 50%;
-  background: #cee5de;
-  color: #21584b;
+  background: #e4dbcf;
+  color: #4e3a2b;
   display: grid;
   place-items: center;
   font-size: 13px;
@@ -227,7 +227,7 @@
 }
 .member-person small {
   display: block;
-  color: #6a7e88;
+  color: #907662;
   font-size: 10px;
   margin-top: 3px;
 }
@@ -254,7 +254,7 @@
   overflow: hidden;
   isolation: isolate;
   border-radius: 20px;
-  background: #e2eee8;
+  background: #eee9e2;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -273,10 +273,10 @@
   z-index: -1;
   background: linear-gradient(
     90deg,
-    #e6f1eafa 0%,
-    #e6f1eaf2 29%,
-    #e6f1ea80 55%,
-    #e6f1ea00 82%
+    #f1ece6fa 0%,
+    #f1ece6f2 29%,
+    #f1ece680 55%,
+    #f1ece600 82%
   );
 }
 .member-welcome-copy {
@@ -285,12 +285,12 @@
 .glass-site #main-content .member-welcome-copy > p:first-child {
   font-size: 21px;
   font-weight: 650;
-  color: #192d3c;
+  color: #36291f;
   line-height: 1.4;
   margin: 0 0 3px;
 }
 .glass-site #main-content .member-welcome h2 {
-  color: #101e32;
+  color: #2c2016;
   font-size: clamp(36px, 3.8vw, 58px);
   letter-spacing: -0.05em;
   line-height: 1.15;
@@ -305,7 +305,7 @@
 }
 .glass-site #main-content .member-welcome-copy > p {
   font-size: 14px;
-  color: #233c49;
+  color: #42342a;
   line-height: 1.5;
   margin: 0 0 20px;
 }
@@ -315,23 +315,23 @@
   justify-content: center;
   gap: 15px;
   padding: 10px 20px;
-  background: linear-gradient(120deg, #064d51, #0c5e5d);
+  background: linear-gradient(120deg, #3e2919, #4b321f);
   color: white;
   border-radius: 30px;
   font-size: 12px;
   white-space: nowrap;
 }
 .member-primary:hover {
-  background: #156b67;
+  background: #5b3c25;
 }
 .member-welcome-bottom {
   display: flex;
   gap: 28px;
   padding: 17px 25px;
-  background: #f3faf0b8;
+  background: #f9f5f1b8;
   backdrop-filter: blur(8px);
   font-size: 10px;
-  color: #365a57;
+  color: #56463a;
 }
 .member-welcome-bottom span {
   display: flex;
@@ -340,7 +340,7 @@
 }
 .member-welcome-bottom svg {
   flex-shrink: 0;
-  color: #247c6b;
+  color: #6d4c33;
 }
 .member-stats {
   display: grid;
@@ -355,13 +355,13 @@
   min-width: 0;
 }
 .member-stat.mint {
-  background: #e1f1e9;
+  background: #efeae3;
 }
 .member-stat.peach {
   background: #fbebdf;
 }
 .member-stat.blue {
-  background: #e0f0f7;
+  background: #f5ece2;
 }
 .member-stat > span {
   display: grid;
@@ -371,23 +371,23 @@
   height: 58px;
   border-radius: 22px;
   background: #ffffffb5;
-  color: #1a7767;
+  color: #67442a;
 }
 .member-stat.peach > span {
   color: #95604d;
 }
 .member-stat.blue > span {
-  color: #276d86;
+  color: #755238;
 }
 .glass-site #main-content .member-stat p {
   font-size: 12px;
-  color: #2b4c4a;
+  color: #473a30;
   line-height: 1.4;
   margin: 0 0 5px;
 }
 .member-stat strong {
   display: block;
-  color: #162b3a;
+  color: #34261c;
   font-size: 25px;
   line-height: 1.2;
   font-weight: 750;
@@ -395,7 +395,7 @@
 }
 .member-stat small {
   display: block;
-  color: #64777c;
+  color: #856d5b;
   font-size: 10px;
   line-height: 1.5;
   margin-top: 6px;
@@ -409,9 +409,9 @@
   min-width: 0;
   padding: 20px;
   background: #ffffffeb;
-  border: 1px solid #edf2f4;
+  border: 1px solid #f5f1ec;
   border-radius: 20px;
-  box-shadow: 0 6px 26px #38656b04;
+  box-shadow: 0 6px 26px #624f4104;
 }
 .member-card-heading {
   display: flex;
@@ -425,7 +425,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #17263a;
+  color: #34271d;
   font-size: 16px;
   line-height: 1.4;
   letter-spacing: -0.035em;
@@ -434,13 +434,13 @@
 }
 .member-card-heading h2 > svg {
   flex-shrink: 0;
-  color: #28766d;
+  color: #684c36;
 }
 .member-card-heading :is(button, a) {
   display: flex;
   align-items: center;
   gap: 5px;
-  color: #2e7273;
+  color: #674e3a;
   white-space: nowrap;
   font: inherit;
   font-size: 10px;
@@ -450,13 +450,13 @@
   cursor: pointer;
 }
 .member-card-heading select {
-  color: #536574;
+  color: #766151;
   font: inherit;
   font-size: 9px;
-  border: 1px solid #e6edef;
+  border: 1px solid #f0ebe5;
   padding: 6px;
   border-radius: 10px;
-  background: #f8fafc;
+  background: #fcfaf8;
   max-width: 113px;
 }
 .member-chart {
@@ -465,13 +465,13 @@
   gap: 8px;
   height: 180px;
   padding-top: 12px;
-  border-bottom: 1px solid #e0e9eb;
+  border-bottom: 1px solid #ede6de;
   background: repeating-linear-gradient(
     to top,
     transparent,
     transparent 44px,
-    #edf2f5 44px,
-    #edf2f5 45px
+    #f5f1ed 44px,
+    #f5f1ed 45px
   );
 }
 .member-chart-column {
@@ -491,28 +491,28 @@
   width: 100%;
   min-height: 3px;
   border-radius: 7px 7px 0 0;
-  background: linear-gradient(0deg, #4ca994, #9ccfca);
+  background: linear-gradient(0deg, #997e5c, #cab8a1);
 }
 .member-chart-column > span:last-child {
   font-size: 9px;
-  color: #6b7e8c;
+  color: #937e64;
   margin: 9px 0 -24px;
 }
 .member-chart-value {
   font-size: 8px;
   min-height: 15px;
-  color: #3a6862;
+  color: #604f42;
   white-space: nowrap;
 }
 .glass-site #main-content .member-chart-empty {
   text-align: center;
-  color: #6e8390;
+  color: #978167;
   font-size: 10px;
   margin: 35px 0 0;
 }
 .glass-site #main-content .member-card-caption {
   font-size: 10px;
-  color: #768793;
+  color: #9c876d;
   margin: -8px 0 10px;
 }
 .member-activity {
@@ -525,25 +525,25 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #7da99b;
+  color: #a8957e;
   padding: 20px 8px;
 }
 .glass-site #main-content .member-card-empty h3 {
   font-size: 15px;
-  color: #36594c;
+  color: #55463a;
   margin: 14px 0 5px;
 }
 .glass-site #main-content .member-card-empty p {
   font-size: 12px;
   line-height: 1.7;
-  color: #75868c;
+  color: #998368;
   margin: 8px 0 15px;
 }
 .member-card-empty a {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #236e62;
+  color: #614530;
   font-size: 11px;
 }
 .member-donation-row {
@@ -551,7 +551,7 @@
   align-items: center;
   gap: 8px;
   padding: 13px 0;
-  border-bottom: 1px solid #eff2f4;
+  border-bottom: 1px solid #f5f2ee;
 }
 .member-donation-row:last-child {
   border: 0;
@@ -561,8 +561,8 @@
   height: 33px;
   flex-shrink: 0;
   border-radius: 11px;
-  background: #e6f2ed;
-  color: #458b71;
+  background: #f1ede7;
+  color: #7f6551;
   display: grid;
   place-items: center;
 }
@@ -574,13 +574,13 @@
   display: block;
   font-size: 11px;
   font-weight: 600;
-  color: #2c3b4b;
+  color: #473a30;
   overflow-wrap: anywhere;
 }
 .member-donation-row small {
   display: block;
   font-size: 9px;
-  color: #7b8c98;
+  color: #a08c73;
   margin-top: 3px;
 }
 .member-donation-row b {
@@ -597,24 +597,24 @@
   align-items: center;
   gap: 12px;
   padding: 16px 0;
-  border-bottom: 1px solid #edf2f1;
+  border-bottom: 1px solid #f4f0eb;
 }
 .member-participation span {
   font-size: 12px;
-  color: #677f7f;
+  color: #89705d;
 }
 .member-participation strong {
-  color: #235e58;
+  color: #543e2d;
   font-size: 22px;
 }
 .member-impact-note {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #eaf4ef;
+  background: #f3efeb;
   padding: 13px;
   border-radius: 13px;
-  color: #2c7565;
+  color: #684d39;
   margin-top: 18px;
   font-size: 10px;
   line-height: 1.7;
@@ -633,7 +633,7 @@
   align-items: center;
   gap: 22px;
   padding: 12px;
-  border: 1px solid #e9f0ef;
+  border: 1px solid #f2ede7;
   border-radius: 16px;
 }
 .member-event > img {
@@ -649,18 +649,18 @@
 }
 .glass-site #main-content .member-event h3 {
   font-size: 18px;
-  color: #23384c;
+  color: #45362a;
   line-height: 1.4;
   margin: 0 0 7px;
 }
 .glass-site #main-content .member-event p {
   font-size: 11px;
-  color: #77878a;
+  color: #998368;
   line-height: 1.6;
   margin: 0 0 13px;
 }
 .glass-site #main-content .member-event .member-event-kicker {
-  color: #3b8c7a;
+  color: #7e6049;
   font-size: 8px;
   letter-spacing: 0.07em;
   margin-bottom: 8px;
@@ -674,7 +674,7 @@
   align-items: flex-start;
   gap: 10px;
   padding: 16px 0;
-  border-bottom: 1px solid #eff3f3;
+  border-bottom: 1px solid #f5f1ed;
 }
 .member-update:last-child {
   border: 0;
@@ -684,24 +684,24 @@
   height: 7px;
   flex-shrink: 0;
   margin-top: 5px;
-  background: #61ae9b;
+  background: #a18a6e;
   border-radius: 50%;
 }
 .member-update strong {
   display: block;
-  color: #2d4b51;
+  color: #4b3d33;
   font-size: 12px;
   font-weight: 600;
 }
 .member-update small {
   display: block;
-  color: #849299;
+  color: #a49179;
   font-size: 10px;
   margin-top: 4px;
 }
 .is-member .member-content .form-card {
   width: min(650px, 100%);
-  border: 1px solid #e5eef0;
+  border: 1px solid #f0ebe5;
   border-radius: 20px;
   padding: 30px;
   background: white;
@@ -709,7 +709,7 @@
 }
 .glass-site #main-content .member-content .form-card h2 {
   font-size: 23px;
-  color: #203848;
+  color: #413227;
   margin-bottom: 12px;
 }
 .is-member .member-content .form-card > p {
@@ -718,9 +718,9 @@
 }
 .is-member .field input {
   border-radius: 11px;
-  background: #f7fafb;
-  border: 1px solid #dae7e8;
-  color: #2a444b;
+  background: #fbf9f7;
+  border: 1px solid #e9e2d9;
+  color: #46392f;
 }
 .is-member .field input:disabled {
   opacity: 0.65;
@@ -729,32 +729,32 @@
   font-size: 12px;
 }
 .is-member .member-content .button {
-  background: #155d60;
-  border-color: #155d60;
+  background: #533722;
+  border-color: #533722;
   color: white;
   border-radius: 30px;
   font-size: 12px;
 }
 .is-member .member-content .account-record {
-  border: 1px solid #e5edf0;
+  border: 1px solid #f0ebe5;
   border-radius: 16px;
   background: white;
   padding: 23px;
 }
 .glass-site #main-content .member-content .account-record h3 {
   font-size: 19px;
-  color: #263f4c;
+  color: #45372d;
 }
 .is-member .member-content .table-scroll {
   background: white;
-  border: 1px solid #e5edf0;
+  border: 1px solid #f0ebe5;
   border-radius: 18px;
 }
 .is-member table {
   font-size: 12px;
 }
 .is-member th {
-  background: #eaf3f2;
+  background: #f3efea;
   font-size: 11px;
 }
 .is-member td {
@@ -762,7 +762,7 @@
 }
 .is-member .empty-state {
   background: white;
-  border: 1px solid #e4eeef;
+  border: 1px solid #f0eae3;
   border-radius: 20px;
 }
 .member-guest {
@@ -777,16 +777,16 @@
   display: flex;
   align-items: center;
   gap: 9px;
-  color: #246461;
+  color: #59412f;
   font-size: 13px;
   margin-bottom: 25px;
 }
 .member-shell :is(a, button, input, select):focus-visible {
-  outline: 2px solid #399c8b;
+  outline: 2px solid #8b664a;
   outline-offset: 4px;
 }
 .member-sidebar :is(a, button):focus-visible {
-  outline-color: #b8efdf;
+  outline-color: #ead6bd;
 }
 @media (min-width: 1650px) {
   .member-main {
@@ -950,7 +950,7 @@
     z-index: 20;
     width: 240px;
     height: calc(100dvh - 76px);
-    box-shadow: 15px 0 60px #12343a3b;
+    box-shadow: 15px 0 60px #3324193b;
   }
   .member-sidebar.is-open {
     display: flex;
@@ -981,8 +981,8 @@
     padding: 0;
     border: 0;
     border-radius: 10px;
-    background: #e6f0ee;
-    color: #28615f;
+    background: #f1ece5;
+    color: #574232;
     flex-shrink: 0;
   }
   .member-heading {
@@ -1102,16 +1102,16 @@
   gap: 24px;
   margin-bottom: 20px;
   padding: 22px 26px;
-  border: 1px solid #d7e8df;
+  border: 1px solid #e8e0d7;
   border-radius: 18px;
-  background: #f7fcf9;
+  background: #fcfaf8;
 }
 .member-access-card h2 {
   font-size: 22px;
   margin: 6px 0 8px;
 }
 .member-access-card p:not(.eyebrow) {
-  color: #566d61;
+  color: #745f4f;
   font-size: 13px;
   line-height: 1.6;
   max-width: 550px;
@@ -1125,20 +1125,20 @@
 .member-access-badges span {
   padding: 7px 10px;
   border-radius: 8px;
-  background: #eaf0ed;
-  color: #496154;
+  background: #f2eee8;
+  color: #655345;
   font-size: 12px;
   overflow-wrap: anywhere;
 }
 .member-access-badges span.enabled {
-  background: #ceebdc;
-  color: #175637;
+  background: #e8ded1;
+  color: #4b3422;
 }
 .member-access-badges a {
   display: block;
   width: 100%;
   font-size: 12px;
-  color: #1f6343;
+  color: #573e2b;
   text-decoration: underline;
   text-underline-offset: 3px;
 }

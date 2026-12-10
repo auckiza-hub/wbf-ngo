@@ -16,7 +16,7 @@
   max-width: 100%;
   height: 180px;
   object-fit: contain;
-  background: #f1f5ef;
+  background: #f6f2ee;
   border-radius: 14px;
   margin: 0 0 20px;
 }
@@ -28,7 +28,7 @@
 }
 .admin-gallery-item {
   min-width: 0;
-  border: 1px solid #dce5da;
+  border: 1px solid #e8e0d7;
   border-radius: 18px;
   overflow: hidden;
   background: white;
@@ -39,12 +39,12 @@
   width: 100%;
   height: 190px;
   object-fit: cover;
-  background: #edf3e9;
+  background: #f3eee9;
 }
 .admin-gallery-placeholder {
   display: grid;
   place-items: center;
-  color: #537b52;
+  color: #7a6453;
 }
 .admin-gallery-item-body {
   padding: 20px;
@@ -61,7 +61,7 @@
 }
 .admin-gallery-kind {
   font-size: 12px;
-  color: #5a725c;
+  color: #796353;
 }
 .admin-gallery-actions {
   display: flex;
@@ -85,12 +85,12 @@
 
 /* Product image slots share the same media upload endpoint as Gallery. */
 .product-image-editor { margin-block: 28px; }
-.product-image-editor > p { font-size: 13px; color: #607466; }
+.product-image-editor > p { font-size: 13px; color: #7e6756; }
 .product-image-slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.product-image-slot { min-width: 0; padding: 16px; border: 1px dashed #afc5b3; border-radius: 16px; background: #f1f7f2; }
+.product-image-slot { min-width: 0; padding: 16px; border: 1px dashed #cdbca7; border-radius: 16px; background: #f7f4f1; }
 .product-image-slot > strong { display: block; margin-bottom: 12px; font-size: 14px; }
 .product-image-slot > img, .product-image-empty { width: 100%; height: 170px; border-radius: 10px; background: white; object-fit: contain; margin-bottom: 16px; }
-.product-image-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; font-size: 12px; color: #6b8170; }
+.product-image-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; font-size: 12px; color: #8c7360; }
 .product-image-slot .upload-product-label { font-size: 13px; margin-bottom: 16px; }
 .product-image-slot input[type="file"] { font-size: 12px; min-width: 0; }
 .product-image-actions { display: flex; flex-wrap: wrap; gap: 8px; }

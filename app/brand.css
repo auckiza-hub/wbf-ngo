@@ -1,54 +1,54 @@
-/* Greens sampled from the WBF logo; darker variants keep text readable. */
+/* Warm brown and beige UI palette; the original WBF logo remains unchanged. */
 :root {
-  --brand-green: #2f8b5f;
-  --brand-leaf: #74a622;
-  --brand-lime: #8dc23e;
-  --brand-action: #26773c;
-  --brand-deep: #1b6837;
-  --brand-soft: #edf5e4;
-  --forest: #235c36;
-  --forest-dark: #174a2b;
+  --brand-brown: #7b5138;
+  --brand-ochre: #a57950;
+  --brand-sand: #c6a77d;
+  --brand-action: #795036;
+  --brand-deep: #5c3d2b;
+  --brand-soft: #f2e8da;
+  --forest: #5b3d2b;
+  --forest-dark: #4a3024;
   --terra: var(--brand-action);
-  --terra-dark: #1c5e2f;
+  --terra-dark: #5c3928;
 }
 .glass-site,
 .admin-app {
-  --forest: #235c36;
-  --forest-dark: #174a2b;
+  --forest: #5b3d2b;
+  --forest-dark: #4a3024;
   --terra: var(--brand-action);
-  --terra-dark: #1c5e2f;
-  --portal-green: var(--brand-green);
+  --terra-dark: #5c3928;
+  --portal-green: var(--brand-brown);
   --sage: var(--brand-soft);
-  --line: #d6e5d2;
-  --glass-shadow: 0 14px 38px #26773c12, inset 0 1px 0 #fff;
+  --line: #e5dcd2;
+  --glass-shadow: 0 14px 38px #79503612, inset 0 1px 0 #fff;
   background: linear-gradient(
     125deg,
-    #e2efe3,
-    #f6f9ef 36%,
-    #eaf3dd 70%,
-    #edf5e9
+    #efe9e2,
+    #f8f4f0 36%,
+    #f1e9df 70%,
+    #f4efea
   );
 }
 .glass-site .wbf-masthead {
-  --nav-glass: rgba(27, 104, 55, 0.9);
-  --nav-edge: #d9efba40;
+  --nav-glass: rgba(91, 62, 40, 0.9);
+  --nav-edge: #ead7bf40;
 }
 .glass-site .portal-utility {
-  background: #174a2b66;
+  background: #4a302466;
 }
 .glass-site .masthead-donate {
-  background-color: #74a62226;
-  border-color: #cde5a880;
+  background-color: #a5795026;
+  border-color: #dfc9ae80;
 }
 .glass-site .masthead-search:focus-within {
-  border-color: #d6ebb5;
-  box-shadow: 0 0 0 3px #8dc23e29;
+  border-color: #e6d2ba;
+  box-shadow: 0 0 0 3px #c6a77d29;
 }
 .glass-site .masthead-nav-label > button[aria-expanded="true"],
 .glass-site
   .masthead-dropdown
   > a:is(:hover, :focus-visible, [aria-current="page"]) {
-  background-color: #a9cf701c;
+  background-color: #bea3811c;
 }
 .glass-site :is(.button, .banner-primary):not(.light):not(.secondary) {
   background: var(--brand-action);
@@ -56,17 +56,17 @@
   color: #fff;
 }
 .glass-site :is(.button, .banner-primary):not(.light):not(.secondary):hover {
-  background: #1c5e2f;
-  border-color: #1c5e2f;
+  background: #5c3928;
+  border-color: #5c3928;
 }
 .glass-site :is(.button.light, .button.secondary) {
-  color: #235c36;
+  color: #5b3d2b;
 }
 .glass-site :is(.text-link, .portal-all-link) {
   color: var(--brand-action);
 }
 .glass-site :is(.text-link, .portal-all-link):hover {
-  color: #1c5e2f;
+  color: #5c3928;
 }
 .glass-site #main-content :is(.eyebrow, .community-callout-eyebrow),
 .glass-site .work-focus-heading h2 em,
@@ -75,19 +75,19 @@
 }
 .glass-site :is(.program-card, .work-focus-card) {
   --card-accent: var(--brand-action);
-  --card-tint: #e7f1da;
-  --card-outline: #c8ddb2;
+  --card-tint: #efe6dc;
+  --card-outline: #d9c9b6;
 }
 .glass-site .portal-hero-copy {
-  background: #1b68378c;
-  border-color: #d4e8b952;
+  background: #5c3d2b8c;
+  border-color: #e3d2be52;
 }
 .glass-site .portal-hero-shade {
   background: linear-gradient(
     90deg,
-    #174a2be0,
-    #235c367d 42%,
-    #2f8b5f12 70%,
+    #4a3024e0,
+    #5b3d2b7d 42%,
+    #7b513812 70%,
     transparent
   );
 }
@@ -95,42 +95,42 @@
   background: var(--brand-deep);
 }
 .glass-site .portal-photo-note {
-  background: #1b6837bd;
+  background: #5c3d2bbd;
 }
 .glass-site :is(.portal-pathfinder, .community-callout-action) {
-  background: linear-gradient(130deg, #26773cef, #1b6837f2);
-  border-color: #a5cf7b66;
+  background: linear-gradient(130deg, #795036ef, #5c3d2bf2);
+  border-color: #c0a88a66;
 }
 .glass-site .portal-account-band {
-  background: linear-gradient(115deg, #26773c, #226d36 65%, #347a39);
-  border-color: #a5cf7b66;
+  background: linear-gradient(115deg, #795036, #60442f 65%, #6e5440);
+  border-color: #c0a88a66;
 }
 .glass-site .portal-discovery {
-  background: #deedce6b;
+  background: #eadfd16b;
 }
 .glass-site .community-callout {
-  background: linear-gradient(115deg, #e3efda, #f4f8ed 52%, #e1efe1);
+  background: linear-gradient(115deg, #ede5dc, #f7f3ee 52%, #eee9e2);
 }
 .glass-site .community-callout-action > .button {
-  background: #e9f3d8;
-  border-color: #d6e8bc;
-  color: #235c36;
+  background: #f0e7db;
+  border-color: #e4d4c0;
+  color: #5b3d2b;
 }
 .glass-site .community-callout-action > .button:hover {
-  background: #f3fae9;
+  background: #f8f2eb;
 }
 .glass-site
   #main-content
   :is(.portal-hero-copy, .portal-pathfinder, .portal-account-band)
   .eyebrow,
 .glass-site #main-content .community-callout-kicker {
-  color: #d6ebb5;
+  color: #e6d2ba;
 }
 .glass-site .work-hero-shade {
-  background: linear-gradient(90deg, #174a2be6, #1b683780 48%, #26773c08);
+  background: linear-gradient(90deg, #4a3024e6, #5c3d2b80 48%, #79503608);
 }
 .glass-site .our-story-panel {
-  background: linear-gradient(90deg, #174a2bd9, #26773c0d);
+  background: linear-gradient(90deg, #4a3024d9, #7950360d);
 }
 .glass-site
   :is(
@@ -139,41 +139,41 @@
     .our-story-content h1 em,
     .our-story-eyebrow
   ) {
-  color: #d6ebb5;
+  color: #e6d2ba;
 }
 .glass-site .page-hero:not(.with-image),
 .glass-site .profile-banner {
-  background: #e4efdcc9;
+  background: #ede6dec9;
 }
 .glass-site .page-hero.with-image {
-  background: #1b6837;
+  background: #5c3d2b;
 }
 .glass-site .forest-footer {
-  background: linear-gradient(120deg, #235c36f5, #26773cf5);
+  background: linear-gradient(120deg, #5b3d2bf5, #795036f5);
 }
 .glass-site .footer-newsletter {
   background-color: #ffffff0d;
 }
 .glass-site :is(a, button, select, input, textarea):focus-visible {
-  outline-color: var(--brand-leaf);
+  outline-color: var(--brand-ochre);
 }
 .glass-site .wbf-masthead :is(a, button):focus-visible {
-  outline-color: #d6ebb5;
+  outline-color: #e6d2ba;
 }
 .glass-site .community-callout-action a:focus-visible {
-  outline-color: #d6ebb5;
+  outline-color: #e6d2ba;
 }
 .admin-app .admin-sidebar {
-  background: linear-gradient(155deg, #235c36f5, #26773cf5);
+  background: linear-gradient(155deg, #5b3d2bf5, #795036f5);
 }
 @media (max-width: 600px) {
   .glass-site .portal-hero-copy {
-    background: #1b6837e0;
+    background: #5c3d2be0;
   }
   .glass-site .work-hero-shade {
     background:
-      linear-gradient(90deg, #174a2bec, #1b683799),
-      linear-gradient(0deg, #174a2bde, transparent 85%);
+      linear-gradient(90deg, #4a3024ec, #5c3d2b99),
+      linear-gradient(0deg, #4a3024de, transparent 85%);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -205,5 +205,5 @@
   #main-content
   :is(.page-hero.with-image, .auth-story, .cta-inner, .approach-copy)
   .eyebrow {
-  color: #d6ebb5;
+  color: #e6d2ba;
 }

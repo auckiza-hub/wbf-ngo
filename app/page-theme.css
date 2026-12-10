@@ -12,7 +12,7 @@
   border: 0;
   border-radius: 0;
   overflow: hidden;
-  background: #174a2b;
+  background: #4a3024;
   color: #fff;
 }
 .glass-site.is-interior .page-hero > .page-hero-photo {
@@ -34,8 +34,8 @@
   z-index: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, #12371f08 25%, #12371f20 75%),
-    linear-gradient(0deg, #12371f38, transparent 45%);
+    linear-gradient(90deg, #31231808 25%, #31231820 75%),
+    linear-gradient(0deg, #31231838, transparent 45%);
 }
 .glass-site .page-hero-inner {
   position: relative;
@@ -58,15 +58,15 @@
   border: 1px solid #ffffff52;
   border-radius: 24px;
   color: #fff;
-  background: linear-gradient(125deg, #ffffff0c, transparent 65%), #174a2bd9;
+  background: linear-gradient(125deg, #ffffff0c, transparent 65%), #4a3024d9;
   box-shadow:
-    0 16px 46px #143b2226,
+    0 16px 46px #34261b26,
     inset 0 1px 0 #ffffff12;
   backdrop-filter: blur(16px) saturate(110%);
   -webkit-backdrop-filter: blur(16px) saturate(110%);
 }
 .glass-site .page-hero .breadcrumbs {
-  color: #deead9;
+  color: #eae2d9;
   font-size: 12px;
   line-height: 1.6;
   margin: 0 0 22px;
@@ -74,7 +74,7 @@
   gap: 8px;
 }
 .glass-site .page-hero .breadcrumbs a {
-  color: #edf5e8;
+  color: #f4efe9;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -82,7 +82,7 @@
   overflow-wrap: anywhere;
 }
 .glass-site #main-content .page-hero .eyebrow {
-  color: #cde3ac;
+  color: #decab2;
   margin: 0 0 15px;
   font-size: 10px;
   letter-spacing: 0.14em;
@@ -102,7 +102,7 @@
   font-size: clamp(30px, 3vw, 44px);
 }
 .glass-site #main-content .page-hero .hero-description {
-  color: #e0eadb;
+  color: #eae3db;
   font-size: 16px;
   line-height: 1.75;
   margin: 0;
@@ -122,13 +122,13 @@
   border: 1px solid #ffffff30;
   border-radius: 999px;
   background: #ffffff10;
-  color: #e5edda;
+  color: #ebe4dc;
   font-size: 12px;
   font-weight: 650;
 }
 .glass-site .page-hero .button.light {
-  background: #eef6e4;
-  color: #235c36;
+  background: #f4eee6;
+  color: #5b3d2b;
   border-color: #ffffffb3;
   border-radius: 14px;
 }
@@ -147,9 +147,9 @@
   min-width: 0;
   border: 1px solid #ffffffdf;
   border-radius: 22px;
-  background: linear-gradient(135deg, #ffffffd9, #f5f9f1b8);
+  background: linear-gradient(135deg, #ffffffd9, #f8f5f2b8);
   box-shadow:
-    0 12px 32px #234c3210,
+    0 12px 32px #45362a10,
     inset 0 1px 0 #ffffffd9;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -159,7 +159,7 @@
   border: 1px solid #fff;
   border-radius: 24px;
   background: #ffffffb8;
-  box-shadow: 0 12px 32px #234c3210;
+  box-shadow: 0 12px 32px #45362a10;
 }
 .glass-site.is-interior .auth-section {
   display: block;
@@ -189,12 +189,12 @@
   background: #ffffffb8;
   border: 1px solid #fff;
   border-radius: 22px;
-  box-shadow: 0 12px 32px #234c3210;
+  box-shadow: 0 12px 32px #45362a10;
 }
 .glass-site.is-interior
   #main-content
   :is(.button, input, select, textarea, summary):focus-visible {
-  outline: 3px solid #74a249;
+  outline: 3px solid #927259;
   outline-offset: 3px;
 }
 /* Small utility and recovery pages keep the same visual language. */
@@ -208,7 +208,7 @@
   margin: 0;
   padding: clamp(24px, 7vw, 100px);
   background:
-    linear-gradient(90deg, #12371f22, #12371f66),
+    linear-gradient(90deg, #31231822, #31231866),
     url("/images/community.jpg") center / cover;
   text-align: left;
 }
@@ -217,14 +217,14 @@
   padding: clamp(26px, 4vw, 48px);
   border: 1px solid #ffffff52;
   border-radius: 26px;
-  background: #174a2be6;
+  background: #4a3024e6;
   color: #fff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 20px 60px #143b2240;
+  box-shadow: 0 20px 60px #34261b40;
 }
 .error-page .error-panel :is(h1, p, a) {
-  color: #eef6e5;
+  color: #f4eee7;
 }
 .error-page .error-panel h1 {
   font: 650 clamp(32px, 4vw, 48px)/1.16 var(--heading-font);
@@ -234,12 +234,12 @@
 .error-page .error-panel .button {
   display: inline-flex;
   margin-top: 24px;
-  background: #edf5e4;
-  color: #235c36;
+  background: #f2e8da;
+  color: #5b3d2b;
   border-radius: 14px;
 }
 .error-page .error-panel .eyebrow {
-  color: #cde3ac;
+  color: #decab2;
 }
 .error-page .error-panel .brand {
   margin-bottom: 25px;
@@ -262,7 +262,7 @@
   }
   .glass-site.is-interior .page-hero-shade {
     height: 261px;
-    background: linear-gradient(0deg, #174a2b, transparent 28%);
+    background: linear-gradient(0deg, #4a3024, transparent 28%);
   }
   .glass-site .page-hero-inner {
     display: block;
@@ -284,7 +284,7 @@
   .glass-site .page-hero-copy {
     width: 100%;
     padding: 25px 22px;
-    background: #174a2be6;
+    background: #4a3024e6;
   }
   .glass-site #main-content .page-hero h1 {
     font-size: 34px;
@@ -322,19 +322,19 @@
 }
 .governance-card {
   padding: clamp(24px, 2.6vw, 36px);
-  border: 1px solid #d5e6dc;
+  border: 1px solid #e7ded4;
   border-radius: 22px;
-  background: linear-gradient(135deg, #fff, #eef6f1);
+  background: linear-gradient(135deg, #fff, #f6f2ee);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 12px 32px #163d2910;
+    0 12px 32px #36281d10;
   scroll-margin-top: max(0px, calc(var(--site-header-height) + 20px - 145px));
 }
 .governance-card:target {
-  border-color: #4b8a66;
+  border-color: #7f6856;
   box-shadow:
-    0 0 0 3px #51896e20,
-    0 12px 32px #163d2910;
+    0 0 0 3px #826a5820,
+    0 12px 32px #36281d10;
 }
 .governance-number {
   display: inline-grid;
@@ -342,10 +342,10 @@
   width: 48px;
   height: 48px;
   margin-bottom: 22px;
-  border: 1px solid #cee7d8;
+  border: 1px solid #e5dcd0;
   border-radius: 14px;
-  background: #dff1e7;
-  color: #245d42;
+  background: #efe9e1;
+  color: #533e2e;
   font-size: 16px;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -354,11 +354,11 @@
   margin: 0 0 14px;
   font-size: clamp(21px, 1.8vw, 26px);
   line-height: 1.3;
-  color: #1f4835;
+  color: #413226;
 }
 .governance-card p {
   margin: 0;
-  color: #4d6357;
+  color: #695647;
   font-size: 15px;
   line-height: 1.8;
 }
@@ -379,7 +379,7 @@
 @media (prefers-reduced-transparency: reduce) {
   .glass-site .page-hero-copy,
   .error-panel {
-    background: #174a2b;
+    background: #4a3024;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -392,7 +392,7 @@
       .faq-list details,
       .account-stat-grid > div
     ) {
-    background: #f8fbf5;
+    background: #faf8f6;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -402,14 +402,14 @@
 ) {
   .glass-site .page-hero-copy,
   .error-panel {
-    background: #174a2bf5;
+    background: #4a3024f5;
   }
 }
 
 /* Keep the complete E-Store artwork clear of navigation and text overlays. */
 .glass-site.is-interior .page-hero.image-first {
   margin-top: 0;
-  background: linear-gradient(120deg, #174a2b, #286646);
+  background: linear-gradient(120deg, #4a3024, #5b4433);
 }
 .glass-site.is-interior .page-hero.image-first > .page-hero-photo {
   position: relative;

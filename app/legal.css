@@ -1,9 +1,9 @@
 .legal-page {
-  --legal-green: #214f3b;
-  --legal-muted: #616b62;
-  --legal-line: #dedfd4;
+  --legal-green: #473629;
+  --legal-muted: #796353;
+  --legal-line: #e4dbcf;
   background: #fcfbf7;
-  color: #263e31;
+  color: #3b3129;
 }
 .legal-container {
   width: min(1180px, calc(100% - 96px));
@@ -44,7 +44,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #6b874a;
+  background: #7c6655;
 }
 .glass-site #main-content .legal-page h1 {
   margin: 18px 0;
@@ -76,7 +76,7 @@
 .legal-art-orbit {
   position: absolute;
   inset: 0;
-  border: 1px solid #b6c1a5;
+  border: 1px solid #c8b59e;
   border-radius: 50%;
   transform: rotate(-28deg) scaleY(0.76);
 }
@@ -84,7 +84,7 @@
   content: "";
   position: absolute;
   inset: -20px 20px;
-  border: 1px solid #b6c1a5;
+  border: 1px solid #c8b59e;
   border-radius: 50%;
   transform: rotate(60deg);
 }
@@ -95,16 +95,16 @@
   display: flex;
   flex-direction: column;
   gap: 9px;
-  background: #fafbf4;
-  border: 1px solid #b8c3ad;
+  background: #faf8f5;
+  border: 1px solid #ccbaa4;
   border-radius: 9px;
-  box-shadow: 10px 13px 0 #dce2d0;
+  box-shadow: 10px 13px 0 #e4dace;
   transform: rotate(8deg);
 }
 .legal-art-document > span {
   width: 100%;
   height: 2px;
-  background: #cad3bd;
+  background: #d7cab9;
 }
 .legal-art-document > span:nth-child(2) {
   width: 60%;
@@ -124,12 +124,12 @@
   gap: 7px;
   font-size: 8px;
   letter-spacing: 0.17em;
-  color: #4c6249;
+  color: #665345;
 }
 .legal-art-caption > span {
   width: 5px;
   height: 5px;
-  background: #6b874a;
+  background: #7c6655;
   border-radius: 50%;
 }
 .legal-tabs {
@@ -149,14 +149,14 @@
   margin-bottom: -1px;
   font-size: 13px;
   font-weight: 600;
-  color: #65705f;
+  color: #7b6554;
 }
 .legal-tabs a[aria-current] {
   border-color: var(--legal-green);
   color: var(--legal-green);
 }
 .legal-tabs a:hover {
-  color: #102f21;
+  color: #2a1e15;
 }
 .legal-tabs a > svg:last-child {
   margin-left: 15px;
@@ -184,22 +184,22 @@
   gap: 14px;
   padding: 10px 0;
   font-size: 13px;
-  color: #536053;
+  color: #6b5748;
 }
 .legal-sidebar nav a > span {
-  color: #7a836e;
+  color: #8f7562;
   font-size: 11px;
   padding-top: 2px;
 }
 .legal-sidebar nav a:hover {
-  color: #16412b;
+  color: #392a1e;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .legal-help {
   margin-top: 32px;
   padding: 24px;
-  background: #eaf0e3;
+  background: #f0eae3;
   border-radius: 5px;
 }
 .glass-site #main-content .legal-help h2 {
@@ -211,7 +211,7 @@
 .glass-site #main-content .legal-help p {
   font-size: 13px;
   line-height: 1.65;
-  color: #5a6755;
+  color: #705c4c;
   margin-bottom: 18px;
 }
 .legal-help a {
@@ -224,7 +224,7 @@
 .legal-help small {
   display: block;
   font-size: 10px;
-  color: #64705b;
+  color: #796352;
   margin-top: 16px;
 }
 .legal-document {
@@ -238,7 +238,7 @@
   border-bottom: 1px solid var(--legal-line);
   font-size: 9px;
   letter-spacing: 0.13em;
-  color: #727965;
+  color: #846c5a;
 }
 .legal-overview {
   padding: 32px 0 28px;
@@ -252,7 +252,7 @@
 .glass-site #main-content .legal-document p {
   font-size: 15px;
   line-height: 1.85;
-  color: #5c655b;
+  color: #725e4e;
   letter-spacing: 0;
   margin-bottom: 14px;
 }
@@ -278,7 +278,7 @@
 .legal-section-number {
   padding-top: 4px;
   font-size: 11px;
-  color: #718064;
+  color: #886f5c;
 }
 .glass-site #main-content .legal-section h2 {
   font-size: 22px;
@@ -292,7 +292,7 @@
   align-items: start;
   gap: 13px;
   background: #f0f0e7;
-  border-left: 2px solid #8d9a6e;
+  border-left: 2px solid #9b866d;
   padding: 18px;
   margin-top: 24px;
 }
@@ -325,7 +325,7 @@
   color: var(--legal-green);
 }
 .legal-page a:focus-visible {
-  outline: 2px solid #286246;
+  outline: 2px solid #584232;
   outline-offset: 5px;
   border-radius: 2px;
 }
@@ -336,7 +336,7 @@
   outline: none;
 }
 .legal-page section[id]:focus-visible {
-  outline: 2px solid #286246;
+  outline: 2px solid #584232;
   outline-offset: 5px;
 }
 .legal-clear-button {
@@ -357,17 +357,17 @@
   flex-shrink: 0;
 }
 .legal-clear-button:hover {
-  background: #153c2b;
+  background: #35271c;
 }
 .legal-clear-button:focus-visible {
-  outline: 2px solid #286246;
+  outline: 2px solid #584232;
   outline-offset: 4px;
 }
 .glass-site #main-content .legal-storage-status:not(:empty) {
   margin-top: 16px;
   padding: 14px 16px;
-  border-left: 2px solid #8d9a6e;
-  background: #eaf0e3;
+  border-left: 2px solid #9b866d;
+  background: #f0eae3;
   font-size: 13px;
 }
 .legal-storage-status:empty {

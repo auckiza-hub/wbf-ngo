@@ -159,7 +159,7 @@ export function StoreCheckout({
           email: user.email,
           contact: address.phone,
         },
-        theme: { color: "#10633b" },
+        theme: { color: "#523621" },
         config: {
           display: {
             blocks: {

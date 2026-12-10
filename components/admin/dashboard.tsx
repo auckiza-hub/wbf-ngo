@@ -478,8 +478,8 @@ export function Admin({ section = "overview" }: { section?: string }) {
                             aria-label={`${data.products.total} products: ${data.products.published} published, ${data.products.draft} drafts, ${data.products.archived} archived`}
                             style={{
                               background: data.products.total
-                                ? `conic-gradient(#075b35 0% ${(data.products.published / data.products.total) * 100}%, #49b67c ${(data.products.published / data.products.total) * 100}% ${((data.products.published + data.products.draft) / data.products.total) * 100}%, #bbe4cd ${((data.products.published + data.products.draft) / data.products.total) * 100}% 100%)`
-                                : "#e4efea",
+                                ? `conic-gradient(#462e1c 0% ${(data.products.published / data.products.total) * 100}%, #a3835c ${(data.products.published / data.products.total) * 100}% ${((data.products.published + data.products.draft) / data.products.total) * 100}%, #e0d1bf ${((data.products.published + data.products.draft) / data.products.total) * 100}% 100%)`
+                                : "#f0eae3",
                             }}
                           >
                             <span>

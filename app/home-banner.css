@@ -6,7 +6,7 @@
   margin-top: 0;
 }
 .glass-site.is-home .portal-hero-stage {
-  background: #174a2b;
+  background: #4a3024;
 }
 .glass-site.is-home .portal-hero-photo {
   position: absolute;
@@ -51,7 +51,7 @@
   right: 0;
   bottom: 18px;
   top: auto;
-  background: #174a2bbf;
+  background: #4a3024bf;
 }
 .glass-site:is(.is-home, .is-about, .is-interior)
   .wbf-masthead:not([data-scrolled="true"]) {
@@ -61,14 +61,14 @@
 .glass-site:is(.is-home, .is-about, .is-interior)
   .wbf-masthead:not([data-scrolled="true"])
   .navigation-backdrop {
-  background: #1b6837;
+  background: #5c3d2b;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
 .glass-site:is(.is-home, .is-about, .is-interior)
   .wbf-masthead:not([data-scrolled="true"])
   .masthead-nav {
-  background-color: #174a2b0d;
+  background-color: #4a30240d;
   border-top-color: #ffffff26;
 }
 @media (min-width: 901px) and (max-width: 1360px) {
@@ -131,7 +131,7 @@
   .glass-site:is(.is-home, .is-about, .is-interior)
     .wbf-masthead:not([data-scrolled="true"])
     .navigation-backdrop {
-    background: #174a2b;
+    background: #4a3024;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -142,6 +142,6 @@
   .glass-site:is(.is-home, .is-about, .is-interior)
     .wbf-masthead:not([data-scrolled="true"])
     .navigation-backdrop {
-    background: #174a2b;
+    background: #4a3024;
   }
 }

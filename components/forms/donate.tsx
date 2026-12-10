@@ -149,7 +149,7 @@ export function DonateForm() {
         name: "Well Being Foundation",
         description: "Test contribution · " + purpose,
         prefill: { name: data.name, email: data.email, contact: data.phone },
-        theme: { color: "#147b38" },
+        theme: { color: "#664329" },
         handler: async (payment: any) => {
           try {
             await api("donations/verify", "POST", payment);

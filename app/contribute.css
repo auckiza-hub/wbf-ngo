@@ -1,9 +1,9 @@
 .contribute-page {
-  color: #101e25;
+  color: #211a14;
   background:
     radial-gradient(ellipse at 2% 0%, #ffffffec, transparent 60%),
-    radial-gradient(ellipse at 90% 18%, #fafff5e8, transparent 70%),
-    linear-gradient(145deg, #e7f4e9 20%, #eaf4df 55%, #bddaa1);
+    radial-gradient(ellipse at 90% 18%, #fdfaf7e8, transparent 70%),
+    linear-gradient(145deg, #f3eee8 20%, #f2eae1 55%, #d4c0a7);
   padding: 32px clamp(18px, 3vw, 48px) 40px;
 }
 .contribute-layout {
@@ -48,8 +48,8 @@
   border-radius: 30px;
   padding: 4px 13px;
   margin: 0 0 12px;
-  background: #e0f3df;
-  color: #096025;
+  background: #f1eae1;
+  color: #4b321e;
   font-size: 10px;
   letter-spacing: 0.27em;
   line-height: 1.5;
@@ -60,13 +60,13 @@
   font-size: clamp(34px, 3.35vw, 54px);
   line-height: 1.06;
   letter-spacing: -0.045em;
-  color: #0b171e;
+  color: #1b140e;
   font-weight: 800;
   text-wrap: initial;
 }
 .contribute-hero h1 span {
   display: block;
-  color: #07672a;
+  color: #4e3420;
 }
 .glass-site #main-content .contribute-intro {
   margin: 0;
@@ -74,7 +74,7 @@
   line-height: 1.45;
   font-weight: 400;
   max-width: 445px;
-  color: #43505a;
+  color: #5d4d40;
 }
 .contribute-values {
   display: flex;
@@ -88,15 +88,15 @@
   width: 48px;
   height: 48px;
   margin: 0 auto 8px;
-  background: #dcf3dc;
+  background: #f1e8de;
   border-radius: 50%;
-  color: #076a2b;
+  color: #503521;
 }
 .glass-site #main-content .contribute-values p {
   font-size: 12px;
   line-height: 1.3;
   margin: 0;
-  color: #15292d;
+  color: #292019;
 }
 .glass-site .contribute-page :is(.lucide-leaf, .lucide-sprout) {
   display: block;
@@ -111,11 +111,11 @@
   border: 1px solid #fff;
   padding: 22px 20px 18px;
   background: #fffffff5;
-  box-shadow: 0 14px 32px #245c1710;
+  box-shadow: 0 14px 32px #50372310;
 }
 .glass-site #main-content .contribute-impact h2 {
   font-size: clamp(26px, 2.45vw, 39px);
-  color: #0c1820;
+  color: #1c1510;
   letter-spacing: -0.04em;
   font-weight: 750;
   line-height: 1.1;
@@ -123,12 +123,12 @@
 }
 .contribute-impact h2 span,
 .contribute-form-heading h2 span {
-  color: #0b6d31;
+  color: #553923;
 }
 .glass-site #main-content .contribute-impact > p {
   font-size: 13px;
   line-height: 1.45;
-  color: #747d85;
+  color: #947f65;
   margin: 0 0 18px;
   font-weight: 400;
 }
@@ -141,9 +141,9 @@
   text-align: center;
   overflow: hidden;
   border-radius: 13px;
-  border: 1px solid #ecf0ea;
-  background: linear-gradient(#fff, #fbfdfb);
-  box-shadow: 0 6px 15px #20492306;
+  border: 1px solid #f2eee8;
+  background: linear-gradient(#fff, #fdfcfb);
+  box-shadow: 0 6px 15px #42332706;
 }
 .contribute-cards article > svg {
   display: block;
@@ -159,20 +159,20 @@
   height: 48px;
   border: 3px solid #fff;
   border-radius: 50%;
-  background: #f1faf0;
-  color: #086d2d;
-  box-shadow: 0 2px 8px #26563109;
+  background: #f9f5f1;
+  color: #533722;
+  box-shadow: 0 2px 8px #4e3c2e09;
 }
 .glass-site #main-content .contribute-cards h3 {
   font-size: 14px;
   line-height: 1.3;
   margin: 0 4px 7px;
-  color: #17272a;
+  color: #27201a;
   letter-spacing: -0.02em;
 }
 .glass-site #main-content .contribute-cards p {
   font-size: 12px;
-  color: #5a656b;
+  color: #756050;
   line-height: 1.5;
   margin: 0;
   padding: 0 8px 15px;
@@ -183,11 +183,11 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-top: 14px;
   padding: 23px 10px;
-  background: linear-gradient(120deg, #064c2c, #176c32);
+  background: linear-gradient(120deg, #3a2718, #5d3e26);
   border: 1px solid #ffffff30;
   color: #fff;
   border-radius: 23px;
-  box-shadow: 0 12px 30px #1a581b19;
+  box-shadow: 0 12px 30px #4d362519;
 }
 .contribute-principles > div {
   display: flex;
@@ -198,7 +198,7 @@
   padding: 0 6px;
 }
 .contribute-principles > div + div {
-  border-left: 1px solid #b9dcc14d;
+  border-left: 1px solid #d9ccbc4d;
 }
 .contribute-principles strong {
   font-size: 24px;
@@ -208,15 +208,15 @@
 .contribute-principles span {
   font-size: 11px;
   line-height: 1.4;
-  color: #e5f1e7;
+  color: #f1ece5;
 }
 .contribute-form-card {
   min-width: 0;
   padding: 24px;
   border: 1px solid #fff;
   border-radius: 25px;
-  background: linear-gradient(140deg, #fff, #fbfefbf5);
-  box-shadow: 0 15px 48px #1b552b12;
+  background: linear-gradient(140deg, #fff, #fefdfbf5);
+  box-shadow: 0 15px 48px #4b352512;
   scroll-margin-top: calc(var(--site-header-height, 220px) + 18px);
 }
 .glass-site #main-content .contribute-form-heading h2 {
@@ -225,14 +225,14 @@
   letter-spacing: -0.045em;
   margin: 0 0 7px;
   line-height: 1.12;
-  color: #101c24;
+  color: #201914;
   text-wrap: initial;
 }
 .glass-site #main-content .contribute-form-heading p {
   font-size: 12px;
   line-height: 1.5;
   font-weight: 400;
-  color: #6a747f;
+  color: #8b725e;
   margin: 0 0 18px;
 }
 .contribute-fields,
@@ -254,14 +254,14 @@
 .contribute-mode button {
   border-radius: 8px;
   padding: 10px 12px;
-  background: #f1f4f2;
-  color: #263335;
+  background: #f6f3ef;
+  color: #362c25;
   font-size: 11px;
   min-height: 38px;
   cursor: pointer;
 }
 .contribute-mode button[aria-pressed="true"] {
-  background: linear-gradient(115deg, #276d41, #0b5731);
+  background: linear-gradient(115deg, #614733, #462e1c);
   color: #fff;
   font-weight: 650;
 }
@@ -272,7 +272,7 @@
   font-size: 13px;
   font-weight: 700;
   margin-bottom: 8px;
-  color: #19282d;
+  color: #2a221c;
 }
 .contribute-amounts {
   display: grid;
@@ -280,11 +280,11 @@
   gap: 8px;
 }
 .contribute-amounts button {
-  border: 1px solid #dfe5e2;
+  border: 1px solid #eae3da;
   border-radius: 8px;
   padding: 12px 5px;
   background: #fff;
-  color: #18282b;
+  color: #28211b;
   cursor: pointer;
   min-height: 73px;
 }
@@ -295,23 +295,23 @@
 }
 .contribute-amounts span {
   display: block;
-  color: #77817e;
+  color: #947e64;
   font-size: 10px;
   line-height: 1.35;
 }
 .contribute-amounts button[aria-pressed="true"] {
-  border-color: #21883c;
-  background: #e7f6e6;
-  box-shadow: inset 0 0 0 1px #21883c12;
+  border-color: #765033;
+  background: #f4efe8;
+  box-shadow: inset 0 0 0 1px #76503312;
 }
 .contribute-amounts button[aria-pressed="true"] span {
-  color: #267137;
+  color: #644833;
 }
 .contribute-other-amount {
   display: flex;
   align-items: center;
   gap: 12px;
-  border: 1px solid #dfe5e2;
+  border: 1px solid #eae3da;
   border-radius: 8px;
   padding: 0 13px;
   margin-top: 10px;
@@ -334,11 +334,11 @@
   box-shadow: none;
 }
 .contribute-other-amount.is-selected {
-  border-color: #21883c;
-  background: #f8fdf6;
+  border-color: #765033;
+  background: #fcfaf7;
 }
 .contribute-other-amount:focus-within {
-  outline: 2px solid #247f3f;
+  outline: 2px solid #6f4e34;
   outline-offset: 2px;
 }
 .glass-site .contribute-page .contribute-other-amount input:focus-visible {
@@ -347,7 +347,7 @@
 .glass-site #main-content .contribute-amount-help {
   font-size: 11px;
   margin: 6px 0 0;
-  color: #566e5b;
+  color: #75604f;
 }
 .contribute-causes {
   display: grid;
@@ -362,7 +362,7 @@
   padding: 9px 7px;
   min-height: 67px;
   background: #fff;
-  border: 1px solid #e0e6e2;
+  border: 1px solid #ebe4db;
   border-radius: 8px;
   cursor: pointer;
 }
@@ -382,8 +382,8 @@
   height: 34px;
   flex: 0 0 34px;
   border-radius: 50%;
-  background: #f0f5f0;
-  color: #0b6b31;
+  background: #f6f3ef;
+  color: #543822;
 }
 .contribute-cause strong {
   display: block;
@@ -395,18 +395,18 @@
   display: block;
   font-size: 10px;
   line-height: 1.35;
-  color: #7a8580;
+  color: #988267;
   margin-top: 4px;
 }
 .contribute-cause:has(input:checked) {
-  border-color: #25813e;
-  background: #edf8e9;
+  border-color: #714f35;
+  background: #f6f1ea;
 }
 .contribute-cause:has(input:checked) .contribute-cause-icon {
-  background: #dff3dc;
+  background: #f1e8de;
 }
 .contribute-cause:has(input:focus-visible) {
-  outline: 2px solid #247f3f;
+  outline: 2px solid #6f4e34;
   outline-offset: 2px;
 }
 .contribute-personal {
@@ -424,7 +424,7 @@
 }
 .contribute-personal small {
   font-size: 10px;
-  color: #6c7872;
+  color: #886f5c;
 }
 .contribute-personal label > span {
   display: flex;
@@ -432,12 +432,12 @@
   gap: 10px;
   margin-top: 5px;
   background: #fff;
-  border: 1px solid #dfe5e2;
+  border: 1px solid #eae3da;
   border-radius: 8px;
   padding: 0 10px;
 }
 .contribute-personal label > span > svg {
-  color: #273b34;
+  color: #3a3028;
   flex-shrink: 0;
 }
 .glass-site .contribute-page .contribute-personal input {
@@ -453,7 +453,7 @@
   border-radius: 0;
 }
 .contribute-personal label > span:focus-within {
-  outline: 2px solid #247f3f;
+  outline: 2px solid #6f4e34;
   outline-offset: 2px;
 }
 .glass-site .contribute-page .contribute-personal input:focus-visible {
@@ -463,7 +463,7 @@
   grid-column: 1 / -1;
 }
 .contribute-page input::placeholder {
-  color: #8c9691;
+  color: #a6937c;
   opacity: 1;
 }
 .contribute-consent {
@@ -473,19 +473,19 @@
   font-size: 10px;
   line-height: 1.4;
   margin-top: 12px;
-  color: #52605a;
+  color: #6a5748;
 }
 .contribute-consent input {
   width: 15px;
   height: 15px;
   flex: 0 0 15px;
-  accent-color: #167d35;
+  accent-color: #68452b;
   margin: 0;
 }
 .glass-site #main-content .contribute-payment h3 {
   font-size: 13px;
   margin: 0 0 8px;
-  color: #19282d;
+  color: #2a221c;
 }
 .contribute-methods {
   display: grid;
@@ -497,7 +497,7 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  border: 1px solid #e1e8e3;
+  border: 1px solid #ece5dd;
   border-radius: 7px;
   min-height: 38px;
   padding: 6px 4px;
@@ -506,12 +506,12 @@
   background: #ffffff90;
 }
 .contribute-methods > span:first-child {
-  color: #126a32;
+  color: #583b24;
   font-weight: 750;
 }
 .glass-site #main-content .contribute-payment p {
   font-size: 10px;
-  color: #7b857f;
+  color: #988268;
   line-height: 1.4;
   margin: 6px 0 13px;
   font-weight: 400;
@@ -520,12 +520,12 @@
 .contribute-preview-note {
   padding: 9px 11px;
   margin: 10px 0;
-  border: 1px solid #dce8d9;
-  background: #f1f7ec;
+  border: 1px solid #e9e1d8;
+  background: #f6f2ed;
   border-radius: 8px;
   font-size: 11px;
   line-height: 1.5;
-  color: #50674f;
+  color: #6c594a;
 }
 .contribute-submit {
   width: 100%;
@@ -535,13 +535,13 @@
   gap: 12px;
   min-height: 45px;
   padding: 12px;
-  background: linear-gradient(110deg, #218839, #07682c);
+  background: linear-gradient(110deg, #765033, #4f3420);
   color: #fff;
   border-radius: 8px;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 5px 14px #1a702812;
+  box-shadow: 0 5px 14px #61412912;
 }
 .contribute-submit:disabled {
   cursor: not-allowed;
@@ -553,7 +553,7 @@
   justify-content: center;
   gap: 5px;
   margin: 10px 0 0;
-  color: #42644c;
+  color: #635143;
   font-size: 9px;
   font-weight: 400;
   line-height: 1.4;
@@ -563,16 +563,16 @@
   font-size: 9px;
   line-height: 1.5;
   font-weight: 400;
-  color: #7d8780;
+  color: #9a846a;
   margin: 8px 0 0;
 }
 .contribute-policy a {
   text-decoration: underline;
-  color: #426b4d;
+  color: #675446;
 }
 .contribute-page button:focus-visible,
 .contribute-page a:focus-visible {
-  outline: 2px solid #247f3f;
+  outline: 2px solid #6f4e34;
   outline-offset: 3px;
 }
 .contribute-page button:not(:disabled):hover {
@@ -584,7 +584,7 @@
   outline: none;
 }
 .contribute-success > svg {
-  color: #147b38;
+  color: #664329;
   margin: 0 auto 20px;
 }
 .glass-site #main-content .contribute-success h3 {
@@ -677,7 +677,7 @@
     align-items: center;
     gap: 8px;
     margin-top: 18px;
-    color: #126b31;
+    color: #593b24;
     text-decoration: underline;
     font-size: 13px;
   }

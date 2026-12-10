@@ -1,13 +1,13 @@
 /* Two-row reference header: brand/search/actions above a full-width menu. */
 .glass-site .wbf-masthead {
-  --nav-ink: #f4f8f3;
-  --nav-glass: rgba(27, 104, 55, 0.9);
-  --nav-edge: #d9efba40;
+  --nav-ink: #f8f6f3;
+  --nav-glass: rgba(91, 62, 40, 0.9);
+  --nav-edge: #ead7bf40;
   color: var(--nav-ink);
   background: transparent;
   border: 0;
   border-bottom: 1px solid var(--nav-edge);
-  box-shadow: 0 5px 18px #234c3210;
+  box-shadow: 0 5px 18px #45362a10;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
@@ -17,7 +17,7 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: #1b6837;
+  background: #5c3d2b;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
@@ -32,28 +32,28 @@
   border-color: #ffffff40;
 }
 .glass-site .brand-full .brand-tagline {
-  color: #d7e8d7;
+  color: #e8e0d7;
 }
 .glass-site .brand-tagline i {
-  color: #c7e19e;
+  color: #dac2a5;
 }
 .glass-site .masthead-search,
 .glass-site .masthead-bar .masthead-search:not(.mobile-search) {
   background: #ffffff0c;
   border: 1px solid #ffffff4d;
   border-radius: 10px;
-  box-shadow: inset 0 1px 2px #19482e05;
+  box-shadow: inset 0 1px 2px #402e2105;
 }
 .glass-site .masthead-search input[name="q"],
 .glass-site .masthead-search button {
   color: var(--nav-ink);
 }
 .glass-site .masthead-search input::placeholder {
-  color: #dbe9db;
+  color: #eae3da;
 }
 .glass-site .masthead-search:focus-within {
   border-color: var(--brand-action);
-  box-shadow: 0 0 0 3px #26773c1a;
+  box-shadow: 0 0 0 3px #7950361a;
 }
 .glass-site
   :is(
@@ -78,8 +78,8 @@
   flex-shrink: 0;
   white-space: nowrap;
   padding: 11px 22px;
-  background: #eef6e6;
-  color: #235c36;
+  background: #f4efe8;
+  color: #5b3d2b;
   font-weight: 700;
   gap: 9px;
 }
@@ -105,7 +105,7 @@
   font-weight: 700;
   border-radius: 16px;
   cursor: pointer;
-  color: #f4f8f3;
+  color: #f8f6f3;
   background: #ffffff09;
 }
 .header-account .header-account-name {
@@ -129,28 +129,28 @@
   display: grid;
   gap: 3px;
   padding: 10px;
-  border: 1px solid #d2e4d8;
+  border: 1px solid #e5dcd1;
   border-radius: 18px;
-  background: #fbfefc;
-  color: #204b35;
-  box-shadow: 0 18px 55px #0e342e33;
+  background: #fefdfb;
+  color: #433428;
+  box-shadow: 0 18px 55px #2d1f1533;
 }
 .header-account-summary {
   padding: 11px 12px 14px;
   margin-bottom: 4px;
-  border-bottom: 1px solid #dfece2;
+  border-bottom: 1px solid #ede6de;
   overflow-wrap: anywhere;
 }
 .header-account-summary strong {
   display: block;
   font-size: 14px;
-  color: #244333;
+  color: #3e3229;
 }
 .header-account-summary small {
   display: block;
   font-size: 11px;
   font-weight: 400;
-  color: #6f8375;
+  color: #907662;
   margin-top: 4px;
 }
 .glass-site .header-account-menu > :is(a, button) {
@@ -164,7 +164,7 @@
   border: 0;
   border-radius: 10px;
   background: transparent;
-  color: #2b553d;
+  color: #4e3e32;
   font: inherit;
   font-size: 13px;
   font-weight: 500;
@@ -172,16 +172,16 @@
   cursor: pointer;
 }
 .glass-site .header-account-menu > :is(a, button):hover {
-  background: #e7f3eb;
+  background: #f2eee8;
 }
 .glass-site .header-account-menu > :is(a, button):focus-visible {
-  outline: 2px solid #53a47a;
+  outline: 2px solid #967e61;
   outline-offset: -2px;
 }
 .glass-site .header-account-menu > button {
   color: #9a4e45;
   margin-top: 4px;
-  border-top: 1px solid #e4eee6;
+  border-top: 1px solid #efeae3;
   border-radius: 0 0 10px 10px;
 }
 .header-account-menu > button:disabled {
@@ -212,7 +212,7 @@
 }
 .glass-site .portal-register:hover {
   background: #fff;
-  color: #235c36;
+  color: #5b3d2b;
 }
 .glass-site .masthead-nav {
   grid-column: 1 / -1;
@@ -263,12 +263,12 @@
   border-color: #ffffff50;
   box-shadow:
     inset 0 1px 0 #ffffff33,
-    0 5px 16px #102e2320;
+    0 5px 16px #291e1520;
   backdrop-filter: blur(12px) saturate(125%);
   -webkit-backdrop-filter: blur(12px) saturate(125%);
 }
 .glass-site .masthead-nav-label > button[aria-expanded="true"] {
-  background: #26773c0d;
+  background: #7950360d;
 }
 .glass-site .masthead-dropdown,
 .glass-site .masthead-nav-item > .masthead-dropdown {
@@ -277,7 +277,7 @@
   border-radius: 14px;
   background: linear-gradient(125deg, #ffffff0c, transparent), var(--nav-glass);
   box-shadow:
-    0 14px 36px #1b4b3026,
+    0 14px 36px #43312326,
     inset 0 1px 0 #ffffff12;
   backdrop-filter: blur(22px) saturate(120%);
   -webkit-backdrop-filter: blur(22px) saturate(120%);
@@ -307,10 +307,10 @@
   color: #fff;
 }
 .glass-site .masthead-dropdown > a svg {
-  color: #d8e9cc;
+  color: #e6dccf;
 }
 .glass-site .account-dropdown p {
-  color: #d8e9cc;
+  color: #e6dccf;
   border-color: #ffffff26;
   margin-bottom: 8px;
 }
@@ -392,7 +392,7 @@
     border: 1px solid var(--nav-edge);
     border-radius: 16px;
     background: var(--nav-glass);
-    box-shadow: 0 14px 36px #1b4b3026;
+    box-shadow: 0 14px 36px #43312326;
     backdrop-filter: blur(22px) saturate(120%);
     -webkit-backdrop-filter: blur(22px) saturate(120%);
   }
@@ -426,7 +426,7 @@
   .glass-site .masthead-nav,
   .glass-site .masthead-dropdown,
   .glass-site .masthead-nav-item > .masthead-dropdown {
-    background: #1b6837;
+    background: #5c3d2b;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -441,11 +441,11 @@
   width: var(--submenu-width);
   max-width: calc(100vw - 48px);
   padding: 18px 22px 24px;
-  border: 1px solid #e0e9e4;
+  border: 1px solid #ece5dd;
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 18px 50px #15372b26;
-  color: #2b3f34;
+  box-shadow: 0 18px 50px #31251b26;
+  color: #3f342b;
 }
 .masthead-mega-heading {
   display: flex;
@@ -458,7 +458,7 @@
 .masthead-mega-heading > span {
   font-size: 14px;
   font-weight: 650;
-  color: #46634f;
+  color: #655244;
 }
 .glass-site .masthead-mega-heading > button {
   display: grid;
@@ -467,8 +467,8 @@
   height: 30px;
   border: 0;
   border-radius: 50%;
-  color: #617b69;
-  background: #f2f6f3;
+  color: #836b59;
+  background: #f7f4f1;
   cursor: pointer;
 }
 .masthead-mega-links {
@@ -485,10 +485,10 @@
   min-width: 0;
   min-height: 60px;
   padding: 15px 17px;
-  border: 1px solid #eef3ee;
+  border: 1px solid #f5f1ec;
   border-radius: 11px;
-  background: #f7f9f7;
-  color: #344c3d;
+  background: #faf8f6;
+  color: #4c3e34;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
@@ -498,15 +498,15 @@
 }
 .masthead-mega-links > a > svg {
   flex-shrink: 0;
-  color: #6a8372;
+  color: #8d7360;
 }
 .glass-site .masthead-mega-links > a:is(:hover, [aria-current="page"]) {
-  background: #eaf4e9;
-  border-color: #d1e4d2;
-  color: #236d3c;
+  background: #f3efea;
+  border-color: #e5dcd0;
+  color: #604530;
 }
 .glass-site .masthead-mega :is(button, a):focus-visible {
-  outline: 2px solid #4c925c;
+  outline: 2px solid #866c58;
   outline-offset: 2px;
 }
 @media (min-width: 901px) {
@@ -554,7 +554,7 @@
   .glass-site .masthead-nav,
   .glass-site .masthead-dropdown,
   .glass-site .masthead-nav-item > .masthead-dropdown {
-    background: #1b6837;
+    background: #5c3d2b;
   }
 }
 
@@ -563,7 +563,7 @@
   border-left: 1px solid #ffffff40;
   padding-left: 14px;
   max-width: 125px;
-  color: #eff5e9;
+  color: #f4efea;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
@@ -809,7 +809,7 @@
   border-color: #ffffff80;
   box-shadow:
     inset 0 1px 0 #ffffff40,
-    0 5px 18px #102e2326;
+    0 5px 18px #291e1526;
   backdrop-filter: blur(12px) saturate(125%);
   -webkit-backdrop-filter: blur(12px) saturate(125%);
 }
@@ -836,7 +836,7 @@
   .glass-site .masthead-nav-label:is(:hover, :focus-within),
   .glass-site .masthead-nav-item.is-active > .masthead-nav-label,
   .glass-site .masthead-actions > .header-action:is(:hover, :focus-visible) {
-    background: #276b47;
+    background: #5f4633;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }

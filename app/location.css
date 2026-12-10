@@ -27,7 +27,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #deebdc;
+  color: #ebe4dc;
 }
 .glass-site .masthead-location strong {
   display: block;
@@ -47,7 +47,7 @@
   background: #ffffff24;
   box-shadow:
     inset 0 1px 0 #ffffff40,
-    0 5px 18px #102e2326;
+    0 5px 18px #291e1526;
 }
 @media (min-width: 901px) {
   .glass-site .masthead-bar {
@@ -212,10 +212,10 @@
   padding: 32px 40px 24px;
   border: 1px solid #ffffffc9;
   border-radius: 28px;
-  background: linear-gradient(140deg, #fffffffa, #f1f7edf5);
-  color: #234a36;
+  background: linear-gradient(140deg, #fffffffa, #f6f2eef5);
+  color: #43352a;
   box-shadow:
-    0 30px 100px #0a251c40,
+    0 30px 100px #20160f40,
     inset 0 1px 0 #fff;
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -226,7 +226,7 @@
   text-align: left;
 }
 .location-dialog::backdrop {
-  background: #0b261b99;
+  background: #21171099;
   backdrop-filter: blur(7px);
   -webkit-backdrop-filter: blur(7px);
 }
@@ -244,7 +244,7 @@
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.12em;
-  color: #53744a;
+  color: #715d4d;
 }
 .location-close {
   display: grid;
@@ -252,14 +252,14 @@
   flex-shrink: 0;
   width: 44px;
   height: 44px;
-  border: 1px solid #d5dfd2;
+  border: 1px solid #e3dace;
   border-radius: 50%;
   background: #fff8;
-  color: #27533d;
+  color: #4b3b2f;
   cursor: pointer;
 }
 .location-close:hover {
-  background: #e2eddd;
+  background: #ece6de;
 }
 .location-dialog h2 {
   font-family: var(--heading-font);
@@ -273,7 +273,7 @@
   margin: 0;
 }
 #city-picker-description {
-  color: #647264;
+  color: #7f6857;
   font-size: 15px;
   margin-bottom: 28px;
 }
@@ -283,14 +283,14 @@
   gap: 12px;
   padding: 8px 8px 8px 18px;
   margin-bottom: 28px;
-  border: 1px solid #bfceba;
+  border: 1px solid #d5c6b3;
   border-radius: 16px;
   background: #ffffffc9;
-  box-shadow: 0 5px 20px #294d3710;
+  box-shadow: 0 5px 20px #47392f10;
 }
 .location-search:focus-within {
-  border-color: #36764d;
-  box-shadow: 0 0 0 3px #36764d18;
+  border-color: #6b5341;
+  box-shadow: 0 0 0 3px #6b534118;
 }
 .glass-site .location-dialog .location-search input {
   min-width: 0;
@@ -304,10 +304,10 @@
   background: transparent;
   font: inherit;
   font-size: 17px;
-  color: #214331;
+  color: #3d3127;
 }
 .location-dialog input::placeholder {
-  color: #778273;
+  color: #927d63;
   opacity: 1;
 }
 .location-search > svg {
@@ -321,9 +321,9 @@
   gap: 8px;
   min-height: 46px;
   padding: 11px 26px;
-  border: 1px solid #27653c;
+  border: 1px solid #5a4332;
   border-radius: 11px;
-  background: #2c7045;
+  background: #644b38;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -331,13 +331,13 @@
 }
 .location-search-submit:hover,
 .location-save:hover {
-  background: #205a35;
+  background: #503a2a;
 }
 .location-clear {
   display: grid;
   place-items: center;
   background: transparent;
-  color: #627661;
+  color: #806957;
   border: 0;
   padding: 8px;
   cursor: pointer;
@@ -357,7 +357,7 @@
   margin: 0;
 }
 .location-list-heading > span {
-  color: #75816f;
+  color: #8f7561;
   font-size: 12px;
 }
 .location-cities {
@@ -372,10 +372,10 @@
   align-items: center;
   padding: 15px 8px 13px;
   min-width: 0;
-  border: 1px solid #d5e0d0;
+  border: 1px solid #e3d9cd;
   border-radius: 16px;
   background: #ffffffb3;
-  color: #376043;
+  color: #5a4a3d;
   font: inherit;
   cursor: pointer;
   text-align: center;
@@ -385,14 +385,14 @@
     box-shadow 160ms ease;
 }
 .location-city:hover {
-  background: #eaf3e5;
-  border-color: #90ae80;
-  box-shadow: 0 5px 16px #254d3610;
+  background: #f2ede6;
+  border-color: #ab9983;
+  box-shadow: 0 5px 16px #46372c10;
 }
 .location-city[aria-pressed="true"] {
-  background: #e5f0dd;
-  border-color: #497843;
-  box-shadow: inset 0 0 0 1px #497843;
+  background: #eee7df;
+  border-color: #6f5b4c;
+  box-shadow: inset 0 0 0 1px #6f5b4c;
 }
 .location-landmark {
   display: grid;
@@ -400,7 +400,7 @@
   width: 100%;
   height: 80px;
   margin-bottom: 12px;
-  color: #6d8650;
+  color: #7f6857;
 }
 .location-landmark svg {
   width: 90px;
@@ -413,14 +413,14 @@
   overflow-wrap: anywhere;
 }
 .location-city small {
-  color: #74806d;
+  color: #8d7360;
   font-size: 10px;
 }
 .location-selected-check {
   position: absolute;
   top: 9px;
   right: 9px;
-  color: #2c7045;
+  color: #644b38;
 }
 .location-cities.is-list {
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -444,14 +444,14 @@
   border: 0;
   border-radius: 12px;
   background: transparent;
-  color: #2f6742;
+  color: #5d4939;
   font: inherit;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
 .location-view-all:hover {
-  background: #e5efde;
+  background: #ede7e0;
 }
 .location-view-all .is-expanded {
   transform: rotate(180deg);
@@ -459,7 +459,7 @@
 .location-empty {
   padding: 28px 20px;
   text-align: center;
-  background: #edf3e8;
+  background: #f2eee9;
   border-radius: 16px;
 }
 .location-empty > svg {
@@ -469,16 +469,16 @@
   margin-bottom: 8px;
 }
 .location-dialog a {
-  color: #28643d;
+  color: #5a4333;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .location-detail {
   margin-top: 20px;
   padding: 20px;
-  border: 1px solid #ccdcbc;
+  border: 1px solid #dacdbe;
   border-radius: 18px;
-  background: #eaf2e3;
+  background: #f0ebe4;
 }
 .location-detail-heading {
   display: flex;
@@ -491,7 +491,7 @@
   font-size: 9px;
   font-weight: 750;
   letter-spacing: 0.1em;
-  color: #647c54;
+  color: #7c6554;
 }
 .location-detail-heading h3 {
   font-size: 23px;
@@ -537,7 +537,7 @@
   justify-content: space-between;
   gap: 12px;
   padding: 10px 12px;
-  border: 1px solid #dae5d2;
+  border: 1px solid #e5dcd2;
   border-radius: 10px;
   background: #ffffffa3;
   text-decoration: none;
@@ -551,19 +551,19 @@
   display: block;
   font-weight: 500;
   font-size: 11px;
-  color: #708368;
+  color: #8c735f;
 }
 .location-activities svg {
   flex-shrink: 0;
 }
 .location-dialog .location-note {
   font-size: 11px;
-  color: #788472;
+  color: #927d64;
   text-align: center;
   margin-top: 24px;
 }
 .location-dialog :is(a, button):focus-visible {
-  outline: 3px solid #6b9947;
+  outline: 3px solid #8b6c55;
   outline-offset: 3px;
 }
 @media (max-width: 600px) {
@@ -660,12 +660,12 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .location-dialog {
-    background: #f7faf3;
+    background: #f9f7f4;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
   .location-dialog::backdrop {
-    background: #13271fe6;
+    background: #241c16e6;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
@@ -680,14 +680,14 @@
   min-height: 42px;
   padding: 5px 24px;
   border-bottom: 1px solid #ffffff1f;
-  background: #101311;
-  color: #f3f5f2;
+  background: #15110e;
+  color: #f7f4f0;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.04em;
 }
 .glass-site .masthead-topline > span {
-  color: #f3f5f2;
+  color: #f7f4f0;
   font-size: clamp(12px, 1.2vw, 16px);
   font-weight: 750;
   line-height: 1.4;
@@ -703,8 +703,8 @@
   gap: 8px;
   border-radius: 10px;
   border-color: #ffffff40;
-  background: #252b27;
-  color: #f3f5f2;
+  background: #302720;
+  color: #f7f4f0;
   box-shadow: inset 0 1px 0 #ffffff0a;
 }
 .glass-site .masthead-topline .masthead-location > span {
@@ -715,7 +715,7 @@
 .glass-site .masthead-topline .masthead-location small {
   font-size: 13px;
   font-weight: 650;
-  color: #d2dcd4;
+  color: #e2d8cc;
   letter-spacing: 0;
   text-transform: none;
 }
@@ -732,22 +732,22 @@
 .glass-site
   .masthead-topline
   .masthead-location:is(:hover, :focus-visible, [aria-expanded="true"]) {
-  background: #343e37;
+  background: #44382e;
   border-color: #ffffff73;
   box-shadow: inset 0 1px 0 #ffffff14;
 }
 .glass-site .masthead-topline .masthead-location:focus-visible {
-  outline: 2px solid #cce8bc;
+  outline: 2px solid #e4d4c0;
   outline-offset: 3px;
 }
 .glass-site .masthead-actions > .header-register {
-  color: #164b31;
-  background: #e3f2d7;
-  border-color: #e3f2d7;
+  color: #422e1f;
+  background: #efe6da;
+  border-color: #efe6da;
 }
 .glass-site .masthead-actions > .header-register:is(:hover, :focus-visible) {
-  color: #103b27;
-  background: #f0f9e9;
+  color: #332418;
+  background: #f7f2eb;
 }
 @media (max-width: 900px) {
   .glass-site .masthead-topline {
