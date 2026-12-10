@@ -200,7 +200,7 @@
   border: 1px solid #d9e5d6;
   border-radius: 12px;
   overflow: hidden;
-  background: white;
+  background: #f7efe5;
 }
 .profile-inline-page a:focus-visible {
   outline: 3px solid #39754b;
@@ -329,7 +329,7 @@
   border: 1px solid #98b093;
   border-radius: 10px;
   padding: 12px;
-  background: white;
+  background: #f7efe5;
   color: #224c36;
 }
 .profile-preview-controls > div {
@@ -360,7 +360,7 @@
   width: 100%;
   height: auto;
   border: 1px solid #dbe3d4;
-  background: white;
+  background: #f7efe5;
 }
 .profile-readable-page {
   max-width: 900px;

@@ -15,7 +15,7 @@
     linear-gradient(112deg, #0c382a 0%, #196147 45%, #0a3e32 100%);
 }
 .glass-site .emerald-glass-header .masthead-bar {
-  background: linear-gradient(110deg, #ffffff0a, #ffffff02 45%, #b5ffdd09);
+  background: linear-gradient(110deg, #f7efe50a, #f7efe502 45%, #b5ffdd09);
   box-shadow: inset 0 1px 0 #e3ffef24;
 }
 .glass-site .emerald-glass-header .brand-full > img {
@@ -64,7 +64,7 @@
     0 6px 20px #001d2538;
 }
 .glass-site .emerald-glass-header .masthead-actions > .portal-register:hover {
-  background: linear-gradient(135deg, #fff, #e1f8d8);
+  background: linear-gradient(135deg, #f7efe5, #e1f8d8);
   color: #153e2b;
 }
 .glass-site .emerald-glass-header .masthead-search:focus-within {

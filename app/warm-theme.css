@@ -1,21 +1,21 @@
-/* Shared green-and-white palette. Component gradients retain their transparency. */
+/* Very light brown surfaces with the established greens and transparent gradients. */
 :root {
-  --site-surface-base: #fff;
+  --site-surface-base: #f7efe5;
   --site-surface-end: #edf6ef;
-  --site-surface: #fff;
+  --site-surface: #f7efe5;
   --site-ink: #173e2e;
   --forest: #173e2e;
   --forest-dark: #112e23;
   --ivory: #f6faf6;
-  --paper: #fff;
+  --paper: #f7efe5;
   --ink: #173e2e;
   --muted: #567362;
   --line: #d4e5d9;
   --brand-action: #26773c;
   --brand-deep: #174a2b;
   --brand-soft: #edf5ef;
-  --warm-canvas: #f6faf6;
-  --warm-paper: #fff;
+  --warm-canvas: #f5ecdf;
+  --warm-paper: #f7efe5;
   --warm-sand: #edf6ef;
   --warm-line: #d4e5d9;
   --warm-ink: #173e2e;
@@ -32,7 +32,7 @@ body,
   background:
     radial-gradient(ellipse at 0% 15%, #cce5d580, transparent 52%),
     radial-gradient(ellipse at 100% 85%, #cce5d580, transparent 52%),
-    #f8fbf8;
+    #f5ecdf;
   color: var(--site-ink);
 }
 ::selection { background: #b9dfc6; color: #173e2e; }
@@ -70,15 +70,15 @@ body,
 }
 .glass-site .portal-hero-actions .button.light {
   color: #173e2e;
-  background: #fff;
+  background: #f7efe5;
 }
 
-/* Keep the requested white header, red outline heart, and green footer. */
+/* Warm light header, red outline heart, and the established green footer. */
 .glass-site .wbf-masthead.emerald-glass-header,
 .glass-site .wbf-masthead.emerald-glass-header :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel) {
   --nav-ink: #176b3f;
-  --nav-glass: #fff;
-  background: #fff;
+  --nav-glass: #f7efe5;
+  background: #f7efe5;
   color: #176b3f;
 }
 .glass-site .wbf-masthead :is(.masthead-donate, .mobile-contribute) > .lucide-heart {
@@ -95,7 +95,7 @@ body,
 
 /* Portraits stay visible from top to bottom, with names on a separate surface. */
 .glass-site .core-team-avatar::after { content: none; }
-.glass-site .core-team-card { opacity: 1; background: #fff; }
+.glass-site .core-team-card { opacity: 1; background: #f7efe5; }
 .glass-site .core-team-person { padding-top: 18px; }
 
 @media (max-width: 600px) {

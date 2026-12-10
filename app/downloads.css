@@ -73,7 +73,7 @@
   }
 }
 .glass-site .header-downloads[aria-current="page"] {
-  background: #ffffff26;
+  background: #f7efe526;
   border-color: #d3e9ba;
 }
 @media (min-width: 1400px) {
@@ -97,7 +97,7 @@
 }
 .downloads-page {
   color: #193a2e;
-  background: #f5f8f3;
+  background: #f7efe5;
 }
 .downloads-intro {
   padding: 28px 0 48px;
@@ -145,7 +145,7 @@
   width: 130px;
   height: 130px;
   flex-shrink: 0;
-  background: #ffffff70;
+  background: #f7efe570;
   border: 1px solid white;
   border-radius: 34px;
   color: #27734d;
@@ -177,7 +177,7 @@
   align-items: center;
   gap: 10px;
   padding: 0 15px;
-  background: white;
+  background: #f7efe5;
   border: 1px solid #d5e1d8;
   border-radius: 12px;
   width: min(100%, 340px);
@@ -214,7 +214,7 @@
   font-size: 13px;
   font-weight: 600;
   color: #476152;
-  background: white;
+  background: #f7efe5;
   border: 1px solid #dde7dc;
   border-radius: 30px;
   cursor: pointer;
@@ -245,7 +245,7 @@
   display: flex;
   flex-direction: column;
   padding: 25px;
-  background: #ffffffeb;
+  background: #f7efe5eb;
   border: 1px solid #e0e9df;
   border-radius: 20px;
   box-shadow: 0 5px 20px #244a3110;
@@ -322,7 +322,7 @@
   padding: 55px 22px;
   border: 1px dashed #c9d8c8;
   border-radius: 20px;
-  background: #fff;
+  background: #f7efe5;
 }
 .downloads-empty > svg {
   color: #678b70;
@@ -349,7 +349,7 @@
   padding: 10px 17px;
   border: 1px solid #c7dbc8;
   border-radius: 10px;
-  background: white;
+  background: #f7efe5;
   color: #23553b;
   font-size: 13px;
   font-weight: 650;

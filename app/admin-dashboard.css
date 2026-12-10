@@ -10,7 +10,7 @@
   --forest: #075b35;
   --forest-dark: #063d25;
   --line: #d6e6dc;
-  --admin-glass: linear-gradient(135deg, #ffffffc9, #ffffff70);
+  --admin-glass: linear-gradient(135deg, #f7efe5c9, #f7efe570);
   --admin-glass-shadow: 0 12px 35px #315e4310, inset 0 1px 0 #fffffff2;
 }
 .admin-app .admin-sidebar {
@@ -19,7 +19,7 @@
   bottom: 12px;
   left: 12px;
   padding: 27px 16px 20px;
-  background: linear-gradient(155deg, #ffffffcc, #f0faf4a6);
+  background: linear-gradient(155deg, #f7efe5cc, #f0faf4a6);
   color: #53635a;
   border: 1px solid #ffffffd9;
   border-radius: 26px;
@@ -173,7 +173,7 @@
   padding: 10px 15px;
   border: 1px solid #ffffffb3;
   border-radius: 30px;
-  background: #ffffff66;
+  background: #f7efe566;
   box-shadow: inset 0 1px 3px #2c624309;
   color: #6d8276;
   margin-left: auto;
@@ -233,7 +233,7 @@
     0 5px 14px #135c3920;
 }
 .admin-app .button.secondary {
-  background: #ffffff99;
+  background: #f7efe599;
   border-color: #ffffffd9;
   color: #2d6744;
 }
@@ -305,10 +305,10 @@
     inset 0 1px 0 #d1ffe045;
 }
 .admin-app .admin-stat:nth-child(3) {
-  background: linear-gradient(135deg, #e9fbf2b3, #ffffff78);
+  background: linear-gradient(135deg, #e9fbf2b3, #f7efe578);
 }
 .admin-app .admin-stat:nth-child(4) {
-  background: linear-gradient(135deg, #eff8ffb3, #ffffff78);
+  background: linear-gradient(135deg, #eff8ffb3, #f7efe578);
 }
 .admin-app .admin-stat > span {
   position: static;
@@ -555,13 +555,13 @@
 .admin-app .table-scroll {
   border: 1px solid #ffffffd9;
   border-radius: 18px;
-  background: #ffffff8c;
+  background: #f7efe58c;
   box-shadow: var(--admin-glass-shadow);
 }
 .admin-app .admin-card .table-scroll {
   border: 0;
   border-radius: 10px;
-  background: #ffffff29;
+  background: #f7efe529;
   box-shadow: none;
 }
 .admin-app table {
@@ -601,7 +601,7 @@
 .admin-app .field input,
 .admin-app .field select,
 .admin-app .field textarea {
-  background: #ffffff99;
+  background: #f7efe599;
   border: 1px solid #dbe8df;
   border-radius: 11px;
   color: #35553f;
@@ -626,7 +626,7 @@
   padding: 24px;
 }
 .admin-app .editor-modal {
-  background: linear-gradient(140deg, #fafffce8, #f3faf5ed);
+  background: linear-gradient(140deg, #f7efe5e8, #f3faf5ed);
   backdrop-filter: blur(28px) saturate(120%);
   -webkit-backdrop-filter: blur(28px) saturate(120%);
   border: 1px solid #fff;
@@ -661,7 +661,7 @@
 }
 .admin-app .store-management-filters {
   border-radius: 16px;
-  background: #ffffffa6;
+  background: #f7efe5a6;
   border: 1px solid #e0ebe3;
   padding: 16px;
 }
@@ -676,7 +676,7 @@
   border-radius: 20px;
   color: #2c7542;
   border: 1px solid #d9e8dd;
-  background: white;
+  background: #f7efe5;
 }
 .admin-app .status {
   border-radius: 20px;
@@ -695,7 +695,7 @@
   border: 1px solid #ffffffd9;
   border-radius: 22px;
   padding: 28px;
-  background: linear-gradient(120deg, #d9f5e4a6, #ffffff8c);
+  background: linear-gradient(120deg, #d9f5e4a6, #f7efe58c);
   box-shadow: var(--admin-glass-shadow);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -740,7 +740,7 @@
   gap: 10px;
   width: min(420px, 100%);
   padding: 11px 15px;
-  background: #ffffff99;
+  background: #f7efe599;
   color: #799681;
   border: 1px solid #deebe2;
   border-radius: 13px;
@@ -1046,7 +1046,7 @@
 }
 @media (prefers-reduced-transparency: reduce) {
   .admin-app {
-    --admin-glass: #f7fcf9;
+    --admin-glass: #f7efe5;
   }
   .admin-app
     :is(
@@ -1060,7 +1060,7 @@
     ) {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
-    background: #f7fcf9;
+    background: #f7efe5;
   }
   .admin-app .admin-stat:first-child {
     background: #0b6044;

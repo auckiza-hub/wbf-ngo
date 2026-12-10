@@ -248,7 +248,7 @@ body {
   padding: 14px;
   border: 1px solid #ffffffef;
   border-radius: 28px;
-  background: #ffffffa6;
+  background: #f7efe5a6;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow:
@@ -298,7 +298,7 @@ body {
   padding: 10px 13px;
   border: 1px solid #d6e2d7;
   border-radius: 10px;
-  background: #ffffff8a;
+  background: #f7efe58a;
   color: #3a5b47;
   font-size: 12px;
   font-weight: 650;

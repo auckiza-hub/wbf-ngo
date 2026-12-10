@@ -4,7 +4,7 @@
 @media (max-width: 700px) {
   html { scroll-padding-bottom: 84px; }
   .glass-site {
-    background: #fff;
+    background: #f7efe5;
     color: #1b633f;
     --ink: #1b633f;
     --muted: #486d55;
@@ -12,15 +12,15 @@
     --mobile-accent: #cde995;
   }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] {
-    background: #fff;
+    background: #f7efe5;
     border-bottom: 1px solid #e7ece2;
     box-shadow: 0 4px 18px #193b2405;
   }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .navigation-backdrop {
-    background: #fff;
+    background: #f7efe5;
   }
   .glass-site .wbf-masthead .masthead-topline {
-    background: #fff;
+    background: #f7efe5;
     border: 0;
     color: #286143;
   }
@@ -49,7 +49,7 @@
   .glass-site .wbf-masthead :is(.mobile-contribute, .masthead-toggle) {
     border-radius: 50%;
     border: 1px solid #e8ece1;
-    background: #fff;
+    background: #f7efe5;
     color: #176b3f;
     box-shadow: none;
     backdrop-filter: none;
@@ -89,24 +89,24 @@
   }
   .glass-site .wbf-masthead .masthead-panel {
     --nav-ink: #176b3f;
-    background: #fff;
+    background: #f7efe5;
     border-color: #dce9dd;
     color: #176b3f;
   }
   .glass-site .wbf-masthead .masthead-panel :is(.masthead-search, .header-action, .header-account-menu, .masthead-mega) {
-    background: #fff;
+    background: #f7efe5;
     color: #176b3f;
     border-color: #dce9dd;
     box-shadow: none;
   }
   .glass-site .wbf-masthead .masthead-panel :is(.masthead-search input, .masthead-search button, .masthead-nav-label, .masthead-mega-heading > span, .header-account-summary strong) { color: #176b3f; }
   .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-panel .masthead-nav {
-    background: #fff;
+    background: #f7efe5;
     border-color: #dce9dd;
     box-shadow: none;
   }
   .glass-site .wbf-masthead .masthead-panel .masthead-nav-label {
-    background: #fff;
+    background: #f7efe5;
     border-color: #dce9dd;
     box-shadow: none;
   }
@@ -118,7 +118,7 @@
   .glass-site .wbf-masthead .masthead-panel .masthead-search input::placeholder,
   .glass-site .wbf-masthead .masthead-panel .header-account-summary small { color: #486d55; }
   .glass-site .wbf-masthead .masthead-panel :is(.masthead-mega-links > a, .header-account-menu > a, .header-account-menu > button, .masthead-mega-heading > button) {
-    background: #fff;
+    background: #f7efe5;
     border-color: #dce9dd;
     color: #176b3f;
   }
@@ -129,9 +129,9 @@
     color: #0b6536;
   }
   .glass-site #main-content :is(.foundation-band, .portal-principles, .partner-application-page, .contribute-page, .foundation-purpose-grid > article, .form-card, .pa-form-card, .profile-story) {
-    background: #fff;
+    background: #f7efe5;
   }
-  .glass-site .core-team-directory::before { background: #fff; }
+  .glass-site .core-team-directory::before { background: #f7efe5; }
   .glass-site #main-content :is(.section-title, .section-heading, .portal-section-heading, .focus-card-copy, .work-focus-copy, .news-card-copy, .foundation-content-grid, .foundation-purpose-grid, .partner-directory-heading, .form-card) :is(h2, h3, p, label) { color: #1b633f; }
 
   .glass-site.is-home .portal-hero-stage,
@@ -171,7 +171,7 @@
   .glass-site #main-content :is(.program-card, .story-card, .event-card, .portal-event-card, .portal-discovery-card, .portal-feature-card, .work-focus-card, .resource-card, .document-card) {
     border: 1px solid #e8ece2;
     border-radius: 28px;
-    background: #fff;
+    background: #f7efe5;
     box-shadow: 0 8px 28px #1b382b05;
     overflow: hidden;
   }
@@ -212,7 +212,7 @@
     padding: 6px;
     border: 1px solid #d7e7da;
     border-radius: 999px;
-    background: #fff;
+    background: #f7efe5;
     box-shadow: 0 12px 36px #10211930;
   }
   .mobile-dock a {

@@ -20,7 +20,7 @@
   flex-wrap: wrap;
 }
 .appointment-editor {
-  background: #fff;
+  background: #f7efe5;
   border: 1px solid #dce8df;
   border-radius: 18px;
   padding: 24px;
@@ -64,7 +64,7 @@
 }
 .appointments-table {
   overflow-x: auto;
-  background: #fff;
+  background: #f7efe5;
   border: 1px solid #e2eae4;
   border-radius: 14px;
 }
@@ -81,7 +81,7 @@
   font-size: 14px;
 }
 .appointments-table th {
-  background: #f3f8f3;
+  background: #f7efe5;
   color: #365c43;
   font-size: 12px;
 }
