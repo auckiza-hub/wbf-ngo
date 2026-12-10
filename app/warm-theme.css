@@ -87,6 +87,10 @@ body :where(a, button, input, select, textarea, summary):focus-visible {
   border-radius: 14px;
 }
 
+.glass-site.is-home .portal-hero-copy {
+  background: #fff;
+}
+
 /* Text on the About and Team photo posters also uses an opaque light surface. */
 .glass-site :is(.about-cinematic-poster-title, .core-team-poster-title,
   .about-cinematic-poster-footer, .core-team-poster-footer) {
