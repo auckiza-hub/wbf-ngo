@@ -2,7 +2,7 @@
 import { editorialImages, editorialImageProps } from "@/lib/editorial-images";
 
 import { useRef, useState, type ReactNode } from "react";
-import { RealisticIcon, type RealisticIconName } from "../site/realistic-icons";
+import { NamedIcon, type IconName } from "@/components/icons/named-icon";
 import {
   Handshake,
   Users,
@@ -181,11 +181,11 @@ export function PartnerApplication({ embedded = false }: { embedded?: boolean })
                 ["users", "Support", "Communities"],
                 ["leaf", "Drive", "Sustainable Change"],
                 ["globe", "Build a", "Better Tomorrow"],
-              ] as [RealisticIconName, string, string][]
+              ] as [IconName, string, string][]
             ).map(([icon, line1, line2], index) => (
               <div key={index}>
                 <span>
-                  <RealisticIcon name={icon} size={28} />
+                  <NamedIcon name={icon} size={28} />
                 </span>
                 <p>
                   {line1}
@@ -223,10 +223,10 @@ export function PartnerApplication({ embedded = false }: { embedded?: boolean })
                 ["users", "People", "At the heart"],
                 ["heart", "Purpose", "Shared commitment"],
                 ["target", "Progress", "Lasting change"],
-              ] as [RealisticIconName, string, string][]
+              ] as [IconName, string, string][]
             ).map(([icon, title, subtitle], index) => (
               <div key={index}>
-                <RealisticIcon name={icon} size={28} />
+                <NamedIcon name={icon} size={28} />
                 <strong>{title}</strong>
                 <span>{subtitle}</span>
               </div>
@@ -237,7 +237,7 @@ export function PartnerApplication({ embedded = false }: { embedded?: boolean })
         <div className="pa-form-card" id="partner-form">
           <div className="pa-banner">
             <span className="pa-banner-icon">
-              <RealisticIcon name="handshake" size={44} />
+              <NamedIcon name="handshake" size={44} />
             </span>
             <div>
               <p>PARTNER APPLICATION</p>

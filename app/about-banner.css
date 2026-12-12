@@ -257,7 +257,7 @@
   .glass-site #main-content .about-photo-hero h1 { font-size: clamp(32px, 8vw, 44px); }
 }
 .glass-site .about-overview {
-  background: #f7efe5;
+  background: #ffffff;
   padding-block: clamp(40px, 6vw, 88px);
 }
 .about-overview-grid {
@@ -377,7 +377,7 @@
   padding: 30px;
   border: 1px solid #dce6d8;
   border-radius: 22px;
-  background: linear-gradient(135deg, #f7efe5f5, #f6faf0d9);
+  background: linear-gradient(135deg, #fffffff5, #f6faf0d9);
   box-shadow: 0 10px 32px #173e2610;
 }
 .about-values-cards svg {
@@ -426,7 +426,7 @@
   overflow: hidden;
   border: 1px solid #dce6d8;
   border-radius: 22px;
-  background: #f7efe5d9;
+  background: #ffffffd9;
 }
 .about-registration-grid > div {
   padding: 22px 28px;
@@ -467,7 +467,7 @@
   border: 1px solid #d6e2ce;
   border-radius: 10px;
   color: #365340;
-  background: #f7efe5cf;
+  background: #ffffffcf;
   font-size: 13px;
 }
 @media (max-width: 1000px) {
@@ -576,7 +576,7 @@
     margin-inline: auto;
     border: 1px solid #ffffff52;
     border-radius: 22px;
-    background: linear-gradient(125deg, #f7efe50c, transparent 65%), #174a2be6;
+    background: linear-gradient(125deg, #ffffff0c, transparent 65%), #174a2be6;
     box-shadow:
       0 16px 46px #143b2226,
       inset 0 1px 0 #ffffff12;

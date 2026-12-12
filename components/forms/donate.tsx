@@ -21,7 +21,7 @@ import {
   Globe,
   type LucideIcon,
 } from "@/components/icons";
-import { RealisticIcon, type RealisticIconName } from "../site/realistic-icons";
+import { NamedIcon, type IconName } from "@/components/icons/named-icon";
 import { useSite } from "../site/context";
 import { Notice, ButtonLink } from "../site/shared";
 import { api } from "@/lib/client";
@@ -37,7 +37,7 @@ const causes = [
     title: "Education",
     value: "Education & skills",
     icon: GraduationCap,
-    realisticIcon: "graduation-cap" as RealisticIconName,
+    iconName: "graduation-cap" as IconName,
     description: "Support children’s education",
     copy: "Support quality education for every child.",
     crop: "66 590 192 103",
@@ -46,7 +46,7 @@ const causes = [
     title: "Healthcare",
     value: "Health & hygiene",
     icon: Heart,
-    realisticIcon: "heart" as RealisticIconName,
+    iconName: "heart" as IconName,
     description: "Care for communities",
     copy: "Support health and wellbeing in our communities.",
     crop: "270 590 190 103",
@@ -55,7 +55,7 @@ const causes = [
     title: "Women Empowerment",
     value: "Women empowerment",
     icon: Users,
-    realisticIcon: "users" as RealisticIconName,
+    iconName: "users" as IconName,
     description: "Skills & livelihood",
     copy: "Create opportunities for skills and independence.",
     crop: "474 590 192 103",
@@ -64,7 +64,7 @@ const causes = [
     title: "Environment",
     value: "Environment & sustainability",
     icon: Leaf,
-    realisticIcon: "leaf" as RealisticIconName,
+    iconName: "leaf" as IconName,
     description: "A greener tomorrow",
     copy: "Help build a greener and healthier tomorrow.",
     crop: "677 590 192 103",
@@ -223,11 +223,11 @@ export function DonateForm() {
                     ["heart", "Support", "Real People"],
                     ["users", "Empower", "Communities"],
                     ["leaf", "Build a", "Better Tomorrow"],
-                  ] as [RealisticIconName, string, string][]
+                  ] as [IconName, string, string][]
                 ).map(([icon, first, second], index) => (
                   <div key={index}>
                     <span>
-                      <RealisticIcon name={icon} size={28} />
+                      <NamedIcon name={icon} size={28} />
                     </span>
                     <p>
                       {first}
@@ -265,8 +265,8 @@ export function DonateForm() {
                     <image href={artwork} width="1536" height="1024" />
                   </svg>
                   <span className="contribute-card-icon">
-                    <RealisticIcon
-                      name={cause.realisticIcon || "heart"}
+                    <NamedIcon
+                      name={cause.iconName || "heart"}
                       size={28}
                     />
                   </span>
@@ -283,10 +283,10 @@ export function DonateForm() {
                 ["hand-heart", "Care", "In every contribution"],
                 ["leaf", "Growth", "For a better tomorrow"],
                 ["globe", "Together", "For lasting change"],
-              ] as [RealisticIconName, string, string][]
+              ] as [IconName, string, string][]
             ).map(([icon, title, text], index) => (
               <div key={index}>
-                <RealisticIcon name={icon} size={28} />
+                <NamedIcon name={icon} size={28} />
                 <strong>{title}</strong>
                 <span>{text}</span>
               </div>

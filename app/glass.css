@@ -1,6 +1,6 @@
 /* Shared glass surfaces: real photography, readable panels, no decorative artwork. */
 :root {
-  --glass-surface: rgba(247, 239, 229, 0.72);
+  --glass-surface: rgba(255, 255, 255, 0.72);
   --glass-border: rgba(255, 255, 255, 0.9);
   --glass-shadow: 0 12px 36px rgba(25, 55, 44, 0.07), inset 0 1px 0 #fff;
 }
@@ -14,7 +14,7 @@ body {
 }
 .glass-site {
   --ivory: #f4f5f0;
-  --paper: #f7efe5b8;
+  --paper: #ffffffb8;
   --muted: #586b61;
 }
 .glass-site
@@ -142,12 +142,12 @@ body {
   padding-block: 14px;
 }
 .glass-site .masthead-dropdown {
-  background: #f7efe5f5;
+  background: #fffffff5;
   border-radius: 16px;
 }
 .glass-site :is(.masthead-search, .masthead-account-button, .masthead-toggle) {
   border-radius: 12px;
-  background: #f7efe580;
+  background: #ffffff80;
 }
 .glass-site
   :is(
@@ -164,7 +164,7 @@ body {
   box-shadow: 0 4px 14px #1f513518;
 }
 .glass-site :is(.button.secondary, .button.light, .banner-story) {
-  background: #f7efe5bf;
+  background: #ffffffbf;
   border: 1px solid #ffffffed;
   color: #254b3c;
 }
@@ -250,7 +250,7 @@ body {
   width: 46px;
   height: 46px;
   border: 1px solid #ffffffc9;
-  background: #f7efe59c;
+  background: #ffffff9c;
   box-shadow: none;
   backdrop-filter: blur(12px);
 }
@@ -385,7 +385,7 @@ body {
 .glass-site :is(.circle-arrow, .work-focus-arrow) {
   margin-top: auto;
   border-radius: 10px;
-  background: #f7efe5b3;
+  background: #ffffffb3;
   color: #2e5643;
   border: 1px solid #cddad0;
 }
@@ -426,7 +426,7 @@ body {
 .glass-site .change-content {
   padding: 32px;
   width: auto;
-  background: #f7efe587;
+  background: #ffffff87;
   border: 1px solid var(--glass-border);
   border-radius: 24px;
   backdrop-filter: blur(16px);
@@ -453,7 +453,7 @@ body {
   display: none;
 }
 .glass-site .news-category {
-  background: #f7efe5e6;
+  background: #ffffffe6;
   color: #234c39;
   backdrop-filter: blur(10px);
   border-radius: 8px;
@@ -555,13 +555,13 @@ body {
   border-radius: 24px;
 }
 .glass-site .values-grid > div {
-  background: #f7efe580;
+  background: #ffffff80;
   padding: 28px;
   border: 1px solid #ffffffd9;
   border-radius: 20px;
 }
 .glass-site .about-journey-milestones > li {
-  background: #f7efe580;
+  background: #ffffff80;
   border: 1px solid #fff;
   border-radius: 20px;
   padding: 25px;
@@ -590,7 +590,7 @@ body {
   gap: 15px;
 }
 .glass-site .work-hero-pillars > li {
-  background: #f7efe517;
+  background: #ffffff17;
   border: 1px solid #ffffff47;
   border-radius: 12px;
   padding: 12px 16px;
@@ -643,7 +643,7 @@ body {
   padding-bottom: 45px;
 }
 .glass-site :is(input, textarea, select) {
-  background: #f7efe5b8;
+  background: #ffffffb8;
   border-color: #c3d0c7;
   border-radius: 10px;
   color: #213b2c;
@@ -660,20 +660,20 @@ body {
     .application-card,
     .account-card
   ) {
-  background: #f7efe5c7;
+  background: #ffffffc7;
 }
 .glass-site .modal-backdrop {
   background: #193c2e77;
   backdrop-filter: blur(8px);
 }
 .glass-site :is(.cart-panel, .modal) {
-  background: #f7efe5f5;
+  background: #fffffff5;
   border: 1px solid white;
   box-shadow: 0 25px 70px #0b251e30;
   backdrop-filter: blur(22px);
 }
 .admin-app {
-  --paper: #f7efe5b8;
+  --paper: #ffffffb8;
 }
 .admin-sidebar {
   border-radius: 0;
@@ -681,10 +681,10 @@ body {
 }
 .admin-topbar {
   border-radius: 0;
-  background: #f7efe5d9;
+  background: #ffffffd9;
 }
 .admin-app :is(.admin-card, .admin-stat) {
-  background: #f7efe5bd;
+  background: #ffffffbd;
 }
 @supports not (
   (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
@@ -931,7 +931,7 @@ body {
     .process-card,
     .resource-card
   ) {
-  background: #f7efe5b8;
+  background: #ffffffb8;
   border: 1px solid #ffffffed;
   border-radius: 20px;
   box-shadow: var(--glass-shadow);

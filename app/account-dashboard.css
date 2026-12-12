@@ -71,7 +71,7 @@
   color: white;
 }
 .member-sidebar nav :is(button, a):hover {
-  background: #f7efe518;
+  background: #ffffff18;
 }
 .member-sidebar nav .active:hover {
   background: #9dd9dc6b;
@@ -115,7 +115,7 @@
   min-width: 0;
   padding: 24px 26px 32px;
   background:
-    radial-gradient(ellipse at 70% 0, #e9f4f6, transparent 65%), #f7efe5;
+    radial-gradient(ellipse at 70% 0, #e9f4f6, transparent 65%), #ffffff;
 }
 .member-header {
   display: flex;
@@ -370,7 +370,7 @@
   width: 58px;
   height: 58px;
   border-radius: 22px;
-  background: #f7efe5b5;
+  background: #ffffffb5;
   color: #1a7767;
 }
 .member-stat.peach > span {
@@ -408,7 +408,7 @@
 .member-card {
   min-width: 0;
   padding: 20px;
-  background: #f7efe5eb;
+  background: #ffffffeb;
   border: 1px solid #edf2f4;
   border-radius: 20px;
   box-shadow: 0 6px 26px #38656b04;
@@ -456,7 +456,7 @@
   border: 1px solid #e6edef;
   padding: 6px;
   border-radius: 10px;
-  background: #f7efe5;
+  background: #ffffff;
   max-width: 113px;
 }
 .member-chart {
@@ -704,7 +704,7 @@
   border: 1px solid #e5eef0;
   border-radius: 20px;
   padding: 30px;
-  background: #f7efe5;
+  background: #ffffff;
   margin: 0;
 }
 .glass-site #main-content .member-content .form-card h2 {
@@ -718,7 +718,7 @@
 }
 .is-member .field input {
   border-radius: 11px;
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #dae7e8;
   color: #2a444b;
 }
@@ -738,7 +738,7 @@
 .is-member .member-content .account-record {
   border: 1px solid #e5edf0;
   border-radius: 16px;
-  background: #f7efe5;
+  background: #ffffff;
   padding: 23px;
 }
 .glass-site #main-content .member-content .account-record h3 {
@@ -746,7 +746,7 @@
   color: #263f4c;
 }
 .is-member .member-content .table-scroll {
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #e5edf0;
   border-radius: 18px;
 }
@@ -761,7 +761,7 @@
   padding: 18px 16px;
 }
 .is-member .empty-state {
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #e4eeef;
   border-radius: 20px;
 }
@@ -1104,7 +1104,7 @@
   padding: 22px 26px;
   border: 1px solid #d7e8df;
   border-radius: 18px;
-  background: #f7efe5;
+  background: #ffffff;
 }
 .member-access-card h2 {
   font-size: 22px;

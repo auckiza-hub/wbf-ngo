@@ -9,7 +9,7 @@
   padding: 3px 6px 3px 18px;
   border: 1px solid #dfe7d8;
   border-radius: 999px;
-  background: #f7efe5;
+  background: #ffffff;
   box-shadow: 0 3px 14px #2543260c;
   color: #667268;
   backdrop-filter: none;
@@ -59,11 +59,6 @@
 .glass-site .wbf-masthead .masthead-search :is(a, button) svg {
   width: 24px;
   height: 24px;
-  filter: saturate(1.35) brightness(.78) contrast(1.18) drop-shadow(0 1px 1px #173e2e26);
-}
-.glass-site .wbf-masthead .masthead-search .search-pill-account svg {
-  width: 26px;
-  height: 26px;
 }
 .glass-site .wbf-masthead.emerald-glass-header[data-scrolled] .masthead-bar > .masthead-search:focus-within {
   border-color: #83a969;

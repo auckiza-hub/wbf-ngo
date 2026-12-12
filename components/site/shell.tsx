@@ -65,7 +65,7 @@ function HeaderSearch() {
       />
       <span className="search-pill-divider" aria-hidden="true" />
       <a className="search-pill-account" href={user ? "/user/" : "/login/"} aria-label={user ? "My account" : "Sign in"}>
-        <UserRound size={26} viewBox="10 6 28 36" aria-hidden="true" />
+        <UserRound size={24} aria-hidden="true" />
       </a>
       <button type="submit" aria-label="Search website">
         <Search size={24} aria-hidden="true" />

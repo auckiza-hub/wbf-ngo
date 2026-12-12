@@ -140,7 +140,7 @@
 }
 .foundation-content-grid > :is(article, a) {
   padding: 30px;
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #dce6d7;
   border-radius: 22px;
   min-width: 0;
@@ -257,7 +257,7 @@
   padding: 28px;
   border: 1px solid #d8e4cf;
   border-radius: 22px;
-  background: #f7efe59c;
+  background: #ffffff9c;
 }
 .governance-practice h3 {
   color: #254a34;
@@ -285,7 +285,7 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] {
-  background: #f7efe5;
+  background: #ffffff;
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] {
@@ -309,7 +309,7 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] .governance-breadcrumbs-bar {
-  background: #f7efe5;
+  background: #ffffff;
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-breadcrumbs-bar {
@@ -354,7 +354,7 @@
 }
 
 .governance-artwork-banner[data-topic="board-governance"] .governance-artwork-full-banner {
-  background: #f7efe5;
+  background: #ffffff;
 }
 
 .governance-artwork-banner[data-topic="legal-regulatory-compliance"] .governance-artwork-full-banner {
@@ -473,7 +473,7 @@
   padding: 28px;
   border: 1px solid #d7e6da;
   border-radius: 22px;
-  background: #f7efe5b3;
+  background: #ffffffb3;
 }
 .thematic-contact-strip {
   padding-top: 0;
@@ -510,7 +510,7 @@
   padding: 28px;
   border: 1px solid #d7e6da;
   border-radius: 22px;
-  background: #f7efe5b3;
+  background: #ffffffb3;
 }
 .initiative-contact-strip,
 .initiative-workshop {
@@ -524,7 +524,7 @@
   padding: 30px;
   border: 1px solid #dce6d7;
   border-radius: 22px;
-  background: #f7efe5;
+  background: #ffffff;
 }
 .initiative-workshop-card > div {
   flex: 1 1 240px;
@@ -658,7 +658,7 @@
   overflow: hidden;
   border: 1px solid #dce6d7;
   border-radius: 16px;
-  background: #f7efe5;
+  background: #ffffff;
   text-decoration: none;
   transition: border-color 180ms ease, box-shadow 180ms ease;
 }

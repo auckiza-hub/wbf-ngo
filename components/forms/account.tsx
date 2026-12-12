@@ -402,7 +402,7 @@ export function Account() {
                   <div className="member-welcome-copy">
                     <p>Welcome back,</p>
                     <h2>
-                      {firstName} <span aria-hidden="true">👋</span>
+                      {firstName}
                     </h2>
                     <p>
                       Small acts, when done together,

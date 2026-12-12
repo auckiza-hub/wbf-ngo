@@ -164,7 +164,7 @@
 }
 .emerald-password-toggle:hover {
   color: #fff;
-  background: #f7efe50d;
+  background: #ffffff0d;
 }
 .glass-site #main-content .emerald-auth-help {
   margin: -7px 0 -2px;
@@ -324,7 +324,7 @@
   gap: 6px;
   padding: 5px;
   margin: 20px 0;
-  background: #f7efe509;
+  background: #ffffff09;
   border: 1px solid #ffffff24;
   border-radius: 12px;
 }
@@ -386,7 +386,7 @@
   padding: 13px 9px;
   border: 1px solid #a3d3b14d;
   border-radius: 12px;
-  background: #f7efe505;
+  background: #ffffff05;
   color: #d7e8dc;
   font-size: 12px;
   font-weight: 650;

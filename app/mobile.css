@@ -23,7 +23,7 @@
     border: 1px solid #c8e9d56b;
     border-radius: 12px;
     color: #f1fff6;
-    background: #f7efe512;
+    background: #ffffff12;
     grid-row: 1;
   }
   .glass-site .wbf-masthead .mobile-contribute { grid-column: 2; }
@@ -175,7 +175,7 @@
   }
   .member-drawer-close {
     display: grid; place-items: center; position: absolute; top: 12px; right: 12px;
-    width: 44px; height: 44px; border: 1px solid #ffffff40; border-radius: 10px; background: #f7efe512; color: white;
+    width: 44px; height: 44px; border: 1px solid #ffffff40; border-radius: 10px; background: #ffffff12; color: white;
   }
   .member-menu { width: 44px; height: 44px; }
   .member-sidebar nav :is(button, a) { min-height: 48px; font-size: 15px; }

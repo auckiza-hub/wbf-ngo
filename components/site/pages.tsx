@@ -24,7 +24,7 @@ import {
   FileText,
   X,
 } from "@/components/icons";
-import { RealisticIcon, type RealisticIconName } from "./realistic-icons";
+import { NamedIcon, type IconName } from "@/components/icons/named-icon";
 import { useSite } from "./context";
 import { ThematicNavigation } from "./thematic-pages";
 import { ImpactPoster, ImpactContext, ImpactResources } from "./impact-pages";
@@ -453,10 +453,10 @@ export function Involved({ internships = false }: { internships?: boolean }) {
                 "Explore a thoughtful collaboration with your organization.",
                 "/csr-partnerships/",
               ],
-            ] as [RealisticIconName, string, string, string][]
+            ] as [IconName, string, string, string][]
           ).map(([icon, title, text, href]) => (
             <a className="opportunity-card" href={href} key={title}>
-              <RealisticIcon name={icon} size={34} />
+              <NamedIcon name={icon} size={34} />
               <h2>{title}</h2>
               <p>{text}</p>
               <span className="text-link">

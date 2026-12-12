@@ -145,7 +145,7 @@
   border: 1px solid #ffffffdb;
   border-bottom-color: #cad4c8;
   border-radius: 40px;
-  background: #f7efe5f0;
+  background: #fffffff0;
   color: #253e2d;
   color-scheme: light;
   font-size: 13px;
@@ -284,7 +284,7 @@
   left: 24px;
   top: -100px;
   z-index: 100;
-  background: #f7efe5;
+  background: #ffffff;
   padding: 12px 18px;
   border-radius: 8px;
 }

@@ -13,11 +13,11 @@ import {
   foundationRegistrations,
   foundationLocations,
 } from "@/lib/about-content";
-import { RealisticIcon, type RealisticIconName } from "./realistic-icons";
+import { NamedIcon, type IconName } from "@/components/icons/named-icon";
 import { SectionTitle, ButtonLink } from "./shared";
 
 export function AboutValues() {
-  const icons: RealisticIconName[] = [
+  const icons: IconName[] = [
     "handshake",
     "users",
     "book-open",
@@ -39,7 +39,7 @@ export function AboutValues() {
       <div className="about-values-cards">
         {foundationValues.map(([title, text], index) => (
           <article key={title}>
-            <RealisticIcon name={icons[index]} size={30} />
+            <NamedIcon name={icons[index]} size={30} />
             <h3>{title}</h3>
             <p>{text}</p>
           </article>

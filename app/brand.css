@@ -152,7 +152,7 @@
   background: linear-gradient(120deg, #235c36f5, #26773cf5);
 }
 .glass-site .footer-newsletter {
-  background-color: #f7efe50d;
+  background-color: #ffffff0d;
 }
 .glass-site :is(a, button, select, input, textarea):focus-visible {
   outline-color: var(--brand-leaf);

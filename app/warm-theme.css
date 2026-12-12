@@ -1,22 +1,27 @@
-/* Very light brown surfaces with the established greens and transparent gradients. */
+/* Soft ivory canvas, sage sections, pistachio accents, and white cards. */
 :root {
-  --site-surface-base: #f7efe5;
-  --site-surface-end: #edf6ef;
-  --site-surface: #f7efe5;
+  --surface-ivory: #f5f8f2;
+  --surface-sage: #e8f0e7;
+  --surface-pistachio: #f1f4e8;
+  --surface-card: #ffffff;
+  --glass-surface: var(--surface-card);
+  --site-surface-base: var(--surface-ivory);
+  --site-surface-end: var(--surface-sage);
+  --site-surface: var(--surface-ivory);
   --site-ink: #173e2e;
   --forest: #173e2e;
   --forest-dark: #112e23;
-  --ivory: #f6faf6;
-  --paper: #f7efe5;
+  --ivory: var(--surface-ivory);
+  --paper: var(--surface-card);
   --ink: #173e2e;
   --muted: #567362;
   --line: #d4e5d9;
   --brand-action: #26773c;
   --brand-deep: #174a2b;
-  --brand-soft: #edf5ef;
-  --warm-canvas: #f5ecdf;
-  --warm-paper: #f7efe5;
-  --warm-sand: #edf6ef;
+  --brand-soft: var(--surface-sage);
+  --warm-canvas: var(--surface-ivory);
+  --warm-paper: var(--surface-card);
+  --warm-sand: var(--surface-pistachio);
   --warm-line: #d4e5d9;
   --warm-ink: #173e2e;
   --warm-muted: #567362;
@@ -29,10 +34,10 @@
 body,
 .glass-site,
 .admin-app {
-  background:
-    radial-gradient(ellipse at 0% 15%, #cce5d580, transparent 52%),
-    radial-gradient(ellipse at 100% 85%, #cce5d580, transparent 52%),
-    #f5ecdf;
+  --ivory: var(--surface-ivory);
+  --paper: var(--surface-card);
+  --sage: var(--surface-sage);
+  background: var(--surface-ivory);
   color: var(--site-ink);
 }
 ::selection { background: #b9dfc6; color: #173e2e; }
@@ -70,15 +75,15 @@ body,
 }
 .glass-site .portal-hero-actions .button.light {
   color: #173e2e;
-  background: #f7efe5;
+  background: #ffffff;
 }
 
-/* Warm light header, red outline heart, and the established green footer. */
+/* Ivory navigation with clear green controls. */
 .glass-site .wbf-masthead.emerald-glass-header,
 .glass-site .wbf-masthead.emerald-glass-header :is(.navigation-backdrop, .masthead-bar, .masthead-topline, .masthead-nav, .masthead-panel) {
   --nav-ink: #176b3f;
-  --nav-glass: #f7efe5;
-  background: #f7efe5;
+  --nav-glass: var(--surface-ivory);
+  background: var(--surface-ivory);
   color: #176b3f;
 }
 .glass-site .wbf-masthead :is(.masthead-donate, .mobile-contribute) > .lucide-heart {
@@ -95,7 +100,7 @@ body,
 
 /* Portraits stay visible from top to bottom, with names on a separate surface. */
 .glass-site .core-team-avatar::after { content: none; }
-.glass-site .core-team-card { opacity: 1; background: #f7efe5; }
+.glass-site .core-team-card { opacity: 1; background: #ffffff; }
 .glass-site .core-team-person { padding-top: 18px; }
 
 @media (max-width: 600px) {
@@ -103,4 +108,25 @@ body,
   .glass-site .portal-hero[data-banner-slide="1"] .portal-hero-stage::after {
     background: linear-gradient(0deg, #103c24ed, #103c24ad 40%, #103c2420 85%);
   }
+}
+
+/* Alternate soft sections give white content cards a clear edge. */
+.glass-site :is(.portal-principles, .portal-discovery) {
+  background: var(--surface-sage);
+}
+.glass-site :is(.portal-intro, .partners-showcase) {
+  background: var(--surface-pistachio);
+}
+.glass-site :is(
+  .portal-intro-card, .portal-feature-card, .portal-events,
+  .portal-discovery-card, .portal-principle-grid article,
+  .program-card, .work-focus-card, .story-card, .event-card,
+  .job-card, .product-card, .form-card, .contact-form,
+  .donation-card, .application-card, .account-card, .detail-aside,
+  .opportunity-card, .resource-card, .document-card, .governance-card,
+  .auth-panel, .faq-list details, .account-stat-grid > div
+),
+.admin-app :is(.admin-card, .admin-stat, .admin-topbar, .admin-sidebar) {
+  background: var(--surface-card);
+  border-color: var(--line);
 }

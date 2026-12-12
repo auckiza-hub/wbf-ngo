@@ -1,7 +1,7 @@
 .contribute-page {
   color: #101e25;
   background:
-    radial-gradient(ellipse at 2% 0%, #f7efe5ec, transparent 60%),
+    radial-gradient(ellipse at 2% 0%, #ffffffec, transparent 60%),
     radial-gradient(ellipse at 90% 18%, #fafff5e8, transparent 70%),
     linear-gradient(145deg, #e7f4e9 20%, #eaf4df 55%, #bddaa1);
   padding: 32px clamp(18px, 3vw, 48px) 40px;
@@ -25,8 +25,8 @@
   border-radius: 26px 26px 0 0;
   background: linear-gradient(
     100deg,
-    #f7efe5d9 15%,
-    #f7efe570 65%,
+    #ffffffd9 15%,
+    #ffffff70 65%,
     transparent
   );
   isolation: isolate;
@@ -110,7 +110,7 @@
   border-radius: 25px;
   border: 1px solid #fff;
   padding: 22px 20px 18px;
-  background: #f7efe5f5;
+  background: #fffffff5;
   box-shadow: 0 14px 32px #245c1710;
 }
 .glass-site #main-content .contribute-impact h2 {
@@ -142,7 +142,7 @@
   overflow: hidden;
   border-radius: 13px;
   border: 1px solid #ecf0ea;
-  background: linear-gradient(#f7efe5, #f7efe5);
+  background: linear-gradient(#ffffff, #ffffff);
   box-shadow: 0 6px 15px #20492306;
 }
 .contribute-cards article > svg {
@@ -215,7 +215,7 @@
   padding: 24px;
   border: 1px solid #fff;
   border-radius: 25px;
-  background: linear-gradient(140deg, #f7efe5, #f7efe5f5);
+  background: linear-gradient(140deg, #ffffff, #fffffff5);
   box-shadow: 0 15px 48px #1b552b12;
   scroll-margin-top: calc(var(--site-header-height, 220px) + 18px);
 }
@@ -283,7 +283,7 @@
   border: 1px solid #dfe5e2;
   border-radius: 8px;
   padding: 12px 5px;
-  background: #f7efe5;
+  background: #ffffff;
   color: #18282b;
   cursor: pointer;
   min-height: 73px;
@@ -315,7 +315,7 @@
   border-radius: 8px;
   padding: 0 13px;
   margin-top: 10px;
-  background: #f7efe5;
+  background: #ffffff;
 }
 .contribute-other-amount > span:first-child {
   font-size: 17px;
@@ -361,7 +361,7 @@
   gap: 8px;
   padding: 9px 7px;
   min-height: 67px;
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #e0e6e2;
   border-radius: 8px;
   cursor: pointer;
@@ -431,7 +431,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 5px;
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #dfe5e2;
   border-radius: 8px;
   padding: 0 10px;
@@ -503,7 +503,7 @@
   padding: 6px 4px;
   font-size: 9px;
   text-align: center;
-  background: #f7efe590;
+  background: #ffffff90;
 }
 .contribute-methods > span:first-child {
   color: #126a32;

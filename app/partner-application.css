@@ -1,6 +1,6 @@
 .partner-application-page {
   background:
-    radial-gradient(ellipse at 3% 40%, #f7efe5 10%, transparent 60%),
+    radial-gradient(ellipse at 3% 40%, #ffffff 10%, transparent 60%),
     linear-gradient(125deg, #f0f9f2, #e1f0e4);
   padding: 28px 28px 40px;
   color: #102c25;
@@ -124,7 +124,7 @@
   width: 66%;
   border: 1px solid #fff;
   border-radius: 28px 55px 55px 25px;
-  background: linear-gradient(120deg, #f7efe5ed, #dff0dbf5);
+  background: linear-gradient(120deg, #ffffffed, #dff0dbf5);
   color: #162c25;
   padding: 24px 20px 20px;
   font:
@@ -158,7 +158,7 @@
   display: flex;
   align-items: center;
   flex-direction: column;
-  background: #f7efe5d4;
+  background: #ffffffd4;
   border: 1px solid #fff;
   border-radius: 22px;
   padding: 15px 6px;
@@ -177,7 +177,7 @@
 }
 .pa-form-card {
   min-width: 0;
-  background: #f7efe5b8;
+  background: #ffffffb8;
   border: 1px solid #fff;
   box-shadow: 0 15px 50px #28743c09;
   border-radius: 22px;
@@ -216,7 +216,7 @@
   width: 76px;
   height: 76px;
   flex: 0 0 76px;
-  background: #f7efe514;
+  background: #ffffff14;
   border: 1px solid #ffffff29;
 }
 .glass-site #main-content .pa-banner p {
@@ -248,7 +248,7 @@
   opacity: 0.7;
 }
 .pa-section {
-  background: #f7efe573;
+  background: #ffffff73;
   border: 1px solid #e9efeb;
   border-radius: 14px;
   padding: 13px;
@@ -330,7 +330,7 @@
   padding: 9px 10px;
   min-height: 36px;
   cursor: pointer;
-  background: linear-gradient(120deg, #f7efe5, #f7efe5);
+  background: linear-gradient(120deg, #ffffff, #ffffff);
   color: #53605e;
   transition:
     background 0.15s,
@@ -388,7 +388,7 @@
   margin-top: 5px;
   border: 1px solid #dde5e0;
   border-radius: 7px;
-  background: #f7efe5a6;
+  background: #ffffffa6;
   color: #173d2d;
   width: 100%;
   min-width: 0;

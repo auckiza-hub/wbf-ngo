@@ -24,7 +24,7 @@
   border: 1px solid #cddfd2;
   border-radius: 10px;
   padding: 8px 12px;
-  background: #f7efe5;
+  background: #ffffff;
 }
 .is-store .product-detail .shop-stock-status {
   color: #227b43;
@@ -127,7 +127,7 @@
   gap: 18px;
 }
 .checkout-section {
-  background: #f7efe5d9;
+  background: #ffffffd9;
   border: 1px solid #fff;
   border-radius: 20px;
   overflow: hidden;
@@ -189,7 +189,7 @@
   color: #5d7866;
 }
 .is-store .checkout-address .field input {
-  background: #f7efe5;
+  background: #ffffff;
   color: #294e36;
   border: 1px solid #d8e8dd;
   border-radius: 11px;
@@ -305,7 +305,7 @@
 .checkout-summary {
   position: sticky;
   top: 25px;
-  background: #f7efe5;
+  background: #ffffff;
   border: 1px solid #fff;
   padding: 25px;
   border-radius: 20px;
@@ -385,7 +385,7 @@
 .checkout-success,
 .checkout-empty {
   text-align: center;
-  background: #f7efe5;
+  background: #ffffff;
   border-radius: 24px;
   padding: 60px 25px;
   margin-block: 40px;
